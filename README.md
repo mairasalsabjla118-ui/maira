@@ -14,6 +14,7 @@ Update jarak jauh semua aplikasi Sabihis dari Lampung. Setiap folder berisi `upd
 | [Maira Guard Bot](maira-guard-bot/update.json) | 1.0 | 1 |
 | [Maira Media Bot](maira-media-bot/update.json) | 1.3 | 4 |
 | [Maira Music Player Bot](maira-music-player-bot/update.json) | 2.56 | 256 |
+| [Maira Screen Reader](maira-screen-reader/update.json) | 20261224 | 237 |
 | [Maira TV Radio](maira-tv-radio/update.json) | 1.4 | 5 |
 | [Maira Vocalizer](maira-vocalizer/update.json) | 1.7 | 8 |
 | [Maira Voice TTS](maira-voice-tts/update.json) | 1.1 | 2 |
