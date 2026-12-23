@@ -1,15 +1,15 @@
 {
  "name": "Input Suara Maira",
- "version": "2.0",
- "versionCode": 11,
+ "version": "2.1",
+ "versionCode": 12,
  "url": "https://drive.usercontent.google.com/download?id=15V8x3Hrg39jZkzXm6MHCdcsZUQvnieUN&export=download&confirm=t",
  "ppkUrl": "https://drive.usercontent.google.com/download?id=15V8x3Hrg39jZkzXm6MHCdcsZUQvnieUN&export=download&confirm=t",
- "ppkSha256": "eb70c804a5446bae7f3de542d63e18b5eeca289ed10da26680fb42e883696ef6",
- "ppkSize": 59320,
+ "ppkSha256": "b9c53fa31619f6559e9277706cbc4f1f58282fd23a01bcb9120cdc5f58cc213e",
+ "ppkSize": 59447,
  "luaUrl": "https://drive.usercontent.google.com/download?id=1fqEhna4hAOA9DBowlcYJus6atkhUhCt1&export=download&confirm=t",
- "luaSha256": "2312eba860db4205eba941f088daaaab3d12cfae7e8fdf9d02a73006c475e2aa",
- "luaSize": 82181,
- "sha256": "eb70c804a5446bae7f3de542d63e18b5eeca289ed10da26680fb42e883696ef6",
- "size": 59320,
- "notes": "Loader enkripsi diperbaiki supaya benar-benar terbuka di Jiswo. Impor manual sekali dari berkas ini bila versi terpasang gagal dibuka."
+ "luaSha256": "8260557d789317e2685c20d52244bc298c38a8864cb1ccac6264c8aff7fb8035",
+ "luaSize": 82308,
+ "sha256": "b9c53fa31619f6559e9277706cbc4f1f58282fd23a01bcb9120cdc5f58cc213e",
+ "size": 59447,
+ "notes": "Pembaruan kali ini: pemeriksaan pembaruan kini lewat GitHub agar lebih cepat dan stabil. Silakan perbarui ke versi terbaru. Impor ulang manual sekali di Jiswo."
 }

@@ -1,10 +1,10 @@
 {
  "name": "Sabihi Security",
- "version": "2.6.17",
- "versionCode": 54,
+ "version": "2.6.18",
+ "versionCode": 55,
  "url": "https://drive.usercontent.google.com/download?id=1uDK3k2N38TOV-NEbaeYNxew9SOL30-7b&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1uDK3k2N38TOV-NEbaeYNxew9SOL30-7b&export=download&confirm=t",
- "sha256": "0155a4abdf08e8ba4d47ce14a62205f6948ad2e3def742afee610b4890759ab3",
+ "sha256": "26f2f3c31bde741145011391d8593827b908f817d9ffd3ddbe38ee83e470ed01",
  "size": 16209067,
- "notes": "Penjaga mikrofon berisik diperbaiki: urutan argumen blok audio SDK dibetulkan, pendengaran dinyalakan untuk semua pengguna saluran, blok keras dihitung terkumpul, log tiap langkah."
+ "notes": "Pembaruan kali ini: pemeriksaan pembaruan kini lewat GitHub agar lebih cepat dan stabil. Silakan perbarui ke versi terbaru."
 }

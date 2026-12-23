@@ -2,12 +2,12 @@
  "name": "Alquran Sabihis",
  "releases": [
   {
-   "version": "1.8",
-   "versionCode": 9,
+   "version": "1.9",
+   "versionCode": 10,
    "url": "https://drive.usercontent.google.com/download?id=17HLBoTlyqAVeTd2pMH3vIhXDxzvHYCja&export=download&confirm=t",
-   "sha256": "8fcac55b561222a8718df287447228d6ef94d7641f2319121130fa7cc594e7dc",
+   "sha256": "b94d842a736993760e2184ab582d3606a2e849fec198592a76ebed72ccc4a974",
    "size": 3740688,
-   "notes": "Baru di versi 1.8: pembaruan otomatis lewat Google Drive. Aplikasi memeriksa pembaruan saat dibuka dan menawarkannya. Ada juga tombol Periksa Pembaruan di menu Tentang."
+   "notes": "Pembaruan kali ini: pemeriksaan pembaruan kini lewat GitHub agar lebih cepat dan stabil. Silakan perbarui ke versi terbaru."
   }
  ]
 }

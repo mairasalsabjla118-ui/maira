@@ -2,12 +2,12 @@
  "name": "Voice Changer by Sabihis",
  "releases": [
   {
-   "version": "1.4",
-   "versionCode": 5,
+   "version": "1.5",
+   "versionCode": 6,
    "url": "https://drive.usercontent.google.com/download?id=1Zk81cS3chOzdwv7gtPbGAyWjadXynZE0&export=download&confirm=t",
-   "sha256": "df73ef366f688a0b8b9c75bb6d1a043d3f37b67f400af525d41fec508f7a554b",
+   "sha256": "1e9278d1566b3a3d65a53c9d5f2412c3c999b2fce2212c211e8b5c0531eee3e8",
    "size": 53749,
-   "notes": "Baru di versi 1.4: pembaruan otomatis lewat Google Drive. Aplikasi memeriksa pembaruan saat dibuka dan menawarkannya. Ada juga tombol Periksa Pembaruan di menu Tentang."
+   "notes": "Pembaruan kali ini: pemeriksaan pembaruan kini lewat GitHub agar lebih cepat dan stabil. Silakan perbarui ke versi terbaru."
   }
  ]
 }

@@ -1,12 +1,12 @@
 {
  "name": "Tongkrongan DJ Bot",
- "version": "1.0.12",
- "versionName": "1.0.12",
- "versionCode": 13,
+ "version": "1.0.13",
+ "versionName": "1.0.13",
+ "versionCode": 14,
  "url": "https://drive.usercontent.google.com/download?id=1kgS5nqVLe6oWdHG4EyB5ziiEhZUFZRH4&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1kgS5nqVLe6oWdHG4EyB5ziiEhZUFZRH4&export=download&confirm=t",
- "sha256": "6b6147d69bffc9b3f230f93431ad985b6f3a04d069439698d847123fa120d02d",
+ "sha256": "6a8d4dfe8a250bd543d16ea3a926cd41c06880389e9cd834a31de19c3857b126",
  "size": 29250151,
- "notes": "Perbaikan dialog keluar: pilihan Ya, Tidak, dan Minimalkan sekarang tampil semua sebagai daftar, Minimalkan membuat aplikasi berjalan di latar belakang dan bot tetap di server.",
- "changelog": "Perbaikan dialog keluar: pilihan Ya, Tidak, dan Minimalkan sekarang tampil semua sebagai daftar, Minimalkan membuat aplikasi berjalan di latar belakang dan bot tetap di server."
+ "notes": "Pembaruan kali ini: pemeriksaan pembaruan kini lewat GitHub agar lebih cepat dan stabil. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: pemeriksaan pembaruan kini lewat GitHub agar lebih cepat dan stabil. Silakan perbarui ke versi terbaru."
 }

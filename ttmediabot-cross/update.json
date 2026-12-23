@@ -1,12 +1,12 @@
 {
  "name": "TTMediaBot Cross",
- "version": "4.4.3",
- "versionName": "4.4.3",
- "versionCode": 4,
+ "version": "4.4.4",
+ "versionName": "4.4.4",
+ "versionCode": 5,
  "url": "https://drive.usercontent.google.com/download?id=1c8FUWZcsfNhxHeWutyGu-g04jZ0X5pfO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1c8FUWZcsfNhxHeWutyGu-g04jZ0X5pfO&export=download&confirm=t",
- "sha256": "85f3fc8ca44119e2e8a6bdeef072fcb3982f15d1afcda76e379f5861352c0f7a",
- "size": 49208411,
- "notes": "Volume dan bass bs masing-masing sampai lima juta, angka ditambah suara semakin besar dan bass semakin tebal tidak cempreng. Perintah bass sekarang bs.",
- "changelog": "Volume dan bass bs masing-masing sampai lima juta, angka ditambah suara semakin besar dan bass semakin tebal tidak cempreng. Perintah bass sekarang bs."
+ "sha256": "328774da5e17d290c7cc52072ffb1aa33fa6eff45ca6fa8f52891ccdfa3bf69f",
+ "size": 49208379,
+ "notes": "Pembaruan kali ini: pemeriksaan pembaruan kini lewat GitHub agar lebih cepat dan stabil. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: pemeriksaan pembaruan kini lewat GitHub agar lebih cepat dan stabil. Silakan perbarui ke versi terbaru."
 }

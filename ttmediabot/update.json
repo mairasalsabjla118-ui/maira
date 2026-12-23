@@ -1,10 +1,10 @@
 {
  "name": "TTMediaBot",
- "version": "2.3.6",
- "versionCode": 237,
+ "version": "2.3.7",
+ "versionCode": 238,
  "url": "https://drive.usercontent.google.com/download?id=1MHjgTL5M7B5KHMuGm0XjxllyYtXkscmz&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1MHjgTL5M7B5KHMuGm0XjxllyYtXkscmz&export=download&confirm=t",
- "sha256": "f67925120addb258c1606f0e54b551660d7060e660e83a90a743ab6be04271bf",
- "size": 60331363,
- "notes": "Pembaruan otomatis lewat Google Drive ditambahkan. Aplikasi memeriksa pembaruan saat dibuka, paling sering sehari sekali."
+ "sha256": "5f7bfe6916070297d8dfc5b0389cdd8d0d3d2002565b46f3ffbe7da3de7e6c92",
+ "size": 60331335,
+ "notes": "Pembaruan kali ini: pemeriksaan pembaruan kini lewat GitHub agar lebih cepat dan stabil. Silakan perbarui ke versi terbaru."
 }

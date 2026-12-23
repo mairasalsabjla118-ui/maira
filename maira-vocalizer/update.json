@@ -1,12 +1,12 @@
 {
  "name": "Maira Vocalizer",
- "version": "1.6",
- "versionName": "1.6",
- "versionCode": 7,
+ "version": "1.7",
+ "versionName": "1.7",
+ "versionCode": 8,
  "url": "https://drive.usercontent.google.com/download?id=1DmCvNn2mBQY3zEpiclTZXc4lBtviGqor&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1DmCvNn2mBQY3zEpiclTZXc4lBtviGqor&export=download&confirm=t",
- "sha256": "a5f5af5a3d96e39ffd4d47820b8f6574d34ea20bf34dc8334b9fcb24069b477b",
+ "sha256": "455c7dfa9fce47c5ae713130a0240142fe865ba3d18010865be399099d714e2e",
  "size": 82293565,
- "notes": "Suara satu dan dua sama-sama langsung responsif, berganti suara tidak delay. Info pengembang di halaman utama.",
- "changelog": "Suara satu dan dua sama-sama langsung responsif, berganti suara tidak delay. Info pengembang di halaman utama."
+ "notes": "Pembaruan kali ini: pemeriksaan pembaruan kini lewat GitHub agar lebih cepat dan stabil. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: pemeriksaan pembaruan kini lewat GitHub agar lebih cepat dan stabil. Silakan perbarui ke versi terbaru."
 }

@@ -1,12 +1,12 @@
 {
  "name": "Alia Murotal Bot",
- "version": "1.2",
- "versionName": "1.2",
- "versionCode": 3,
+ "version": "1.3",
+ "versionName": "1.3",
+ "versionCode": 4,
  "url": "https://drive.usercontent.google.com/download?id=10L3-ZfbpcLgf_bO2rubMb0lpQ3p5qJkT&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=10L3-ZfbpcLgf_bO2rubMb0lpQ3p5qJkT&export=download&confirm=t",
- "sha256": "11e7be025016e16755310df537d67403fb4e277a5d23c1c43aada9bd15317450",
- "size": 44262895,
- "notes": "Bantuan alia sekarang bahasa Indonesia dan terbaca, status server disesuaikan: diberhentikan keluar tidak terhubung, dijalankan terbaca terhubung sesuai server. Yuk perbarui!",
- "changelog": "Bantuan alia sekarang bahasa Indonesia dan terbaca, status server disesuaikan: diberhentikan keluar tidak terhubung, dijalankan terbaca terhubung sesuai server. Yuk perbarui!"
+ "sha256": "a729b3fdeef8fcbd477e616ac6e5dfd75cbe54eb1e657a7fc72cb9168e66541e",
+ "size": 44262887,
+ "notes": "Pembaruan kali ini: pemeriksaan pembaruan kini lewat GitHub agar lebih cepat dan stabil. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: pemeriksaan pembaruan kini lewat GitHub agar lebih cepat dan stabil. Silakan perbarui ke versi terbaru."
 }
