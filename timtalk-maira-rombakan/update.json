@@ -1,12 +1,12 @@
 {
  "name": "TimTalk Maira Rombakan",
- "version": "2026.11.70",
- "versionName": "2026.11.70",
- "versionCode": 235,
+ "version": "2026.11.71",
+ "versionName": "2026.11.71",
+ "versionCode": 236,
  "url": "https://drive.usercontent.google.com/download?id=1--gO9JTPtRJkv_F4-xuLATchctfDj5le&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1--gO9JTPtRJkv_F4-xuLATchctfDj5le&export=download&confirm=t",
- "sha256": "3b4fa55e8c5fceb01b5e818866ca32bb0a50f00e951027370d41004255ce2411",
- "size": 121316373,
- "notes": "Pembaruan kali ini: perbaikan pemutaran lagu di bot supaya tidak keputus-nyambung, dan ukuran aplikasi lebih kecil. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: perbaikan pemutaran lagu di bot supaya tidak keputus-nyambung, dan ukuran aplikasi lebih kecil. Silakan perbarui ke versi terbaru."
+ "sha256": "470c82e000a244985ff6a2bdd9311a1c8d2ca4b93cef16559e96dc88d919121b",
+ "size": 121320469,
+ "notes": "Pembaruan kali ini: peredam bising mikrofon diperkuat dan ada Peredam Bising Custom 0 sampai 100 supaya tidak doubling. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: peredam bising mikrofon diperkuat dan ada Peredam Bising Custom 0 sampai 100 supaya tidak doubling. Silakan perbarui ke versi terbaru."
 }
