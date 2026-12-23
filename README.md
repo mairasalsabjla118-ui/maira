@@ -11,6 +11,7 @@ Update jarak jauh semua aplikasi Sabihis dari Lampung. Setiap folder berisi `upd
 | [Hafalan Qur'an Tuna Netra](hafalan-qur-an-tuna-netra/update.json) | 3.5 | 29 |
 | [Input Suara Maira](input-suara-maira/update.json) | 2.1 | 12 |
 | [Keyboard Tuna Netra Sabihis](keyboard-tuna-netra-sabihis/update.json) | 1.3 | 4 |
+| [Maira Guard Bot](maira-guard-bot/update.json) | 1.0 | 1 |
 | [Maira Media Bot](maira-media-bot/update.json) | 1.3 | 4 |
 | [Maira Music Player Bot](maira-music-player-bot/update.json) | 2.56 | 256 |
 | [Maira TV Radio](maira-tv-radio/update.json) | 1.4 | 5 |
