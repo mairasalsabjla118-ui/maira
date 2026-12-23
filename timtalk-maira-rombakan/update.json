@@ -1,12 +1,12 @@
 {
  "name": "TimTalk Maira Rombakan",
- "version": "2026.11.65",
- "versionName": "2026.11.65",
- "versionCode": 230,
+ "version": "2026.11.66",
+ "versionName": "2026.11.66",
+ "versionCode": 231,
  "url": "https://drive.usercontent.google.com/download?id=1--gO9JTPtRJkv_F4-xuLATchctfDj5le&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1--gO9JTPtRJkv_F4-xuLATchctfDj5le&export=download&confirm=t",
- "sha256": "72f4251dcfd596f54ef1b25679a06efea432f4f537f4e6bec2bdc1fbe3f737b6",
- "size": 108762242,
- "notes": "Pembaruan kali ini: pemeriksaan pembaruan kini lewat GitHub agar lebih cepat dan stabil. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: pemeriksaan pembaruan kini lewat GitHub agar lebih cepat dan stabil. Silakan perbarui ke versi terbaru."
+ "sha256": "ee5734eb6dabd920cca9179df15e365e10df5368f761ef9ce08f077730d90329",
+ "size": 108745858,
+ "notes": "Pembaruan kali ini: Obrolan Pribadi seperti jalur pribadi TeamTalk semula, pesan suara dihilangkan, mikrofon bawaan mati. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: Obrolan Pribadi seperti jalur pribadi TeamTalk semula, pesan suara dihilangkan, mikrofon bawaan mati. Silakan perbarui ke versi terbaru."
 }
