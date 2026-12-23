@@ -1,12 +1,12 @@
 {
  "name": "TimTalk Maira Rombakan",
- "version": "2026.11.71",
- "versionName": "2026.11.71",
- "versionCode": 236,
+ "version": "2026.11.72",
+ "versionName": "2026.11.72",
+ "versionCode": 237,
  "url": "https://drive.usercontent.google.com/download?id=1--gO9JTPtRJkv_F4-xuLATchctfDj5le&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1--gO9JTPtRJkv_F4-xuLATchctfDj5le&export=download&confirm=t",
- "sha256": "470c82e000a244985ff6a2bdd9311a1c8d2ca4b93cef16559e96dc88d919121b",
+ "sha256": "52a5559f8b91de3c76799b4899612f2b877604d078717885d1e765c88b46ebcd",
  "size": 121320469,
- "notes": "Pembaruan kali ini: peredam bising mikrofon diperkuat dan ada Peredam Bising Custom 0 sampai 100 supaya tidak doubling. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: peredam bising mikrofon diperkuat dan ada Peredam Bising Custom 0 sampai 100 supaya tidak doubling. Silakan perbarui ke versi terbaru."
+ "notes": "Pembaruan kali ini: perbaikan crash aplikasi. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: perbaikan crash aplikasi. Silakan perbarui ke versi terbaru."
 }
