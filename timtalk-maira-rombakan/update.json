@@ -1,12 +1,12 @@
 {
  "name": "TimTalk Maira Rombakan",
- "version": "2026.11.68",
- "versionName": "2026.11.68",
- "versionCode": 233,
+ "version": "2026.11.69",
+ "versionName": "2026.11.69",
+ "versionCode": 234,
  "url": "https://drive.usercontent.google.com/download?id=1--gO9JTPtRJkv_F4-xuLATchctfDj5le&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1--gO9JTPtRJkv_F4-xuLATchctfDj5le&export=download&confirm=t",
- "sha256": "0e5c8562ae77533923029442a9177dc15bfe5066d0e8d08d7f08173fd8b39f2e",
- "size": 191010286,
- "notes": "Pembaruan kali ini: perbaikan aplikasi. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: perbaikan aplikasi. Silakan perbarui ke versi terbaru."
+ "sha256": "a835966bb4a23efa06025d844a4181a17c44dd4808b7352a6998cbe129ea8ed6",
+ "size": 191014382,
+ "notes": "Pembaruan kali ini: perbaikan pemutaran lagu di bot. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: perbaikan pemutaran lagu di bot. Silakan perbarui ke versi terbaru."
 }
