@@ -1,0 +1,13 @@
+{
+ "name": "Hafalan Qur'an Tuna Netra",
+ "releases": [
+  {
+   "version": "3.4",
+   "versionCode": 28,
+   "url": "https://drive.usercontent.google.com/download?id=1oug0bgkCtkSA2gkPjUSdAal5Hzd6n26U&export=download&confirm=t",
+   "sha256": "0b78cf5962b4b374f2448ef5a020eb1fe5f168fe1a703579af64ae81c0dfeac2",
+   "size": 14365314,
+   "notes": "Baru di versi 3.4: jadwal sholat diakuratkan sama seperti Tim Talk Media Streamer, dihitung di HP cara Kementerian Agama dari lokasi HP pemasang, tanpa internet. Audio adzan juga disamakan: pilihan Suara Adzan Unduhan, Adzan Subuh Unduhan, Sirine Imsak Unduhan, dan Tarhim Unduhan di Pengaturan Jadwal Sholat, ketuk untuk mengunduh, memakai, dan mendengar contohnya."
+  }
+ ]
+}

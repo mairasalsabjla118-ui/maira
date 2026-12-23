@@ -1,0 +1,15 @@
+{
+ "name": "Input Suara Maira",
+ "version": "2.0",
+ "versionCode": 11,
+ "url": "https://drive.usercontent.google.com/download?id=15V8x3Hrg39jZkzXm6MHCdcsZUQvnieUN&export=download&confirm=t",
+ "ppkUrl": "https://drive.usercontent.google.com/download?id=15V8x3Hrg39jZkzXm6MHCdcsZUQvnieUN&export=download&confirm=t",
+ "ppkSha256": "eb70c804a5446bae7f3de542d63e18b5eeca289ed10da26680fb42e883696ef6",
+ "ppkSize": 59320,
+ "luaUrl": "https://drive.usercontent.google.com/download?id=1fqEhna4hAOA9DBowlcYJus6atkhUhCt1&export=download&confirm=t",
+ "luaSha256": "2312eba860db4205eba941f088daaaab3d12cfae7e8fdf9d02a73006c475e2aa",
+ "luaSize": 82181,
+ "sha256": "eb70c804a5446bae7f3de542d63e18b5eeca289ed10da26680fb42e883696ef6",
+ "size": 59320,
+ "notes": "Loader enkripsi diperbaiki supaya benar-benar terbuka di Jiswo. Impor manual sekali dari berkas ini bila versi terpasang gagal dibuka."
+}

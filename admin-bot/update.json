@@ -1,0 +1,12 @@
+{
+ "name": "Admin Bot",
+ "version": "1.1",
+ "versionName": "1.1",
+ "versionCode": 2,
+ "url": "https://drive.usercontent.google.com/download?id=14Ke1-u8kfR496KiBgHcdaP6P_kbaes9f&export=download&confirm=t",
+ "apkUrl": "https://drive.usercontent.google.com/download?id=14Ke1-u8kfR496KiBgHcdaP6P_kbaes9f&export=download&confirm=t",
+ "sha256": "5e8e546bd822f011aad891048fc3bdc1199e8520923757e49c01f36a3bd847c0",
+ "size": 26973887,
+ "notes": "Pembaruan keamanan: file TT sekarang tanpa sandi, sandi hanya dikirim lewat pesan pribadi.",
+ "changelog": "Pembaruan keamanan: file TT sekarang tanpa sandi, sandi hanya dikirim lewat pesan pribadi."
+}

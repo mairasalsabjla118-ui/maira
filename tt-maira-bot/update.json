@@ -1,0 +1,10 @@
+{
+ "name": "TT Maira Bot",
+ "version": "1.8.8",
+ "versionCode": 23,
+ "url": "https://drive.usercontent.google.com/download?id=1rErFBvFx3Rd7G5F9bppjSrUn44cBvxrP&export=download&confirm=t",
+ "apkUrl": "https://drive.usercontent.google.com/download?id=1rErFBvFx3Rd7G5F9bppjSrUn44cBvxrP&export=download&confirm=t",
+ "sha256": "29db6ea1200dd10f3769c6276a3416cb2c3f303b7cf9c46f6017d90f9e1013df",
+ "size": 22999746,
+ "notes": "Pembaruan otomatis lewat Google Drive ditambahkan. Aplikasi memeriksa pembaruan saat dibuka, paling sering sehari sekali."
+}

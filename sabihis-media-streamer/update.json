@@ -1,0 +1,21 @@
+{
+ "releases": [
+  {
+   "version": "1.9",
+   "versionCode": 10,
+   "prerelease": false,
+   "notes": {
+    "title": "Sabihis Media Streamer 1.9",
+    "items": [
+     "Putuskan menutup koneksi bot sepenuhnya, tidak ada bot sisa di server",
+     "Bahasa utama Indonesia"
+    ]
+   },
+   "android": {
+    "file": "https://drive.usercontent.google.com/download?id=1riHCeQMAJAAOPd066ryR3trrJ04n_1CV&export=download&confirm=t",
+    "sha256": "b6aeea3c6c8800d3451920773a3f989ae70efaaea252d61760e0e0af9c4d5ae4",
+    "size": 5825317
+   }
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "name": "TT Box",
+ "version": "1.2",
+ "versionCode": 3,
+ "url": "https://drive.usercontent.google.com/download?id=1In-DX3iIA-OEcigqtK1TfuW1VqKoBgIT&export=download&confirm=t",
+ "apkUrl": "https://drive.usercontent.google.com/download?id=1In-DX3iIA-OEcigqtK1TfuW1VqKoBgIT&export=download&confirm=t",
+ "sha256": "1e5d6c2667839e09c55ae74cdf58fe8aad44814c8534657c267c5f0cc272bbe3",
+ "size": 49210707,
+ "notes": "Perbaikan suara tersendat-sendat, bot tetap jalan saat aplikasi lain dibuka, volume 1 sedang dan volume 5 keras."
+}

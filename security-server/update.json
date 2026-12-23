@@ -1,0 +1,10 @@
+{
+ "name": "Security Server",
+ "version": "2.8.1",
+ "versionCode": 34,
+ "url": "https://drive.usercontent.google.com/download?id=1RGk5CdDWsRMJMRxIGNqbUCfM6re-0Wdh&export=download&confirm=t",
+ "apkUrl": "https://drive.usercontent.google.com/download?id=1RGk5CdDWsRMJMRxIGNqbUCfM6re-0Wdh&export=download&confirm=t",
+ "sha256": "da2ea666cf27026107bed5e52145f35638098f78875de05cfdf22fa58ae10fb7",
+ "size": 61941,
+ "notes": "Pembaruan otomatis lewat Google Drive ditambahkan. Aplikasi memeriksa pembaruan saat dibuka, paling sering sehari sekali."
+}

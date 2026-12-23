@@ -1,0 +1,9 @@
+{
+ "app": "Maira Music Player Bot",
+ "version": "2.55",
+ "versionCode": 255,
+ "url": "https://drive.usercontent.google.com/download?id=1jyCv2YDfCQdI94D057s7KuUv-Y6ZEHxC&export=download&confirm=t",
+ "sha256": "126536ffab1642acae0d6a7cff5fef3a25e8ce8207d1801e42960be81a662ff3",
+ "size": 52676563,
+ "notes": "Pembaruan otomatis sekarang lewat Google Drive. Aplikasi memeriksa versi baru saat dibuka dan menawarkan unduh serta pasang bila ada versi lebih baru."
+}

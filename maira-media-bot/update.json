@@ -1,0 +1,10 @@
+{
+ "name": "Maira Media Bot",
+ "version": "1.2",
+ "versionCode": 3,
+ "url": "https://drive.usercontent.google.com/download?id=1Y6URsyy1l_eSxJPgorJ5iUC19hmGGBaQ&export=download&confirm=t",
+ "apkUrl": "https://drive.usercontent.google.com/download?id=1Y6URsyy1l_eSxJPgorJ5iUC19hmGGBaQ&export=download&confirm=t",
+ "sha256": "3dd3d9ae74fa145bd8699b87db165c30b2640fe58b4016fa937161e96571caf5",
+ "size": 49299239,
+ "notes": "Versi 1.2: perintah tts teks dibacakan suara natural dari server di saluran, misalnya tts halo. Pengaturan Suara TTS di Menu: suara gratis dari server tanpa kunci (Gadis, Ardi, Siti, Dimas, Tuti, Jajang, Yasmin, Osman, Aria, Jenny, Guy, Christopher) dengan contoh putar, atau ElevenLabs dengan kunci API sendiri (Dapatkan, Cek Kunci API, Simpan). Orang masuk disambut suara Halo nama selamat datang, orang keluar diumumkan, bisa dimatikan di pengaturan yang sama."
+}
