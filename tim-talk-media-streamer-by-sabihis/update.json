@@ -1,12 +1,12 @@
 {
  "name": "Tim Talk Media Streamer by Sabihis",
- "version": "1.48",
- "versionName": "1.48",
- "versionCode": 49,
+ "version": "1.49",
+ "versionName": "1.49",
+ "versionCode": 50,
  "url": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
- "sha256": "228866ce51462bb07465dd91927d93e2cb5545d25dcc3b1c8c661abe1d4a5350",
- "size": 76658034,
- "notes": "Pembaruan kali ini: murotal kini ada 5 qori wanita (Hj. Maria Ulfah lengkap 30 juz, Maghfirah M. Hussein, Rodziah Abdulrahman, Sapinah Mamat, dan Rogayah Sulong), dipilih di Pengaturan Al-Qur'an. Perintah sb kini global: ketik sb sekali sambutan mati semua server, ketik sb lagi sambutan aktif semua server, dan bawaannya sambutan mati. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: murotal kini ada 5 qori wanita (Hj. Maria Ulfah lengkap 30 juz, Maghfirah M. Hussein, Rodziah Abdulrahman, Sapinah Mamat, dan Rogayah Sulong), dipilih di Pengaturan Al-Qur'an. Perintah sb kini global: ketik sb sekali sambutan mati semua server, ketik sb lagi sambutan aktif semua server, dan bawaannya sambutan mati. Silakan perbarui ke versi terbaru."
+ "sha256": "b36a05be22fc5cf1c3b8bc10eb1343ce0415bf1a63318b70b9362abd98b08c42",
+ "size": 76660294,
+ "notes": "Pembaruan kali ini: perbaikan gagal menghubungi server. Maira Bridge, Bot Pembicara, dan bot musik kini mencari alamat server segar tiap percobaan, port UDP bisa diatur terpisah, dan bila server tidak menjawab percobaan dibatasi 5 kali lalu berhenti dengan keterangan jelas, log tidak penuh pengulangan. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: perbaikan gagal menghubungi server. Maira Bridge, Bot Pembicara, dan bot musik kini mencari alamat server segar tiap percobaan, port UDP bisa diatur terpisah, dan bila server tidak menjawab percobaan dibatasi 5 kali lalu berhenti dengan keterangan jelas, log tidak penuh pengulangan. Silakan perbarui ke versi terbaru."
 }
