@@ -1,12 +1,12 @@
 {
  "name": "TimTalk Maira Rombakan",
- "version": "2026.11.73",
- "versionName": "2026.11.73",
- "versionCode": 238,
+ "version": "2026.11.74",
+ "versionName": "2026.11.74",
+ "versionCode": 239,
  "url": "https://drive.usercontent.google.com/download?id=1--gO9JTPtRJkv_F4-xuLATchctfDj5le&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1--gO9JTPtRJkv_F4-xuLATchctfDj5le&export=download&confirm=t",
- "sha256": "72989091819ec11b906e3e6e8f7e54738db863cce06cae00e539b6844e1f3cb2",
+ "sha256": "920a0bfd2830c0eeba9486e4a4863037824174193ac98e4e97568aab4a622214",
  "size": 121320469,
- "notes": "Pembaruan kali ini: anti doubling diperkuat supaya suara speaker tidak kembali lagi. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: anti doubling diperkuat supaya suara speaker tidak kembali lagi. Silakan perbarui ke versi terbaru."
+ "notes": "Pembaruan kali ini: perbaikan Maira Bridge dan Bot Pembicara yang gagal menghubungi server dan mengulang terus. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: perbaikan Maira Bridge dan Bot Pembicara yang gagal menghubungi server dan mengulang terus. Silakan perbarui ke versi terbaru."
 }
