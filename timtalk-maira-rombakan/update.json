@@ -1,12 +1,12 @@
 {
  "name": "TimTalk Maira Rombakan",
- "version": "2026.11.72",
- "versionName": "2026.11.72",
- "versionCode": 237,
+ "version": "2026.11.73",
+ "versionName": "2026.11.73",
+ "versionCode": 238,
  "url": "https://drive.usercontent.google.com/download?id=1--gO9JTPtRJkv_F4-xuLATchctfDj5le&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1--gO9JTPtRJkv_F4-xuLATchctfDj5le&export=download&confirm=t",
- "sha256": "52a5559f8b91de3c76799b4899612f2b877604d078717885d1e765c88b46ebcd",
+ "sha256": "72989091819ec11b906e3e6e8f7e54738db863cce06cae00e539b6844e1f3cb2",
  "size": 121320469,
- "notes": "Pembaruan kali ini: perbaikan crash aplikasi. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: perbaikan crash aplikasi. Silakan perbarui ke versi terbaru."
+ "notes": "Pembaruan kali ini: anti doubling diperkuat supaya suara speaker tidak kembali lagi. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: anti doubling diperkuat supaya suara speaker tidak kembali lagi. Silakan perbarui ke versi terbaru."
 }
