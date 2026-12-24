@@ -2,12 +2,12 @@
  "name": "Hafalan Qur'an Tuna Netra",
  "releases": [
   {
-   "version": "3.5",
-   "versionCode": 29,
+   "version": "3.6",
+   "versionCode": 30,
    "url": "https://drive.usercontent.google.com/download?id=1oug0bgkCtkSA2gkPjUSdAal5Hzd6n26U&export=download&confirm=t",
-   "sha256": "0017c19632be76eadfa896eb73e90626d82e37cac333b4ad523dd70115a567ce",
-   "size": 14365314,
-   "notes": "Pembaruan kali ini: pemeriksaan pembaruan kini lewat GitHub agar lebih cepat dan stabil. Silakan perbarui ke versi terbaru."
+   "sha256": "f7e4de1a442be95c13932f81881c117dcf6f63dcbfd68ec6e17f9fa84e18002b",
+   "size": 23962601,
+   "notes": "Baru di versi 3.6: Jadwal Sholat Pintar Lengkap masuk ke Hafalan, semua fiturnya lengkap. Jadwal hari ini, besok, 7 hari, dan 30 hari, salat berikutnya, pengingat latar belakang, murotal, kalender Hijriah dan puasa, doa dan dzikir, panduan ibadah, tasbih bersuara, catatan salat, zakat, kalender Islam setahun, perjalanan qasar jamak, pilih kabupaten/kota dari 514 kabupaten/kota di 38 provinsi, arah kiblat, dan pustaka azan tarhim. Kalender dan jadwal mengikuti lokasi kamu dan bisa disesuaikan dengan kabupaten atau kota tempat tinggalmu, tidak hanya Lampung."
   }
  ]
 }
