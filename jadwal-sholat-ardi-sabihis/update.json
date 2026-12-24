@@ -1,12 +1,12 @@
 {
  "name": "Jadwal Sholat Pintar",
- "version": "1.1",
- "versionName": "1.1",
- "versionCode": 2,
+ "version": "1.2",
+ "versionName": "1.2",
+ "versionCode": 3,
  "url": "https://drive.usercontent.google.com/download?id=11hcmL-zs5-I0MBz6073hW-jmSIC4RgM5&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11hcmL-zs5-I0MBz6073hW-jmSIC4RgM5&export=download&confirm=t",
- "sha256": "a85c3ef6a3da5834b12df4bfb8d73897bb0ee98141819ca5a196f0d1c73d877a",
+ "sha256": "8ebd1bcb1615ff579fde857bab7597d2288ca890e264d13628593cd48e28bddc",
  "size": 9618264,
- "notes": "Nama aplikasi diganti menjadi Jadwal Sholat Pintar. Isi, menu, dan kredit pengembang tetap sama.",
- "changelog": "Nama aplikasi diganti menjadi Jadwal Sholat Pintar. Isi, menu, dan kredit pengembang tetap sama."
+ "notes": "Cek Pembaruan langsung memunculkan dialog pembaruan: ada versi baru ditawarkan, tidak ada diumumkan tidak ada. Aplikasi dibuka langsung memeriksa dan menawarkan pembaruan bila ada.",
+ "changelog": "Cek Pembaruan langsung memunculkan dialog pembaruan: ada versi baru ditawarkan, tidak ada diumumkan tidak ada. Aplikasi dibuka langsung memeriksa dan menawarkan pembaruan bila ada."
 }
