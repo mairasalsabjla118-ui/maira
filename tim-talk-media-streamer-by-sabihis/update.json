@@ -1,12 +1,12 @@
 {
  "name": "Tim Talk Media Streamer by Sabihis",
- "version": "1.49",
- "versionName": "1.49",
- "versionCode": 50,
+ "version": "1.50",
+ "versionName": "1.50",
+ "versionCode": 51,
  "url": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
- "sha256": "b36a05be22fc5cf1c3b8bc10eb1343ce0415bf1a63318b70b9362abd98b08c42",
- "size": 76660294,
- "notes": "Pembaruan kali ini: perbaikan gagal menghubungi server. Maira Bridge, Bot Pembicara, dan bot musik kini mencari alamat server segar tiap percobaan, port UDP bisa diatur terpisah, dan bila server tidak menjawab percobaan dibatasi 5 kali lalu berhenti dengan keterangan jelas, log tidak penuh pengulangan. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: perbaikan gagal menghubungi server. Maira Bridge, Bot Pembicara, dan bot musik kini mencari alamat server segar tiap percobaan, port UDP bisa diatur terpisah, dan bila server tidak menjawab percobaan dibatasi 5 kali lalu berhenti dengan keterangan jelas, log tidak penuh pengulangan. Silakan perbarui ke versi terbaru."
+ "sha256": "1a0890d19ce3e1551f96693fedb9675fa10228875d80c10a0c313ce46e51284b",
+ "size": 76659674,
+ "notes": "Pembaruan kali ini: Maira Bridge dan Bot Pembicara dinormalkan. Keduanya kini bisa menghubungi server seperti umumnya, bisa menjalankan beberapa server sekaligus, dan kalau putus menyambung lagi secara wajar tanpa tulisan percobaan. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: Maira Bridge dan Bot Pembicara dinormalkan. Keduanya kini bisa menghubungi server seperti umumnya, bisa menjalankan beberapa server sekaligus, dan kalau putus menyambung lagi secara wajar tanpa tulisan percobaan. Silakan perbarui ke versi terbaru."
 }
