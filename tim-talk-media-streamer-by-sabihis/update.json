@@ -1,12 +1,12 @@
 {
  "name": "Tim Talk Media Streamer by Sabihis",
- "version": "1.50",
- "versionName": "1.50",
- "versionCode": 51,
+ "version": "1.51",
+ "versionName": "1.51",
+ "versionCode": 52,
  "url": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
- "sha256": "1a0890d19ce3e1551f96693fedb9675fa10228875d80c10a0c313ce46e51284b",
- "size": 76659674,
- "notes": "Pembaruan kali ini: Maira Bridge dan Bot Pembicara dinormalkan. Keduanya kini bisa menghubungi server seperti umumnya, bisa menjalankan beberapa server sekaligus, dan kalau putus menyambung lagi secara wajar tanpa tulisan percobaan. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: Maira Bridge dan Bot Pembicara dinormalkan. Keduanya kini bisa menghubungi server seperti umumnya, bisa menjalankan beberapa server sekaligus, dan kalau putus menyambung lagi secara wajar tanpa tulisan percobaan. Silakan perbarui ke versi terbaru."
+ "sha256": "3239aba7f288dfb5b73cb947cb5e755884759e7ef3defa27f615b6ec2cba62c8",
+ "size": 76664794,
+ "notes": "Pembaruan kali ini: perbaikan masuk Maira Bridge dan Bot Pembicara. Keduanya kini bisa masuk dan menghubungi server seperti umumnya, bisa menjalankan beberapa server sekaligus. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: perbaikan masuk Maira Bridge dan Bot Pembicara. Keduanya kini bisa masuk dan menghubungi server seperti umumnya, bisa menjalankan beberapa server sekaligus. Silakan perbarui ke versi terbaru."
 }
