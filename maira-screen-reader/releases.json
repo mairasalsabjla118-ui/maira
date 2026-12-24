@@ -1,21 +1,21 @@
 [
  {
   "name": "Maira Screen Reader",
-  "version": "20261224",
-  "versionName": "20261224",
-  "versionCode": 237,
+  "version": "20261224.1",
+  "versionName": "20261224.1",
+  "versionCode": 238,
   "url": "https://drive.usercontent.google.com/download?id=11XAqB-_OeUILPlJXiXQTHv_TXYWlRYF5&export=download&confirm=t",
   "apkUrl": "https://drive.usercontent.google.com/download?id=11XAqB-_OeUILPlJXiXQTHv_TXYWlRYF5&export=download&confirm=t",
-  "sha256": "34467936ae7446196b186805e3b08ff0bcc917620235fc940fb78d34b43a29ec",
-  "size": 85278598,
-  "notes": "Maira Screen Reader versi 20261224: rombakan nama milik Sabihis dari Lampung, fungsi sama termasuk unduh ekstensi Plugin Maira, Peralatan Maira, Pengaturan Lanjutan Maira dan pusat pengguna, mesin teks ke suara Vocalizer Maira ditanam di dalam aplikasi menggantikan Xunfei dan eSpeak bawaan (model Suara Maira Satu dan Dua diunduh sekali saat pertama dipakai lalu offline), bisa terpasang berdampingan dengan aplikasi lama, grup komunitas WhatsApp 087840423954, pembaruan jarak jauh GitHub.",
-  "changelog": "Maira Screen Reader versi 20261224: rombakan nama milik Sabihis dari Lampung, fungsi sama termasuk unduh ekstensi Plugin Maira, Peralatan Maira, Pengaturan Lanjutan Maira dan pusat pengguna, mesin teks ke suara Vocalizer Maira ditanam di dalam aplikasi menggantikan Xunfei dan eSpeak bawaan (model Suara Maira Satu dan Dua diunduh sekali saat pertama dipakai lalu offline), bisa terpasang berdampingan dengan aplikasi lama, grup komunitas WhatsApp 087840423954, pembaruan jarak jauh GitHub.",
-  "tag_name": "20261224",
-  "body": "Maira Screen Reader versi 20261224: rombakan nama milik Sabihis dari Lampung, fungsi sama termasuk unduh ekstensi Plugin Maira, Peralatan Maira, Pengaturan Lanjutan Maira dan pusat pengguna, mesin teks ke suara Vocalizer Maira ditanam di dalam aplikasi menggantikan Xunfei dan eSpeak bawaan (model Suara Maira Satu dan Dua diunduh sekali saat pertama dipakai lalu offline), bisa terpasang berdampingan dengan aplikasi lama, grup komunitas WhatsApp 087840423954, pembaruan jarak jauh GitHub.",
+  "sha256": "b434ec477c06d53a1874dd57107f81a6e034a4273f359a1e31cb0827eb8812d9",
+  "size": 85270406,
+  "notes": "Maira Screen Reader versi 20261224.1: perbaikan aplikasi mentok di logo saat dibuka, gerbang pemeriksaan tanda tangan suntikan mod dimatikan supaya aplikasi langsung jalan. Hapus dulu versi 20261224 yang mentok, lalu pasang versi ini manual sekali, sesudah itu pembaruan berikutnya jarak jauh GitHub.",
+  "changelog": "Maira Screen Reader versi 20261224.1: perbaikan aplikasi mentok di logo saat dibuka, gerbang pemeriksaan tanda tangan suntikan mod dimatikan supaya aplikasi langsung jalan. Hapus dulu versi 20261224 yang mentok, lalu pasang versi ini manual sekali, sesudah itu pembaruan berikutnya jarak jauh GitHub.",
+  "tag_name": "20261224.1",
+  "body": "Maira Screen Reader versi 20261224.1: perbaikan aplikasi mentok di logo saat dibuka, gerbang pemeriksaan tanda tangan suntikan mod dimatikan supaya aplikasi langsung jalan. Hapus dulu versi 20261224 yang mentok, lalu pasang versi ini manual sekali, sesudah itu pembaruan berikutnya jarak jauh GitHub.",
   "assets": [
    {
-    "name": "Maira-Screen-Reader-20261224.apk",
-    "size": 85278598,
+    "name": "Maira-Screen-Reader-20261224.1.apk",
+    "size": 85270406,
     "download_count": 0,
     "browser_download_url": "https://drive.usercontent.google.com/download?id=11XAqB-_OeUILPlJXiXQTHv_TXYWlRYF5&export=download&confirm=t"
    }
