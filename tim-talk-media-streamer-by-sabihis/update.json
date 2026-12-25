@@ -1,12 +1,12 @@
 {
  "name": "Tim Talk Media Streamer by Sabihis",
- "version": "1.54",
- "versionName": "1.54",
- "versionCode": 55,
+ "version": "1.55",
+ "versionName": "1.55",
+ "versionCode": 56,
  "url": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
- "sha256": "68fdbc90b458fd671aa11f50e20a710dc2e67925acee54cf1ae8436b71b2f4c8",
- "size": 76671006,
- "notes": "Pembaruan kali ini: perbaikan pemutaran lagu album dan antrean. Lagu diputar sampai selesai dulu baru beralih ke lagu berikutnya, sesudah selesai otomatis lanjut lagu berikutnya tidak mengulang lagu yang sama, dan lagu tetap jalan tidak putus saat layar HP mati. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: perbaikan pemutaran lagu album dan antrean. Lagu diputar sampai selesai dulu baru beralih ke lagu berikutnya, sesudah selesai otomatis lanjut lagu berikutnya tidak mengulang lagu yang sama, dan lagu tetap jalan tidak putus saat layar HP mati. Silakan perbarui ke versi terbaru."
+ "sha256": "24015888dff2354d883a970ac6acc2ae3df86ce34b9b3a7ecfa6219dc05675c9",
+ "size": 76672042,
+ "notes": "Pembaruan kali ini: perbaikan pengumuman jam dan baterai. Jam bisa diumumkan tiap 5, 10, 15, 30, atau 60 menit sekali, baterai tiap 5, 10, 15, 20, 25, 30, 40, atau 50 persen sekali, pilihan yang diketuk langsung diumumkan sekali lalu berkala, dan suara duet Gadis dan Ardi terdengar dua-duanya. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: perbaikan pengumuman jam dan baterai. Jam bisa diumumkan tiap 5, 10, 15, 30, atau 60 menit sekali, baterai tiap 5, 10, 15, 20, 25, 30, 40, atau 50 persen sekali, pilihan yang diketuk langsung diumumkan sekali lalu berkala, dan suara duet Gadis dan Ardi terdengar dua-duanya. Silakan perbarui ke versi terbaru."
 }
