@@ -1,12 +1,12 @@
 {
  "name": "Alisa Player",
- "version": "1.0",
- "versionName": "1.0",
- "versionCode": 1,
+ "version": "1.1",
+ "versionName": "1.1",
+ "versionCode": 2,
  "url": "https://drive.usercontent.google.com/download?id=1HvU_H8hG8bsZD_QDiqCxHdAu_wwisGLO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1HvU_H8hG8bsZD_QDiqCxHdAu_wwisGLO&export=download&confirm=t",
- "sha256": "53582075b95e42ded77032f9de4b4511cc282c7bd5f82c8f695468d4096fcada",
- "size": 5981182,
- "notes": "Alisa Player versi pertama. Bot musik TeamTalk dengan Fitur Lanjutan Alisa yang langsung terbuka: pesan saluran, pesan siaran, pesan pribadi, pengumuman suara, timer tidur, jadwal berhenti, dan vote skip. Halaman utama bersih hanya server tersimpan, tab bawah Favorit, Server, Tambah Server, Log Bot, dan Opsi Lainnya di pojok kanan atas. Dikembangkan oleh Sabihis dari Lampung.",
- "changelog": "Alisa Player versi pertama. Bot musik TeamTalk dengan Fitur Lanjutan Alisa yang langsung terbuka: pesan saluran, pesan siaran, pesan pribadi, pengumuman suara, timer tidur, jadwal berhenti, dan vote skip. Halaman utama bersih hanya server tersimpan, tab bawah Favorit, Server, Tambah Server, Log Bot, dan Opsi Lainnya di pojok kanan atas. Dikembangkan oleh Sabihis dari Lampung."
+ "sha256": "6e4c6e7f10c0c806a6c5eb4f41a34138afbcfb736de6939888d8c4b66df65fc5",
+ "size": 5989374,
+ "notes": "Alisa Player 1.1. Pengaturan dikembalikan seperti aslinya. Pembicaraan Bot langsung terbuka: pesan pribadi, saluran, siaran, bicara mikrofon lewat bot, gabung server, pengumuman suara, jadwal, dan vote skip. Ubah Nama Klien tersedia, bawaan Alisa Player. Dikembangkan oleh Sabihis dari Lampung.",
+ "changelog": "Alisa Player 1.1. Pengaturan dikembalikan seperti aslinya. Pembicaraan Bot langsung terbuka: pesan pribadi, saluran, siaran, bicara mikrofon lewat bot, gabung server, pengumuman suara, jadwal, dan vote skip. Ubah Nama Klien tersedia, bawaan Alisa Player. Dikembangkan oleh Sabihis dari Lampung."
 }
