@@ -1,12 +1,12 @@
 {
  "name": "Tim Talk Media Streamer by Sabihis",
- "version": "1.55",
- "versionName": "1.55",
- "versionCode": 56,
+ "version": "1.56",
+ "versionName": "1.56",
+ "versionCode": 57,
  "url": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
- "sha256": "24015888dff2354d883a970ac6acc2ae3df86ce34b9b3a7ecfa6219dc05675c9",
- "size": 76672042,
- "notes": "Pembaruan kali ini: perbaikan pengumuman jam dan baterai. Jam bisa diumumkan tiap 5, 10, 15, 30, atau 60 menit sekali, baterai tiap 5, 10, 15, 20, 25, 30, 40, atau 50 persen sekali, pilihan yang diketuk langsung diumumkan sekali lalu berkala, dan suara duet Gadis dan Ardi terdengar dua-duanya. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: perbaikan pengumuman jam dan baterai. Jam bisa diumumkan tiap 5, 10, 15, 30, atau 60 menit sekali, baterai tiap 5, 10, 15, 20, 25, 30, 40, atau 50 persen sekali, pilihan yang diketuk langsung diumumkan sekali lalu berkala, dan suara duet Gadis dan Ardi terdengar dua-duanya. Silakan perbarui ke versi terbaru."
+ "sha256": "27846a2878ed40850ff1e71417dd399976e73cce2bcbf191a963aa6c8076d911",
+ "size": 76674722,
+ "notes": "Pembaruan kali ini: pilihan pengumuman baterai sekarang berupa centang. Selang 5, 10, 15, 20, 25, 30, 40, dan 50 persen bisa dicentang lebih dari satu sekaligus atau centang semuanya, lalu ketuk Simpan supaya tersimpan dan berjalan, atau Batal untuk membatalkan perubahan. Pengumuman suhu HP juga diperbaiki supaya andal. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: pilihan pengumuman baterai sekarang berupa centang. Selang 5, 10, 15, 20, 25, 30, 40, dan 50 persen bisa dicentang lebih dari satu sekaligus atau centang semuanya, lalu ketuk Simpan supaya tersimpan dan berjalan, atau Batal untuk membatalkan perubahan. Pengumuman suhu HP juga diperbaiki supaya andal. Silakan perbarui ke versi terbaru."
 }
