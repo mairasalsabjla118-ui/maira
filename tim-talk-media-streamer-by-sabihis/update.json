@@ -1,12 +1,12 @@
 {
  "name": "Tim Talk Media Streamer by Sabihis",
- "version": "1.58",
- "versionName": "1.58",
- "versionCode": 59,
+ "version": "1.59",
+ "versionName": "1.59",
+ "versionCode": 60,
  "url": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
- "sha256": "0ed9243d35abe83e06bbe595747ba00a96b5282066deefa5f254b35206bbe8ba",
- "size": 69380030,
- "notes": "Pembaruan kali ini: perbaikan pemutaran YouTube. Lagu yang kemarin gagal diputar karena YouTube meminta masuk akun sekarang dicoba lewat jalan pemutaran yang benar, dan ada jalan cadangan lain bila jalan pertama ditolak. Bila YouTube di jaringan Anda tetap meminta masuk akun, sekarang ada Pengaturan, Cookies YouTube, Impor Cookies YouTube. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: perbaikan pemutaran YouTube. Lagu yang kemarin gagal diputar karena YouTube meminta masuk akun sekarang dicoba lewat jalan pemutaran yang benar, dan ada jalan cadangan lain bila jalan pertama ditolak. Bila YouTube di jaringan Anda tetap meminta masuk akun, sekarang ada Pengaturan, Cookies YouTube, Impor Cookies YouTube. Silakan perbarui ke versi terbaru."
+ "sha256": "b4cbda112be4014910638b51fee1690e643a719aa4bbbf29533e5b55f6572f4e",
+ "size": 71953882,
+ "notes": "Pembaruan kali ini: Login Akun YouTube di Opsi Lainnya. Ketuk Opsi Lainnya, Login Akun YouTube, masuk dengan akun YouTube Anda sendiri di halaman resmi Google, sesudah masuk bot langsung memakainya bila YouTube meminta masuk akun. Pencarian dan pemutaran sekarang YouTube Indonesia, bahasa Indonesia negara Indonesia, hasil sesuai lagu yang dicari. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: Login Akun YouTube di Opsi Lainnya. Ketuk Opsi Lainnya, Login Akun YouTube, masuk dengan akun YouTube Anda sendiri di halaman resmi Google, sesudah masuk bot langsung memakainya bila YouTube meminta masuk akun. Pencarian dan pemutaran sekarang YouTube Indonesia, bahasa Indonesia negara Indonesia, hasil sesuai lagu yang dicari. Silakan perbarui ke versi terbaru."
 }
