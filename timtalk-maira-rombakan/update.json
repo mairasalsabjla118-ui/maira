@@ -1,12 +1,12 @@
 {
  "name": "TimTalk Maira Rombakan",
- "version": "2026.11.77",
- "versionName": "2026.11.77",
- "versionCode": 242,
+ "version": "2026.11.78",
+ "versionName": "2026.11.78",
+ "versionCode": 243,
  "url": "https://drive.usercontent.google.com/download?id=1--gO9JTPtRJkv_F4-xuLATchctfDj5le&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1--gO9JTPtRJkv_F4-xuLATchctfDj5le&export=download&confirm=t",
- "sha256": "c180c9554006b9db063bcb1d7d4e899c3b0854ef152be96b215ca5fe4e73263c",
- "size": 121324565,
- "notes": "Pembaruan kali ini: perbaikan pemutaran YouTube di bot Tim Talk Media Streamer Menu Bot yang ditolak YouTube, ditambah jalan cadangan baru dan Impor Cookies YouTube di Opsi Lainnya bot. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: perbaikan pemutaran YouTube di bot Tim Talk Media Streamer Menu Bot yang ditolak YouTube, ditambah jalan cadangan baru dan Impor Cookies YouTube di Opsi Lainnya bot. Silakan perbarui ke versi terbaru."
+ "sha256": "4ebcc1ec101bf3be4adf5c60f7d280bd310a218588f319747addd22703b2380e",
+ "size": 96752427,
+ "notes": "Pembaruan kali ini: Menu Bot dihapus, TimTalk Maira dikhususkan untuk TeamTalk biasa saja. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: Menu Bot dihapus, TimTalk Maira dikhususkan untuk TeamTalk biasa saja. Silakan perbarui ke versi terbaru."
 }
