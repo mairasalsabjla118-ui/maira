@@ -1,12 +1,12 @@
 {
  "name": "Tim Talk Media Streamer by Sabihis",
- "version": "1.53",
- "versionName": "1.53",
- "versionCode": 54,
+ "version": "1.54",
+ "versionName": "1.54",
+ "versionCode": 55,
  "url": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
- "sha256": "dd40e224f54405c28edf8a058c7b89ff1853959495b883124eea007cf5fa4d85",
- "size": 76669186,
- "notes": "Pembaruan kali ini: perbaikan speaker Maira Bridge dan Bot Pembicara supaya benar-benar bisa mendengarkan suara orang di dalam server lewat bot, dan speaker tiap server bisa dinyalakan atau dimatikan sendiri. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: perbaikan speaker Maira Bridge dan Bot Pembicara supaya benar-benar bisa mendengarkan suara orang di dalam server lewat bot, dan speaker tiap server bisa dinyalakan atau dimatikan sendiri. Silakan perbarui ke versi terbaru."
+ "sha256": "68fdbc90b458fd671aa11f50e20a710dc2e67925acee54cf1ae8436b71b2f4c8",
+ "size": 76671006,
+ "notes": "Pembaruan kali ini: perbaikan pemutaran lagu album dan antrean. Lagu diputar sampai selesai dulu baru beralih ke lagu berikutnya, sesudah selesai otomatis lanjut lagu berikutnya tidak mengulang lagu yang sama, dan lagu tetap jalan tidak putus saat layar HP mati. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: perbaikan pemutaran lagu album dan antrean. Lagu diputar sampai selesai dulu baru beralih ke lagu berikutnya, sesudah selesai otomatis lanjut lagu berikutnya tidak mengulang lagu yang sama, dan lagu tetap jalan tidak putus saat layar HP mati. Silakan perbarui ke versi terbaru."
 }
