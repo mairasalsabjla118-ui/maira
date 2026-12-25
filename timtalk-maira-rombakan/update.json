@@ -1,12 +1,12 @@
 {
  "name": "TimTalk Maira Rombakan",
- "version": "2026.11.75",
- "versionName": "2026.11.75",
- "versionCode": 240,
+ "version": "2026.11.76",
+ "versionName": "2026.11.76",
+ "versionCode": 241,
  "url": "https://drive.usercontent.google.com/download?id=1--gO9JTPtRJkv_F4-xuLATchctfDj5le&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1--gO9JTPtRJkv_F4-xuLATchctfDj5le&export=download&confirm=t",
- "sha256": "614af914f647046fdf0c53f6d1977432a1fd3808e5ea1d4ad80c50e8380c545d",
+ "sha256": "c02aa74cdd2aa02f74d42af567a9c8d4c6e37f54c3b6d72695b26b5f3ede9b96",
  "size": 121320469,
- "notes": "Pembaruan kali ini: perbaikan volume TT Box, volume nol sekarang senyap dan skalanya 0 sampai 5000000. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: perbaikan volume TT Box, volume nol sekarang senyap dan skalanya 0 sampai 5000000. Silakan perbarui ke versi terbaru."
+ "notes": "Pembaruan kali ini: perbaikan Anti Doubling dan Peredam Bising, termasuk Custom, supaya benar-benar berfungsi di mikrofon server. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: perbaikan Anti Doubling dan Peredam Bising, termasuk Custom, supaya benar-benar berfungsi di mikrofon server. Silakan perbarui ke versi terbaru."
 }
