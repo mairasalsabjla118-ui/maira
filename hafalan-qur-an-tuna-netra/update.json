@@ -2,12 +2,12 @@
  "name": "Hafalan Qur'an Tuna Netra",
  "releases": [
   {
-   "version": "3.8",
-   "versionCode": 32,
+   "version": "3.9",
+   "versionCode": 33,
    "url": "https://drive.usercontent.google.com/download?id=1oug0bgkCtkSA2gkPjUSdAal5Hzd6n26U&export=download&confirm=t",
-   "sha256": "10d9657cd535a95212ab75984833745c0d6ac9318ce8faba2820c999267b267c",
+   "sha256": "440ba431511c64d0dfd14e17493415ab6c4c980bcb41ca56b3580ca8e405196d",
    "size": 23995369,
-   "notes": "Baru di versi 3.8: Kalender Islam sekarang bisa diatur. Di Kalender Hijriah dan di Jadwal Sholat ada menu Atur Kalender Islam: tanpa penyesuaian hisab bawaan, maju 1 atau 2 hari, atau mundur 1 atau 2 hari, mengikuti rukyat atau keputusan di daerah kamu. Penyesuaiannya mengubah tanggal Hijriah, awal Ramadan, Idul Fitri, Idul Adha, hari besar Islam, kalender Islam setahun, dan puasa sunnah, dan tersimpan sesudah aplikasi dibuka lagi. Kalender tetap mengikuti kecamatan, kabupaten atau kota, dan provinsi yang kamu pilih. Aplikasi juga sekarang bisa dipasang dan dipakai di lebih banyak HP, mulai Android 5 ke atas, bukan hanya Android 8 ke atas. Di HP lama notifikasi, getaran, izin, dan kalender disesuaikan supaya tidak gagal jalan. Fitur hafalan, satu Jadwal Sholat lengkap, lokasi tiga tingkat, Pengaturan Qori, dan pengingat tetap seperti sebelumnya, data dan pengaturan tersimpan tidak hilang."
+   "notes": "Baru di versi 3.9: susunan aplikasi dirapikan. Halaman utama khusus hafalan Qur'an, Juz 30, ayat, tasbih, dan fitur ibadah lainnya. Pengaturan tidak di bawah lagi, dipindah ke Opsi Lainnya di pojok kanan atas, isinya Info Tentang, Pengaturan, dan Cek Pembaruan. Tasbih dan Jadwal Sholat tetap dipisah sendiri-sendiri. Kalender Islam ada di dalam Jadwal Sholat berupa tanggal Hijriah hari ini, misalnya Sabtu, 16 Rajab 1448 Hijriah, diketuk untuk mengatur mau dikurangi atau ditambahkan harinya, maju atau mundur satu sampai dua hari, dan tersimpan. Tidak ada lagi tulisan Kembali ke Menu Utama di mana pun, cukup tekan Kembali sekali langsung kembali. Khusus saat menghafal Al-Qur'an, hafalan Juz 30, dan murotal tetap ada Kembali ke Daftar Surah. Fitur hafalan ayat dan qori, lokasi provinsi kabupaten kecamatan, pengingat, dan dukungan Android 5 ke atas tetap seperti sebelumnya, data dan pengaturan tidak hilang."
   }
  ]
 }
