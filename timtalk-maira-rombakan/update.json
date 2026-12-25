@@ -1,12 +1,12 @@
 {
  "name": "TimTalk Maira Rombakan",
- "version": "2026.11.76",
- "versionName": "2026.11.76",
- "versionCode": 241,
+ "version": "2026.11.77",
+ "versionName": "2026.11.77",
+ "versionCode": 242,
  "url": "https://drive.usercontent.google.com/download?id=1--gO9JTPtRJkv_F4-xuLATchctfDj5le&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1--gO9JTPtRJkv_F4-xuLATchctfDj5le&export=download&confirm=t",
- "sha256": "c02aa74cdd2aa02f74d42af567a9c8d4c6e37f54c3b6d72695b26b5f3ede9b96",
- "size": 121320469,
- "notes": "Pembaruan kali ini: perbaikan Anti Doubling dan Peredam Bising, termasuk Custom, supaya benar-benar berfungsi di mikrofon server. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: perbaikan Anti Doubling dan Peredam Bising, termasuk Custom, supaya benar-benar berfungsi di mikrofon server. Silakan perbarui ke versi terbaru."
+ "sha256": "c180c9554006b9db063bcb1d7d4e899c3b0854ef152be96b215ca5fe4e73263c",
+ "size": 121324565,
+ "notes": "Pembaruan kali ini: perbaikan pemutaran YouTube di bot Tim Talk Media Streamer Menu Bot yang ditolak YouTube, ditambah jalan cadangan baru dan Impor Cookies YouTube di Opsi Lainnya bot. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: perbaikan pemutaran YouTube di bot Tim Talk Media Streamer Menu Bot yang ditolak YouTube, ditambah jalan cadangan baru dan Impor Cookies YouTube di Opsi Lainnya bot. Silakan perbarui ke versi terbaru."
 }
