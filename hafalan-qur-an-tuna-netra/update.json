@@ -2,12 +2,12 @@
  "name": "Hafalan Qur'an Tuna Netra",
  "releases": [
   {
-   "version": "3.7",
-   "versionCode": 31,
+   "version": "3.8",
+   "versionCode": 32,
    "url": "https://drive.usercontent.google.com/download?id=1oug0bgkCtkSA2gkPjUSdAal5Hzd6n26U&export=download&confirm=t",
-   "sha256": "ea02d43409ea375ac459c2697ef3e80cf39cb98e50819e12b29933d11ede02ee",
-   "size": 23991273,
-   "notes": "Baru di versi 3.7: Jadwal Sholat sekarang hanya satu, tidak ada lagi dua jadwal sholat yang membingungkan. Namanya cukup Jadwal Sholat, isinya lengkap: jadwal hari ini, besok, 7 hari, dan 30 hari, salat berikutnya, pengingat latar belakang, murotal, kalender Hijriah dan puasa, doa dan dzikir, panduan ibadah, tasbih bersuara, catatan salat, zakat, kalender Islam setahun, perjalanan qasar jamak, arah kiblat, dan pustaka azan tarhim. Tombol Kembali dari Jadwal Sholat langsung kembali ke menu utama sekali tekan. Lokasi bisa dipilih lengkap tiga tingkat: kecamatan, kabupaten atau kota, dan provinsi. Ada 7285 kecamatan di 514 kabupaten/kota dan 38 provinsi seluruh Indonesia, bisa dicari namanya atau dipilih bertingkat, contohnya Kecamatan Pugung, Kabupaten Tanggamus, Lampung. Jadwal sholat, kalender Hijriah, azan, tarhim, dan pengingat mengikuti lokasi kamu dan semuanya bisa disesuaikan sendiri, termasuk metode perhitungan, mazhab Asar, ihtiyath, dan suara azan tarhim tiap jadwal. Pilihan qori hafalan per ayat dan qori murotal sekarang disatukan di Pengaturan Aplikasi, menu Pengaturan Qori, dan bisa dicari namanya. Pengingat tetap seperti sebelumnya, pilihan qori dan lokasi tersimpan tidak hilang."
+   "sha256": "10d9657cd535a95212ab75984833745c0d6ac9318ce8faba2820c999267b267c",
+   "size": 23995369,
+   "notes": "Baru di versi 3.8: Kalender Islam sekarang bisa diatur. Di Kalender Hijriah dan di Jadwal Sholat ada menu Atur Kalender Islam: tanpa penyesuaian hisab bawaan, maju 1 atau 2 hari, atau mundur 1 atau 2 hari, mengikuti rukyat atau keputusan di daerah kamu. Penyesuaiannya mengubah tanggal Hijriah, awal Ramadan, Idul Fitri, Idul Adha, hari besar Islam, kalender Islam setahun, dan puasa sunnah, dan tersimpan sesudah aplikasi dibuka lagi. Kalender tetap mengikuti kecamatan, kabupaten atau kota, dan provinsi yang kamu pilih. Aplikasi juga sekarang bisa dipasang dan dipakai di lebih banyak HP, mulai Android 5 ke atas, bukan hanya Android 8 ke atas. Di HP lama notifikasi, getaran, izin, dan kalender disesuaikan supaya tidak gagal jalan. Fitur hafalan, satu Jadwal Sholat lengkap, lokasi tiga tingkat, Pengaturan Qori, dan pengingat tetap seperti sebelumnya, data dan pengaturan tersimpan tidak hilang."
   }
  ]
 }
