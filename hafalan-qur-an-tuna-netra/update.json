@@ -2,12 +2,12 @@
  "name": "Hafalan Qur'an Tuna Netra",
  "releases": [
   {
-   "version": "3.9",
-   "versionCode": 33,
+   "version": "3.10",
+   "versionCode": 34,
    "url": "https://drive.usercontent.google.com/download?id=1oug0bgkCtkSA2gkPjUSdAal5Hzd6n26U&export=download&confirm=t",
-   "sha256": "440ba431511c64d0dfd14e17493415ab6c4c980bcb41ca56b3580ca8e405196d",
-   "size": 23995369,
-   "notes": "Baru di versi 3.9: susunan aplikasi dirapikan. Halaman utama khusus hafalan Qur'an, Juz 30, ayat, tasbih, dan fitur ibadah lainnya. Pengaturan tidak di bawah lagi, dipindah ke Opsi Lainnya di pojok kanan atas, isinya Info Tentang, Pengaturan, dan Cek Pembaruan. Tasbih dan Jadwal Sholat tetap dipisah sendiri-sendiri. Kalender Islam ada di dalam Jadwal Sholat berupa tanggal Hijriah hari ini, misalnya Sabtu, 16 Rajab 1448 Hijriah, diketuk untuk mengatur mau dikurangi atau ditambahkan harinya, maju atau mundur satu sampai dua hari, dan tersimpan. Tidak ada lagi tulisan Kembali ke Menu Utama di mana pun, cukup tekan Kembali sekali langsung kembali. Khusus saat menghafal Al-Qur'an, hafalan Juz 30, dan murotal tetap ada Kembali ke Daftar Surah. Fitur hafalan ayat dan qori, lokasi provinsi kabupaten kecamatan, pengingat, dan dukungan Android 5 ke atas tetap seperti sebelumnya, data dan pengaturan tidak hilang."
+   "sha256": "714e29d43224482d96016baeb6d9d673013858c803a7bbdd74266b87c8f40238",
+   "size": 23999465,
+   "notes": "Baru di versi 3.10: Jadwal Sholat sekarang terpisah khusus jadwal hari ini dan kalender Indonesia serta Hijriah, lokasinya tampil misalnya Kecamatan Pugung. Tiap waktu sholat bisa diketuk untuk memilih pengingat dari bawaan HP, notifikasi, online, atau yang sudah terunduh, ada Putar Pratinjau, Jadikan Pengingat, Batal, dan Simpan, tiap jadwal bisa beda. Di dalam Jadwal Sholat ada Opsi Lainnya, isinya Pengaturan Jadwal Sholat dan Pengaturan Kalender Hijriah. Kalender Hijriah diatur di situ, bisa dikurangi, ditambah, dimajukan, atau dimundurkan, dan tersimpan. Pengingat azan, pustaka azan dan tarhim, murotal pengingat sebelum azan, dan panduan singkat ada di Pengaturan Jadwal Sholat. Isi lain seperti murotal, doa dan dzikir, panduan ibadah, tasbih digital bersuara, catatan salat, zakat, kalender Islam setahun, dan perjalanan qasar jamak dipindah ke menu utama disusun rapi. Info pengembang dijadikan satu di Info Tentang, termasuk Bang Ardi dari Jawa Timur dengan nomor WhatsAppnya, kredit Sabihis dan Salsabila tetap. Opsi Lainnya cukup begitu saja tanpa keterangan. Tidak ada tulisan Kembali ke Menu Utama, tekan Kembali sekali langsung kembali, Kembali ke Daftar Surah hanya saat menghafal, Juz 30, dan murotal. Data dan pengaturan tidak hilang."
   }
  ]
 }
