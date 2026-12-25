@@ -1,12 +1,12 @@
 {
  "name": "Tim Talk Media Streamer by Sabihis",
- "version": "1.56",
- "versionName": "1.56",
- "versionCode": 57,
+ "version": "1.57",
+ "versionName": "1.57",
+ "versionCode": 58,
  "url": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
- "sha256": "27846a2878ed40850ff1e71417dd399976e73cce2bcbf191a963aa6c8076d911",
- "size": 76674722,
- "notes": "Pembaruan kali ini: pilihan pengumuman baterai sekarang berupa centang. Selang 5, 10, 15, 20, 25, 30, 40, dan 50 persen bisa dicentang lebih dari satu sekaligus atau centang semuanya, lalu ketuk Simpan supaya tersimpan dan berjalan, atau Batal untuk membatalkan perubahan. Pengumuman suhu HP juga diperbaiki supaya andal. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: pilihan pengumuman baterai sekarang berupa centang. Selang 5, 10, 15, 20, 25, 30, 40, dan 50 persen bisa dicentang lebih dari satu sekaligus atau centang semuanya, lalu ketuk Simpan supaya tersimpan dan berjalan, atau Batal untuk membatalkan perubahan. Pengumuman suhu HP juga diperbaiki supaya andal. Silakan perbarui ke versi terbaru."
+ "sha256": "ab8432c373be0cab05bd06abce17dfcceabeea41ac59adb2df67e83437758863",
+ "size": 76751754,
+ "notes": "Pembaruan kali ini: pengumuman sekarang bisa memakai TTS lokal HP Anda, semua mesin TTS yang terpasang tampil untuk dipilih, ada kecepatan, nada, volume, dan Tes Suara, lalu Simpan atau Batal; berlaku untuk sambutan, jam, baterai, suhu, dan semua yang diucapkan. Jadwal sholat bertambah qori azan, qori Al-Qur'an, dan qori tarhim, lokasi bisa diatur provinsi, kabupaten/kota, lalu kecamatan, dan ada pengingat sebelum azan murotal, tarhim, lalu azan. Alarm Pengingat diperbaiki dengan pengulangan menit dicentang, nada dari notifikasi HP atau musik perangkat, dan volume alarm. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: pengumuman sekarang bisa memakai TTS lokal HP Anda, semua mesin TTS yang terpasang tampil untuk dipilih, ada kecepatan, nada, volume, dan Tes Suara, lalu Simpan atau Batal; berlaku untuk sambutan, jam, baterai, suhu, dan semua yang diucapkan. Jadwal sholat bertambah qori azan, qori Al-Qur'an, dan qori tarhim, lokasi bisa diatur provinsi, kabupaten/kota, lalu kecamatan, dan ada pengingat sebelum azan murotal, tarhim, lalu azan. Alarm Pengingat diperbaiki dengan pengulangan menit dicentang, nada dari notifikasi HP atau musik perangkat, dan volume alarm. Silakan perbarui ke versi terbaru."
 }
