@@ -1,12 +1,12 @@
 {
  "name": "Tim Talk Media Streamer by Sabihis",
- "version": "1.51",
- "versionName": "1.51",
- "versionCode": 52,
+ "version": "1.52",
+ "versionName": "1.52",
+ "versionCode": 53,
  "url": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
- "sha256": "3239aba7f288dfb5b73cb947cb5e755884759e7ef3defa27f615b6ec2cba62c8",
- "size": 76664794,
- "notes": "Pembaruan kali ini: perbaikan masuk Maira Bridge dan Bot Pembicara. Keduanya kini bisa masuk dan menghubungi server seperti umumnya, bisa menjalankan beberapa server sekaligus. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: perbaikan masuk Maira Bridge dan Bot Pembicara. Keduanya kini bisa masuk dan menghubungi server seperti umumnya, bisa menjalankan beberapa server sekaligus. Silakan perbarui ke versi terbaru."
+ "sha256": "3390b6423df9c658fd6cffa7e369a2052034158e4d0f89887729cb29fe1248d4",
+ "size": 76667986,
+ "notes": "Pembaruan kali ini: mikrofon Maira Bridge dan Bot Pembicara kini keras dan jelas, speakernya bisa mendengarkan suara server lewat bot, pengumuman sambutan dan baterai mengikuti saklarnya (dinyalakan nyala, dimatikan mati), dan qori wanita murotal ditambah Syarifah Khasif Fadzilah serta Hj. Wafiq Azizah. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: mikrofon Maira Bridge dan Bot Pembicara kini keras dan jelas, speakernya bisa mendengarkan suara server lewat bot, pengumuman sambutan dan baterai mengikuti saklarnya (dinyalakan nyala, dimatikan mati), dan qori wanita murotal ditambah Syarifah Khasif Fadzilah serta Hj. Wafiq Azizah. Silakan perbarui ke versi terbaru."
 }
