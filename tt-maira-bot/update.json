@@ -1,10 +1,12 @@
 {
  "name": "Extended",
- "version": "1.9.0",
- "versionCode": 25,
+ "version": "1.9.1",
+ "versionName": "1.9.1",
+ "versionCode": 26,
  "url": "https://drive.usercontent.google.com/download?id=1rErFBvFx3Rd7G5F9bppjSrUn44cBvxrP&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1rErFBvFx3Rd7G5F9bppjSrUn44cBvxrP&export=download&confirm=t",
- "sha256": "02b1bbb37c2e4264ee8694c077022974918d11ff222fb6cf302da2ecee833974",
+ "sha256": "31be51b3853839b3aecad586fb91d5250810c91af7095477c1d36c4c70b0a48e",
  "size": 23003842,
- "notes": "Pembaruan kali ini: nama aplikasi berubah menjadi Extended. Tampilan halaman utama dan susunan Pengaturan dirapikan seperti Tim Talk Media Streamer by Sabihis, tab bawah Server, Favorit, tambah server, dan Log Bot, menu Impor File TT ada di Opsi Lainnya. Perintah bot tetap sama seperti sebelumnya. Silakan perbarui ke versi terbaru."
+ "notes": "Pembaruan kali ini: pemutaran YouTube Indonesia diperbaiki, cari karaoke dan lagu biasa di aplikasi hasilnya relevan dari YouTube Indonesia, bahasa utama aplikasi Bahasa Indonesia, dan perintah bot tetap sama seperti sebelumnya. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: pemutaran YouTube Indonesia diperbaiki, cari karaoke dan lagu biasa di aplikasi hasilnya relevan dari YouTube Indonesia, bahasa utama aplikasi Bahasa Indonesia, dan perintah bot tetap sama seperti sebelumnya. Silakan perbarui ke versi terbaru."
 }
