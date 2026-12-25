@@ -1,12 +1,12 @@
 {
  "name": "Tim Talk Media Streamer by Sabihis",
- "version": "1.52",
- "versionName": "1.52",
- "versionCode": 53,
+ "version": "1.53",
+ "versionName": "1.53",
+ "versionCode": 54,
  "url": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
- "sha256": "3390b6423df9c658fd6cffa7e369a2052034158e4d0f89887729cb29fe1248d4",
- "size": 76667986,
- "notes": "Pembaruan kali ini: mikrofon Maira Bridge dan Bot Pembicara kini keras dan jelas, speakernya bisa mendengarkan suara server lewat bot, pengumuman sambutan dan baterai mengikuti saklarnya (dinyalakan nyala, dimatikan mati), dan qori wanita murotal ditambah Syarifah Khasif Fadzilah serta Hj. Wafiq Azizah. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: mikrofon Maira Bridge dan Bot Pembicara kini keras dan jelas, speakernya bisa mendengarkan suara server lewat bot, pengumuman sambutan dan baterai mengikuti saklarnya (dinyalakan nyala, dimatikan mati), dan qori wanita murotal ditambah Syarifah Khasif Fadzilah serta Hj. Wafiq Azizah. Silakan perbarui ke versi terbaru."
+ "sha256": "dd40e224f54405c28edf8a058c7b89ff1853959495b883124eea007cf5fa4d85",
+ "size": 76669186,
+ "notes": "Pembaruan kali ini: perbaikan speaker Maira Bridge dan Bot Pembicara supaya benar-benar bisa mendengarkan suara orang di dalam server lewat bot, dan speaker tiap server bisa dinyalakan atau dimatikan sendiri. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: perbaikan speaker Maira Bridge dan Bot Pembicara supaya benar-benar bisa mendengarkan suara orang di dalam server lewat bot, dan speaker tiap server bisa dinyalakan atau dimatikan sendiri. Silakan perbarui ke versi terbaru."
 }
