@@ -1,12 +1,12 @@
 {
  "name": "Extended",
- "version": "1.9.2",
- "versionName": "1.9.2",
- "versionCode": 27,
+ "version": "1.9.3",
+ "versionName": "1.9.3",
+ "versionCode": 28,
  "url": "https://drive.usercontent.google.com/download?id=1rErFBvFx3Rd7G5F9bppjSrUn44cBvxrP&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1rErFBvFx3Rd7G5F9bppjSrUn44cBvxrP&export=download&confirm=t",
- "sha256": "ebbe205610ef1a8b8a019e18f4c519d9096fbc49e1754a1699df977414350c60",
- "size": 23003842,
- "notes": "Pembaruan kali ini: tampilan halaman utama dirapikan seperti Tim Talk Media Streamer by Sabihis, halaman utama kosong bersih hanya daftar server tersimpan, tab bawah Favorit, Server, Tambah Server, dan Log Bot, pengaturan dan lainnya di Opsi Lainnya pojok kanan atas termasuk Impor File TT dan Cek Pembaruan. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: tampilan halaman utama dirapikan seperti Tim Talk Media Streamer by Sabihis, halaman utama kosong bersih hanya daftar server tersimpan, tab bawah Favorit, Server, Tambah Server, dan Log Bot, pengaturan dan lainnya di Opsi Lainnya pojok kanan atas termasuk Impor File TT dan Cek Pembaruan. Silakan perbarui ke versi terbaru."
+ "sha256": "ae8411c28e39d6006880cf079e01043afa9a1ac8f975cf2c1dee4275eaceda2f",
+ "size": 23007938,
+ "notes": "Pembaruan kali ini: pemutaran diperbaiki seperti bot pada umumnya, lagu dan karaoke yang dituju langsung bunyi, tidak berhenti di tengah, sesudah selesai lanjut lagu berikutnya tidak mengulang, layar mati tetap jalan, pencarian karaoke hanya menampilkan karaoke yang dituju dan bila gagal dikabarkan jujur tidak memutar lagu lain. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: pemutaran diperbaiki seperti bot pada umumnya, lagu dan karaoke yang dituju langsung bunyi, tidak berhenti di tengah, sesudah selesai lanjut lagu berikutnya tidak mengulang, layar mati tetap jalan, pencarian karaoke hanya menampilkan karaoke yang dituju dan bila gagal dikabarkan jujur tidak memutar lagu lain. Silakan perbarui ke versi terbaru."
 }
