@@ -1,12 +1,12 @@
 {
  "name": "TimTalk Maira Rombakan",
- "version": "2026.11.74",
- "versionName": "2026.11.74",
- "versionCode": 239,
+ "version": "2026.11.75",
+ "versionName": "2026.11.75",
+ "versionCode": 240,
  "url": "https://drive.usercontent.google.com/download?id=1--gO9JTPtRJkv_F4-xuLATchctfDj5le&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1--gO9JTPtRJkv_F4-xuLATchctfDj5le&export=download&confirm=t",
- "sha256": "920a0bfd2830c0eeba9486e4a4863037824174193ac98e4e97568aab4a622214",
+ "sha256": "614af914f647046fdf0c53f6d1977432a1fd3808e5ea1d4ad80c50e8380c545d",
  "size": 121320469,
- "notes": "Pembaruan kali ini: perbaikan Maira Bridge dan Bot Pembicara yang gagal menghubungi server dan mengulang terus. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: perbaikan Maira Bridge dan Bot Pembicara yang gagal menghubungi server dan mengulang terus. Silakan perbarui ke versi terbaru."
+ "notes": "Pembaruan kali ini: perbaikan volume TT Box, volume nol sekarang senyap dan skalanya 0 sampai 5000000. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: perbaikan volume TT Box, volume nol sekarang senyap dan skalanya 0 sampai 5000000. Silakan perbarui ke versi terbaru."
 }
