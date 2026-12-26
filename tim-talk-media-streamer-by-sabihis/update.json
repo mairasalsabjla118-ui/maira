@@ -1,12 +1,12 @@
 {
  "name": "Tim Talk Media Streamer by Sabihis",
- "version": "1.61",
- "versionName": "1.61",
- "versionCode": 62,
+ "version": "1.62",
+ "versionName": "1.62",
+ "versionCode": 63,
  "url": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
- "sha256": "bb665a3ff75a591ea3829cc4d6cd705dac6863a827c62d465115a7336ab3ead5",
- "size": 72445166,
- "notes": "Pembaruan kali ini: perbaikan pemutaran YouTube. Lagu yang kemarin gagal dengan pesan format tidak tersedia sesudah login sekarang memakai klien yang tidak butuh JavaScript runtime dan tidak kena DRM, dengan cadangan jalan anonim dan format bersuara apa pun yang tersedia. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: perbaikan pemutaran YouTube. Lagu yang kemarin gagal dengan pesan format tidak tersedia sesudah login sekarang memakai klien yang tidak butuh JavaScript runtime dan tidak kena DRM, dengan cadangan jalan anonim dan format bersuara apa pun yang tersedia. Silakan perbarui ke versi terbaru."
+ "sha256": "67ff9984fd7d4bbd1d9ebb2196c3d3da6057889c55eec60bc5c31bbf4aaddbef",
+ "size": 72446658,
+ "notes": "Pembaruan kali ini: pemutaran lebih cepat. Lagu lebih cepat bunyi, pindah ke lagu berikutnya dan sebelumnya lebih cepat, dan lagu yang sama tidak dimuat ulang dari awal. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: pemutaran lebih cepat. Lagu lebih cepat bunyi, pindah ke lagu berikutnya dan sebelumnya lebih cepat, dan lagu yang sama tidak dimuat ulang dari awal. Silakan perbarui ke versi terbaru."
 }
