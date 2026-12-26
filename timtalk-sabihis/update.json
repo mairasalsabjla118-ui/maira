@@ -1,12 +1,12 @@
 {
  "name": "TimTalk Sabihis",
- "version": "1.5",
- "versionName": "1.5",
- "versionCode": 6,
+ "version": "1.6",
+ "versionName": "1.6",
+ "versionCode": 7,
  "url": "https://drive.usercontent.google.com/download?id=1YaeewY10NmB2Fm1mPbHZtTUbgyYDyKJx&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1YaeewY10NmB2Fm1mPbHZtTUbgyYDyKJx&export=download&confirm=t",
- "sha256": "8841589b67f223e3d7a60de5f818372703356ccb24b0cdb4ea8543059021356f",
- "size": 97452973,
- "notes": "TimTalk Sabihis 1.5: perbaikan crash menjalankan TT Media Bot, penyebab asli ditampilkan di layar.",
- "changelog": "TimTalk Sabihis 1.5: perbaikan crash menjalankan TT Media Bot, penyebab asli ditampilkan di layar."
+ "sha256": "34bea4532ae1e2506ad6c7b9550c942b00151f9d505535125e142992bb4e4fab",
+ "size": 98059181,
+ "notes": "TimTalk Sabihis 1.6: perbaikan crash menjalankan TT Media Bot, library bot dipisah dari library aplikasi utama supaya tidak bentrok.",
+ "changelog": "TimTalk Sabihis 1.6: perbaikan crash menjalankan TT Media Bot, library bot dipisah dari library aplikasi utama supaya tidak bentrok."
 }
