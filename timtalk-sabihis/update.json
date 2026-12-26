@@ -1,12 +1,12 @@
 {
  "name": "TimTalk Sabihis",
- "version": "1.2",
- "versionName": "1.2",
- "versionCode": 3,
+ "version": "1.3",
+ "versionName": "1.3",
+ "versionCode": 4,
  "url": "https://drive.usercontent.google.com/download?id=1YaeewY10NmB2Fm1mPbHZtTUbgyYDyKJx&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1YaeewY10NmB2Fm1mPbHZtTUbgyYDyKJx&export=download&confirm=t",
- "sha256": "a70c7866d5e588481c160d63872b89e4e0b61ccfbd95a4e05a8108190b49649c",
+ "sha256": "1da9960c6511a4f65093dccc784186faea7d2dd3f1fc7c78cf7bc219e2a8f8eb",
  "size": 97448877,
- "notes": "TimTalk Sabihis 1.2: perbaikan crash saat aplikasi dibuka.",
- "changelog": "TimTalk Sabihis 1.2: perbaikan crash saat aplikasi dibuka."
+ "notes": "TimTalk Sabihis 1.3: perbaikan crash TT Media Bot, nama klien bawaan Sabihis.",
+ "changelog": "TimTalk Sabihis 1.3: perbaikan crash TT Media Bot, nama klien bawaan Sabihis."
 }
