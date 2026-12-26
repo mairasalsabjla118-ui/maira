@@ -9,7 +9,7 @@ Update jarak jauh semua aplikasi Sabihis dari Lampung. Setiap folder berisi `upd
 | [Alquran Sabihis](alquran-sabihis/update.json) | 1.9 | 10 |
 | [Dunia Langit & Pencari Hantu](dunia-langit-pencari-hantu/update.json) | 5.1 | 51 |
 | [Hafalan Qur'an Tuna Netra](hafalan-qur-an-tuna-netra/update.json) | 3.6 | 30 |
-| [Input Suara Maira](input-suara-maira/update.json) | 2.1 | 12 |
+| [Input Suara Maira](input-suara-maira/update.json) | 2.2 | 13 |
 | [Jadwal Sholat Pintar](jadwal-sholat-ardi-sabihis/update.json) | 1.2 | 3 |
 | [Keyboard Tuna Netra Sabihis](keyboard-tuna-netra-sabihis/update.json) | 1.3 | 4 |
 | [Maira Guard Bot](maira-guard-bot/update.json) | 1.0 | 1 |
