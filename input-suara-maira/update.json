@@ -1,15 +1,15 @@
 {
  "name": "Input Suara Maira",
- "version": "2.1",
- "versionCode": 12,
+ "version": "2.2",
+ "versionCode": 13,
  "url": "https://drive.usercontent.google.com/download?id=15V8x3Hrg39jZkzXm6MHCdcsZUQvnieUN&export=download&confirm=t",
  "ppkUrl": "https://drive.usercontent.google.com/download?id=15V8x3Hrg39jZkzXm6MHCdcsZUQvnieUN&export=download&confirm=t",
- "ppkSha256": "b9c53fa31619f6559e9277706cbc4f1f58282fd23a01bcb9120cdc5f58cc213e",
- "ppkSize": 59447,
+ "ppkSha256": "1bc536e9284a94014ac60f364fc0b1045ee4845a644dbf6485cd5b57912b31d4",
+ "ppkSize": 82164,
  "luaUrl": "https://drive.usercontent.google.com/download?id=1fqEhna4hAOA9DBowlcYJus6atkhUhCt1&export=download&confirm=t",
- "luaSha256": "8260557d789317e2685c20d52244bc298c38a8864cb1ccac6264c8aff7fb8035",
- "luaSize": 82308,
- "sha256": "b9c53fa31619f6559e9277706cbc4f1f58282fd23a01bcb9120cdc5f58cc213e",
- "size": 59447,
- "notes": "Pembaruan kali ini: pemeriksaan pembaruan kini lewat GitHub agar lebih cepat dan stabil. Silakan perbarui ke versi terbaru. Impor ulang manual sekali di Jiswo."
+ "luaSha256": "399c018a296394e7aada488686ef45b72ea9f26bc6ae0e2ecd362475bb0289ef",
+ "luaSize": 112406,
+ "sha256": "1bc536e9284a94014ac60f364fc0b1045ee4845a644dbf6485cd5b57912b31d4",
+ "size": 82164,
+ "notes": "Pembaruan versi 2.2: 24 instruksi bawaan dilengkapi rinciannya supaya lengkap dan tidak ada yang hilang. Ucapan panjang sekarang diolah utuh tidak terpotong, batas token AI dinaikkan dan hasil yang masih terpotong dilanjutkan otomatis sampai selesai. Saklar emoji bisa dimatikan bisa dihidupkan dan tersimpan: dimatikan emoji tidak muncul sama sekali, dihidupkan emoji muncul. Ada saklar Pakai Gemini tersendiri yang tersimpan: Gemini mati hasil bicara langsung dipakai tanpa AI dan diumumkan jelas, Gemini hidup seperti sebelumnya memakai kunci API pengguna sendiri. Silakan perbarui, lalu impor ulang manual sekali di Jiswo."
 }
