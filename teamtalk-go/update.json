@@ -1,12 +1,12 @@
 {
- "name": "TeamTalk Go",
- "version": "1.4.6",
- "versionName": "1.4.6",
- "versionCode": 40,
+ "name": "TimTalk Sabihis",
+ "version": "1.4.7",
+ "versionName": "1.4.7",
+ "versionCode": 41,
  "url": "https://drive.usercontent.google.com/download?id=1gSWEPT54KdIyX_9IJTwXOvOxIwfCp482&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1gSWEPT54KdIyX_9IJTwXOvOxIwfCp482&export=download&confirm=t",
- "sha256": "7e8f305cfd044673c6ef13e06413b7012a107a33700daf62d9558560ff025804",
+ "sha256": "6e59a84d2aaa5ec9fdd62463fbb4c713d49964a9b92d4215851b75feebf7881f",
  "size": 65096623,
- "notes": "TeamTalk Go 1.4.6 bahasa Indonesia semua layar termasuk masuk server, kata streaming tetap streaming, gabung Telegram dihilangkan, Tentang Sabihis dari Lampung.",
- "changelog": "TeamTalk Go 1.4.6 bahasa Indonesia semua layar termasuk masuk server, kata streaming tetap streaming, gabung Telegram dihilangkan, Tentang Sabihis dari Lampung."
+ "notes": "TimTalk Sabihis 1.4.7 nama aplikasi disesuaikan pengembang Sabihis dari Lampung, bot musik bahasa Indonesia semua, mikrofon nyala otomatis saat bicara, Periksa Pembaruan memeriksa pembaruan jarak jauh, nama klien bawaan TimTalk Sabihis.",
+ "changelog": "TimTalk Sabihis 1.4.7 nama aplikasi disesuaikan pengembang Sabihis dari Lampung, bot musik bahasa Indonesia semua, mikrofon nyala otomatis saat bicara, Periksa Pembaruan memeriksa pembaruan jarak jauh, nama klien bawaan TimTalk Sabihis."
 }
