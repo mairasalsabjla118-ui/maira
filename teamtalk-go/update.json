@@ -1,12 +1,12 @@
 {
  "name": "TeamTalk Go",
- "version": "1.4.5",
- "versionName": "1.4.5",
- "versionCode": 39,
+ "version": "1.4.6",
+ "versionName": "1.4.6",
+ "versionCode": 40,
  "url": "https://drive.usercontent.google.com/download?id=1gSWEPT54KdIyX_9IJTwXOvOxIwfCp482&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1gSWEPT54KdIyX_9IJTwXOvOxIwfCp482&export=download&confirm=t",
- "sha256": "06da8dd7a2184a4d647999626a2fd4f318fe8e6dbb415fbd153503cad3788820",
+ "sha256": "0b146733d1ee36bcb6d7be18f1a2d00a54e67b4dd2b6095c3e55598db8524534",
  "size": 65096623,
- "notes": "TeamTalk Go 1.4.5 bahasa Indonesia, pengembang Sabihis dari Lampung. Pasang manual sekali, berikutnya pembaruan jarak jauh.",
- "changelog": "TeamTalk Go 1.4.5 bahasa Indonesia, pengembang Sabihis dari Lampung. Pasang manual sekali, berikutnya pembaruan jarak jauh."
+ "notes": "TeamTalk Go 1.4.6 bahasa Indonesia semua layar termasuk masuk server, kata streaming tetap streaming, gabung Telegram dihilangkan, Tentang Sabihis dari Lampung.",
+ "changelog": "TeamTalk Go 1.4.6 bahasa Indonesia semua layar termasuk masuk server, kata streaming tetap streaming, gabung Telegram dihilangkan, Tentang Sabihis dari Lampung."
 }
