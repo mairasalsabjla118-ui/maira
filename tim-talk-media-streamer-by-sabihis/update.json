@@ -1,12 +1,12 @@
 {
  "name": "Tim Talk Media Streamer by Sabihis",
- "version": "1.59",
- "versionName": "1.59",
- "versionCode": 60,
+ "version": "1.60",
+ "versionName": "1.60",
+ "versionCode": 61,
  "url": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=17WvUZN41tXbFhCPdFhHHpdc83xIlmyWZ&export=download&confirm=t",
- "sha256": "b4cbda112be4014910638b51fee1690e643a719aa4bbbf29533e5b55f6572f4e",
- "size": 71953882,
- "notes": "Pembaruan kali ini: Login Akun YouTube di Opsi Lainnya. Ketuk Opsi Lainnya, Login Akun YouTube, masuk dengan akun YouTube Anda sendiri di halaman resmi Google, sesudah masuk bot langsung memakainya bila YouTube meminta masuk akun. Pencarian dan pemutaran sekarang YouTube Indonesia, bahasa Indonesia negara Indonesia, hasil sesuai lagu yang dicari. Silakan perbarui ke versi terbaru.",
- "changelog": "Pembaruan kali ini: Login Akun YouTube di Opsi Lainnya. Ketuk Opsi Lainnya, Login Akun YouTube, masuk dengan akun YouTube Anda sendiri di halaman resmi Google, sesudah masuk bot langsung memakainya bila YouTube meminta masuk akun. Pencarian dan pemutaran sekarang YouTube Indonesia, bahasa Indonesia negara Indonesia, hasil sesuai lagu yang dicari. Silakan perbarui ke versi terbaru."
+ "sha256": "e3687cc4a556dcb8c205894f4baf72d8a9d30bbebb2584cbddf979cd43be23f7",
+ "size": 72445058,
+ "notes": "Pembaruan kali ini: perbaikan login YouTube. Sudah login akun YouTube, cookies login sekarang benar-benar terbaca bot dan dipakai di semua jalan ekstraksi sejak jalan pertama, jadi lagu tidak ditolak lagi dengan pesan login untuk mengonfirmasi bukan bot. Silakan perbarui ke versi terbaru.",
+ "changelog": "Pembaruan kali ini: perbaikan login YouTube. Sudah login akun YouTube, cookies login sekarang benar-benar terbaca bot dan dipakai di semua jalan ekstraksi sejak jalan pertama, jadi lagu tidak ditolak lagi dengan pesan login untuk mengonfirmasi bukan bot. Silakan perbarui ke versi terbaru."
 }
