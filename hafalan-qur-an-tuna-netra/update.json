@@ -2,12 +2,12 @@
  "name": "Hafalan Qur'an Tuna Netra",
  "releases": [
   {
-   "version": "3.10",
-   "versionCode": 34,
+   "version": "3.11",
+   "versionCode": 35,
    "url": "https://drive.usercontent.google.com/download?id=1oug0bgkCtkSA2gkPjUSdAal5Hzd6n26U&export=download&confirm=t",
-   "sha256": "714e29d43224482d96016baeb6d9d673013858c803a7bbdd74266b87c8f40238",
-   "size": 23999465,
-   "notes": "Baru di versi 3.10: Jadwal Sholat sekarang terpisah khusus jadwal hari ini dan kalender Indonesia serta Hijriah, lokasinya tampil misalnya Kecamatan Pugung. Tiap waktu sholat bisa diketuk untuk memilih pengingat dari bawaan HP, notifikasi, online, atau yang sudah terunduh, ada Putar Pratinjau, Jadikan Pengingat, Batal, dan Simpan, tiap jadwal bisa beda. Di dalam Jadwal Sholat ada Opsi Lainnya, isinya Pengaturan Jadwal Sholat dan Pengaturan Kalender Hijriah. Kalender Hijriah diatur di situ, bisa dikurangi, ditambah, dimajukan, atau dimundurkan, dan tersimpan. Pengingat azan, pustaka azan dan tarhim, murotal pengingat sebelum azan, dan panduan singkat ada di Pengaturan Jadwal Sholat. Isi lain seperti murotal, doa dan dzikir, panduan ibadah, tasbih digital bersuara, catatan salat, zakat, kalender Islam setahun, dan perjalanan qasar jamak dipindah ke menu utama disusun rapi. Info pengembang dijadikan satu di Info Tentang, termasuk Bang Ardi dari Jawa Timur dengan nomor WhatsAppnya, kredit Sabihis dan Salsabila tetap. Opsi Lainnya cukup begitu saja tanpa keterangan. Tidak ada tulisan Kembali ke Menu Utama, tekan Kembali sekali langsung kembali, Kembali ke Daftar Surah hanya saat menghafal, Juz 30, dan murotal. Data dan pengaturan tidak hilang."
+   "sha256": "0f426eff8e98c1b6392a41058e10f17cbf6e2dcd523730d29dc1a0d249cde95b",
+   "size": 24359913,
+   "notes": "Baru di versi 3.11: lokasi Jadwal Sholat sekarang sampai desa. Urutan memilihnya provinsi, kabupaten atau kota, kecamatan, lalu desa. Ada 83762 desa dan kelurahan di 7285 kecamatan, 514 kabupaten/kota, dan 38 provinsi seluruh Indonesia, bisa dicari dengan mengetik nama desa, misalnya tangkit serdang, atau dipilih bertingkat. Desa yang dipilih tersimpan otomatis dan nama lokasi tampil lengkap, misalnya Desa Tangkit Serdang, Kecamatan Pugung, Kabupaten Tanggamus, Lampung. Jadwal sholat, kalender Hijriah, azan, tarhim, dan pengingat mengikuti lokasi ini. Jadwal mengikuti koordinat kabupaten atau kota terpilih, jadi bisa selisih sekitar satu menit dengan desa kamu. Susunan lain tetap sama. Data dan pengaturan tidak hilang."
   }
  ]
 }
