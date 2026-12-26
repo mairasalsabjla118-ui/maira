@@ -1,12 +1,12 @@
 {
- "name": "TimTalk Sabihis",
- "version": "1.4.7",
- "versionName": "1.4.7",
- "versionCode": 41,
+ "name": "TimTalk Windows Sabihis",
+ "version": "1.4.8",
+ "versionName": "1.4.8",
+ "versionCode": 42,
  "url": "https://drive.usercontent.google.com/download?id=1gSWEPT54KdIyX_9IJTwXOvOxIwfCp482&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1gSWEPT54KdIyX_9IJTwXOvOxIwfCp482&export=download&confirm=t",
- "sha256": "6e59a84d2aaa5ec9fdd62463fbb4c713d49964a9b92d4215851b75feebf7881f",
- "size": 65096623,
- "notes": "TimTalk Sabihis 1.4.7 nama aplikasi disesuaikan pengembang Sabihis dari Lampung, bot musik bahasa Indonesia semua, mikrofon nyala otomatis saat bicara, Periksa Pembaruan memeriksa pembaruan jarak jauh, nama klien bawaan TimTalk Sabihis.",
- "changelog": "TimTalk Sabihis 1.4.7 nama aplikasi disesuaikan pengembang Sabihis dari Lampung, bot musik bahasa Indonesia semua, mikrofon nyala otomatis saat bicara, Periksa Pembaruan memeriksa pembaruan jarak jauh, nama klien bawaan TimTalk Sabihis."
+ "sha256": "f496a0f48f4a6250182fe65a4b18d7a2e1006d61bb9dcf856934a5ed02384ce5",
+ "size": 65100719,
+ "notes": "TimTalk Windows Sabihis 1.4.8 nama aplikasi diperbarui pengembang Sabihis dari Lampung, nama klien bawaan TeamTalk X, Windows 11 Version 26H2, pilihan versi Android pada nama klien dihilangkan, pemeriksaan tanda tangan resmi ditambahkan.",
+ "changelog": "TimTalk Windows Sabihis 1.4.8 nama aplikasi diperbarui pengembang Sabihis dari Lampung, nama klien bawaan TeamTalk X, Windows 11 Version 26H2, pilihan versi Android pada nama klien dihilangkan, pemeriksaan tanda tangan resmi ditambahkan."
 }
