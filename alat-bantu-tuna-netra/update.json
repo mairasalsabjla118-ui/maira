@@ -1,10 +1,10 @@
 {
  "name": "Alat Bantu Tuna Netra",
- "version": "1.0",
- "versionCode": 1,
+ "version": "1.1",
+ "versionCode": 2,
  "url": "https://drive.usercontent.google.com/download?id=1oTExEnegurxVFB5P3QxZowoHQr18tluL&export=download&confirm=t",
  "ppkUrl": "https://drive.usercontent.google.com/download?id=1oTExEnegurxVFB5P3QxZowoHQr18tluL&export=download&confirm=t",
- "ppkSha256": "af829b8a4f7e24b996e90c6b6aa6787108a4bd334903a70fc247ad11c641ce03",
- "ppkSize": 141657,
- "notes": "Alat Bantu Tuna Netra versi terkunci dengan pembaruan otomatis. Di Pengaturan ada tombol Cek Pembaruan; ditekan langsung memeriksa dan memperbarui otomatis bila ada versi baru. Begitu ekstensi dibuka pembaruan juga diperiksa; yang belum terbaru muncul dialog pembaruan dengan Unduh dan Batal, dan sesudah diunduh tidak ditawarkan lagi. Berkas pembaruan selalu versi terkunci."
+ "ppkSha256": "6f42a4a800038f01f46b83cbc770453dd5e16c27a9a1877191a6a49bf424df3a",
+ "ppkSize": 143963,
+ "notes": "Alat Bantu Tuna Netra versi 1.1. Semua alarm sekarang bisa dimatikan: pengingat obat dan jadwal, pengingat salat, pengingat minum air, Cari HP, dan darurat jatuh. Begitu nada dering berbunyi, halaman alarm langsung tampil dengan tombol besar Matikan alarm; ditekan, bunyi dan getaran langsung berhenti dan diumumkan alarm dimatikan. Nada lama dihentikan dulu sebelum nada baru berbunyi, jadi tidak ada bunyi yang tertimpa dan tidak bisa dimatikan. Tombol mematikan pengingat salat dan pengingat minum air juga menghentikan bunyi yang sedang berjalan. Berkas pembaruan selalu versi terkunci."
 }
