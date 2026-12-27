@@ -1,15 +1,15 @@
 {
  "name": "Input Suara Maira",
- "version": "2.4",
- "versionCode": 15,
+ "version": "2.5",
+ "versionCode": 16,
  "url": "https://drive.usercontent.google.com/download?id=15V8x3Hrg39jZkzXm6MHCdcsZUQvnieUN&export=download&confirm=t",
  "ppkUrl": "https://drive.usercontent.google.com/download?id=15V8x3Hrg39jZkzXm6MHCdcsZUQvnieUN&export=download&confirm=t",
- "ppkSha256": "38e5a475f7f9c0bd2b782f17ffe42432a3748697585b8840e2fe9efce45939ef",
- "ppkSize": 104106,
+ "ppkSha256": "995b401ab0070742a34c49116d0929df565bba027e51f3d1c5b2e0e1933fcc94",
+ "ppkSize": 108572,
  "luaUrl": "https://drive.usercontent.google.com/download?id=1fqEhna4hAOA9DBowlcYJus6atkhUhCt1&export=download&confirm=t",
- "luaSha256": "81c317c9db9a1223e59af156de23c010de103e2022c165bc3070a7f450b2e8ff",
- "luaSize": 141685,
- "sha256": "38e5a475f7f9c0bd2b782f17ffe42432a3748697585b8840e2fe9efce45939ef",
- "size": 104106,
- "notes": "Pembaruan versi 2.4: sekarang ada Pilih Bahasa Terjemahan. Di Pengaturan Terjemahan bisa aktifkan atau matikan mode terjemahan dan memilih bahasa tujuan seperti Inggris, Arab, Melayu, Mandarin, Jepang, Korea, dan bahasa umum lain; pilihan tersimpan dan langsung dipakai begitu mode terjemahan aktif. Terjemahannya akurat dan setia, tidak menambah atau mengurangi isi, nama dan angka dipertahankan, aksara Arab dan aksara lain ditulis aslinya. Instruksi buatan sendiri sekarang tersimpan dalam kelompok Instruksi Saya, terpisah dari Instruksi Bawaan yang tetap seperti semula. Tambah Instruksi berisi nama instruksi dan ketik instruksi di sini; sesudah disimpan langsung bisa dipakai lewat Pilih Instruksi lalu Instruksi Saya. Saklar emoji, saklar Pakai Gemini, instruksi Biasa apa adanya, dan pembaruan tidak ditawarkan lagi sesudah terpasang tetap seperti sebelumnya. Silakan perbarui, lalu impor ulang manual sekali di Jiswo; sesudah itu buka pengaturan, pengumumannya menyebut versi 2.4."
+ "luaSha256": "5ea6f2629034d8f1cac366ff4b61ad27b801c74fa4de997c1d9f4b9475e19a39",
+ "luaSize": 148007,
+ "sha256": "995b401ab0070742a34c49116d0929df565bba027e51f3d1c5b2e0e1933fcc94",
+ "size": 108572,
+ "notes": "Pembaruan versi 2.5: menu instruksi sekarang terpisah berdampingan, tidak jadi satu. Ada Instruksi Bawaan, di sampingnya Instruksi Saya khusus instruksi yang sudah dibuat sendiri, di sampingnya Tambah Instruksi Baru. Instruksi baru tersimpan di Instruksi Saya. Di Instruksi Saya, ketuk untuk memakai, tekan tahan lama untuk edit atau hapus, jadi kalau salah tambah bisa diperbaiki. Yang bisa diedit dan dihapus hanya instruksi buatan sendiri; instruksi bawaan tidak bisa diedit dan tidak bisa dihapus. Instruksi Asisten yang sudah dibuat dipindahkan ke Instruksi Saya. Pilih bahasa terjemahan Inggris, Arab, dan bahasa lain tetap ada dan langsung dipakai bila mode terjemahan aktif. Silakan perbarui, lalu impor ulang manual sekali di Jiswo; sesudah itu buka pengaturan, pengumumannya menyebut versi 2.5."
 }
