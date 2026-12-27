@@ -1,15 +1,15 @@
 {
  "name": "Input Suara Maira",
- "version": "2.5",
- "versionCode": 16,
+ "version": "2.6",
+ "versionCode": 17,
  "url": "https://drive.usercontent.google.com/download?id=15V8x3Hrg39jZkzXm6MHCdcsZUQvnieUN&export=download&confirm=t",
  "ppkUrl": "https://drive.usercontent.google.com/download?id=15V8x3Hrg39jZkzXm6MHCdcsZUQvnieUN&export=download&confirm=t",
- "ppkSha256": "995b401ab0070742a34c49116d0929df565bba027e51f3d1c5b2e0e1933fcc94",
- "ppkSize": 108572,
+ "ppkSha256": "8cfd12c24000b9b154c66a401adc302679014b491df00632d04fe29a088085ce",
+ "ppkSize": 113603,
  "luaUrl": "https://drive.usercontent.google.com/download?id=1fqEhna4hAOA9DBowlcYJus6atkhUhCt1&export=download&confirm=t",
- "luaSha256": "5ea6f2629034d8f1cac366ff4b61ad27b801c74fa4de997c1d9f4b9475e19a39",
- "luaSize": 148007,
- "sha256": "995b401ab0070742a34c49116d0929df565bba027e51f3d1c5b2e0e1933fcc94",
- "size": 108572,
- "notes": "Pembaruan versi 2.5: menu instruksi sekarang terpisah berdampingan, tidak jadi satu. Ada Instruksi Bawaan, di sampingnya Instruksi Saya khusus instruksi yang sudah dibuat sendiri, di sampingnya Tambah Instruksi Baru. Instruksi baru tersimpan di Instruksi Saya. Di Instruksi Saya, ketuk untuk memakai, tekan tahan lama untuk edit atau hapus, jadi kalau salah tambah bisa diperbaiki. Yang bisa diedit dan dihapus hanya instruksi buatan sendiri; instruksi bawaan tidak bisa diedit dan tidak bisa dihapus. Instruksi Asisten yang sudah dibuat dipindahkan ke Instruksi Saya. Pilih bahasa terjemahan Inggris, Arab, dan bahasa lain tetap ada dan langsung dipakai bila mode terjemahan aktif. Silakan perbarui, lalu impor ulang manual sekali di Jiswo; sesudah itu buka pengaturan, pengumumannya menyebut versi 2.5."
+ "luaSha256": "0aa5bdd3ac58a643fca42d02900c426fabfc217d79e045c0f44608bebceff12a",
+ "luaSize": 154754,
+ "sha256": "8cfd12c24000b9b154c66a401adc302679014b491df00632d04fe29a088085ce",
+ "size": 113603,
+ "notes": "Pembaruan versi 2.6: menu instruksi sekarang tampil besar terpisah bertumpuk jelas di pengaturan, tidak jadi satu. Ada Instruksi Bawaan, di bawahnya Instruksi Saya khusus instruksi yang sudah dibuat sendiri lengkap dengan jumlahnya, di bawahnya Tambah Instruksi Baru. Instruksi Asisten yang sudah dibuat dipastikan masuk Instruksi Saya, tidak lagi nyangkut di bawaan. Yang bisa diedit dan dihapus tekan tahan lama hanya instruksi buatan sendiri; instruksi bawaan tidak bisa diedit dan tidak bisa dihapus. Baru juga Pengaturan Emoji: ketuk untuk memilih Sedang emoji secukupnya dua sampai tiga, Tinggi emoji banyak empat sampai enam, atau Medium emoji sedikit saja satu; pilihan tersimpan dan langsung menyesuaikan banyaknya emoji. Silakan perbarui, lalu impor ulang manual sekali di Jiswo; sesudah itu buka pengaturan, pengumumannya menyebut versi 2.6."
 }
