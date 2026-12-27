@@ -1,15 +1,15 @@
 {
  "name": "Input Suara Maira",
- "version": "2.3",
- "versionCode": 14,
+ "version": "2.4",
+ "versionCode": 15,
  "url": "https://drive.usercontent.google.com/download?id=15V8x3Hrg39jZkzXm6MHCdcsZUQvnieUN&export=download&confirm=t",
  "ppkUrl": "https://drive.usercontent.google.com/download?id=15V8x3Hrg39jZkzXm6MHCdcsZUQvnieUN&export=download&confirm=t",
- "ppkSha256": "bdbea9a60db1221ecee8434551946211af2ac752821269d450fbc34a72a65fdd",
- "ppkSize": 97433,
+ "ppkSha256": "38e5a475f7f9c0bd2b782f17ffe42432a3748697585b8840e2fe9efce45939ef",
+ "ppkSize": 104106,
  "luaUrl": "https://drive.usercontent.google.com/download?id=1fqEhna4hAOA9DBowlcYJus6atkhUhCt1&export=download&confirm=t",
- "luaSha256": "18420b880852f244aef5ad2165fa5b7d372434e60dd02538e158311c5d343bde",
- "luaSize": 133204,
- "sha256": "bdbea9a60db1221ecee8434551946211af2ac752821269d450fbc34a72a65fdd",
- "size": 97433,
- "notes": "Pembaruan versi 2.3: pembaruan tidak ditawarkan berulang lagi sesudah terpasang. Versi terpasang dicatat sesudah impor, versi yang sama atau lebih tinggi tidak ditawarkan lagi, dan versi yang sudah diunduh atau sudah ditawarkan tidak diumumkan ulang tiap pengaturan dibuka; tombol Cek Pembaruan manual tetap menjawab sudah versi terbaru atau menawarkan versi yang benar-benar baru. Ucapan pendek sekarang dikembangkan: bila memakai instruksi pengembangan selain Biasa, bicara pendek dikembangkan AI jadi beberapa kalimat lengkap yang lebih panjang sesuai instruksi terpilih. Kecuali instruksi Biasa, hasilnya apa adanya tidak ditambah kalimat. Ucapan panjang tetap diolah utuh tidak terpotong dan tidak diringkas. Saklar emoji dan saklar Pakai Gemini tetap seperti sebelumnya. Silakan perbarui, lalu impor ulang manual sekali di Jiswo; sesudah itu buka pengaturan dan pengumumannya menyebut versi 2.3, pembaruan yang sama tidak ditawarkan lagi."
+ "luaSha256": "81c317c9db9a1223e59af156de23c010de103e2022c165bc3070a7f450b2e8ff",
+ "luaSize": 141685,
+ "sha256": "38e5a475f7f9c0bd2b782f17ffe42432a3748697585b8840e2fe9efce45939ef",
+ "size": 104106,
+ "notes": "Pembaruan versi 2.4: sekarang ada Pilih Bahasa Terjemahan. Di Pengaturan Terjemahan bisa aktifkan atau matikan mode terjemahan dan memilih bahasa tujuan seperti Inggris, Arab, Melayu, Mandarin, Jepang, Korea, dan bahasa umum lain; pilihan tersimpan dan langsung dipakai begitu mode terjemahan aktif. Terjemahannya akurat dan setia, tidak menambah atau mengurangi isi, nama dan angka dipertahankan, aksara Arab dan aksara lain ditulis aslinya. Instruksi buatan sendiri sekarang tersimpan dalam kelompok Instruksi Saya, terpisah dari Instruksi Bawaan yang tetap seperti semula. Tambah Instruksi berisi nama instruksi dan ketik instruksi di sini; sesudah disimpan langsung bisa dipakai lewat Pilih Instruksi lalu Instruksi Saya. Saklar emoji, saklar Pakai Gemini, instruksi Biasa apa adanya, dan pembaruan tidak ditawarkan lagi sesudah terpasang tetap seperti sebelumnya. Silakan perbarui, lalu impor ulang manual sekali di Jiswo; sesudah itu buka pengaturan, pengumumannya menyebut versi 2.4."
 }
