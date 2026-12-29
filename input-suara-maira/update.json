@@ -1,15 +1,15 @@
 {
  "name": "Input Suara Maira",
- "version": "2.6",
- "versionCode": 17,
+ "version": "2.7",
+ "versionCode": 18,
  "url": "https://drive.usercontent.google.com/download?id=15V8x3Hrg39jZkzXm6MHCdcsZUQvnieUN&export=download&confirm=t",
  "ppkUrl": "https://drive.usercontent.google.com/download?id=15V8x3Hrg39jZkzXm6MHCdcsZUQvnieUN&export=download&confirm=t",
- "ppkSha256": "8cfd12c24000b9b154c66a401adc302679014b491df00632d04fe29a088085ce",
- "ppkSize": 113603,
+ "ppkSha256": "5f277aaeb6e65b32f94300db9515e3d3ed2be14d3e26b910911e229c9577bf5a",
+ "ppkSize": 116100,
  "luaUrl": "https://drive.usercontent.google.com/download?id=1fqEhna4hAOA9DBowlcYJus6atkhUhCt1&export=download&confirm=t",
- "luaSha256": "0aa5bdd3ac58a643fca42d02900c426fabfc217d79e045c0f44608bebceff12a",
- "luaSize": 154754,
- "sha256": "8cfd12c24000b9b154c66a401adc302679014b491df00632d04fe29a088085ce",
- "size": 113603,
- "notes": "Pembaruan versi 2.6: menu instruksi sekarang tampil besar terpisah bertumpuk jelas di pengaturan, tidak jadi satu. Ada Instruksi Bawaan, di bawahnya Instruksi Saya khusus instruksi yang sudah dibuat sendiri lengkap dengan jumlahnya, di bawahnya Tambah Instruksi Baru. Instruksi Asisten yang sudah dibuat dipastikan masuk Instruksi Saya, tidak lagi nyangkut di bawaan. Yang bisa diedit dan dihapus tekan tahan lama hanya instruksi buatan sendiri; instruksi bawaan tidak bisa diedit dan tidak bisa dihapus. Baru juga Pengaturan Emoji: ketuk untuk memilih Sedang emoji secukupnya dua sampai tiga, Tinggi emoji banyak empat sampai enam, atau Medium emoji sedikit saja satu; pilihan tersimpan dan langsung menyesuaikan banyaknya emoji. Silakan perbarui, lalu impor ulang manual sekali di Jiswo; sesudah itu buka pengaturan, pengumumannya menyebut versi 2.6."
+ "luaSha256": "dd80ade238a473c56a5248fccc2d1aa271e5c03f6cc600fd5aa0cda7f707e206",
+ "luaSize": 157843,
+ "sha256": "5f277aaeb6e65b32f94300db9515e3d3ed2be14d3e26b910911e229c9577bf5a",
+ "size": 116100,
+ "notes": "Pembaruan versi 2.7: di layar pengaturan sekarang tampil besar terpisah tiga menu instruksi, tidak jadi satu. Paling atas Instruksi Default untuk instruksi bawaan aplikasi, di bawahnya Instruksi Saya khusus instruksi yang sudah dibuat sendiri lengkap dengan jumlahnya, di bawahnya Tambah Instruksi Baru. Instruksi Asisten yang sudah dibuat dipastikan ada di Instruksi Saya, tidak di Instruksi Default. Yang bisa diedit dan dihapus tekan tahan lama hanya instruksi buatan sendiri di Instruksi Saya; Instruksi Default tidak bisa diedit dan tidak bisa dihapus. Pengaturan Terjemahan pilih bahasa dan Pengaturan Emoji Sedang, Tinggi, Medium tetap ada, saklar emoji dan Pakai Gemini tetap, instruksi Biasa tetap apa adanya. Unduhan pembaruan juga diperbaiki supaya tidak gagal diam-diam. Silakan perbarui, lalu impor ulang manual sekali di Jieshuo; sesudah itu buka pengaturan, pengumumannya harus menyebut versi 2.7 dan tombol Instruksi Default, Instruksi Saya, Tambah Instruksi Baru harus terlihat terpisah."
 }
