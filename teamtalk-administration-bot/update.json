@@ -1,0 +1,12 @@
+{
+ "name": "TeamTalk Administration Bot",
+ "version": "1.0",
+ "versionName": "1.0",
+ "versionCode": 1,
+ "url": "https://drive.usercontent.google.com/download?id=1m-yHf1h-OjXmaiRWafr3zbsUx2BotMRt&export=download&confirm=t",
+ "apkUrl": "https://drive.usercontent.google.com/download?id=1m-yHf1h-OjXmaiRWafr3zbsUx2BotMRt&export=download&confirm=t",
+ "sha256": "0759fbea403b1f8f2610da3e06d9937ac3213756f2af35935cc641fc70edfca3",
+ "size": 26988559,
+ "notes": "Rilis pertama TeamTalk Administration Bot 1.0: bot administrasi TeamTalk 5, perintah slash lewat pesan pribadi (/help /ru /rc /dc /du /lc /oc /so /to /kc /bn /ubn /lb /lu /ab /tb /abt /bw /cs), kata kasar wildcard, anti-spam, moderasi otomatis, daftar putih, saklar fitur tersimpan. Bot wajib akun admin server. Fitur AI belum ada di versi ini. Pasang manual sekali, berikutnya pembaruan jarak jauh.",
+ "changelog": "Rilis pertama TeamTalk Administration Bot 1.0: bot administrasi TeamTalk 5, perintah slash lewat pesan pribadi (/help /ru /rc /dc /du /lc /oc /so /to /kc /bn /ubn /lb /lu /ab /tb /abt /bw /cs), kata kasar wildcard, anti-spam, moderasi otomatis, daftar putih, saklar fitur tersimpan. Bot wajib akun admin server. Fitur AI belum ada di versi ini. Pasang manual sekali, berikutnya pembaruan jarak jauh."
+}
