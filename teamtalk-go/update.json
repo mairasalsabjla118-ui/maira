@@ -1,12 +1,12 @@
 {
- "name": "TimTalk Windows Sabihis",
- "version": "1.4.8",
- "versionName": "1.4.8",
- "versionCode": 42,
+ "name": "TimTalk Sabihis",
+ "version": "1.4.9",
+ "versionName": "1.4.9",
+ "versionCode": 43,
  "url": "https://drive.usercontent.google.com/download?id=1gSWEPT54KdIyX_9IJTwXOvOxIwfCp482&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1gSWEPT54KdIyX_9IJTwXOvOxIwfCp482&export=download&confirm=t",
- "sha256": "f496a0f48f4a6250182fe65a4b18d7a2e1006d61bb9dcf856934a5ed02384ce5",
+ "sha256": "e20e43dfb64b1f7ae6e9ff326282d7767eb0b7f292e67c5b45b6d8b7d8e87ed3",
  "size": 65100719,
- "notes": "TimTalk Windows Sabihis 1.4.8 nama aplikasi diperbarui pengembang Sabihis dari Lampung, nama klien bawaan TeamTalk X, Windows 11 Version 26H2, pilihan versi Android pada nama klien dihilangkan, pemeriksaan tanda tangan resmi ditambahkan.",
- "changelog": "TimTalk Windows Sabihis 1.4.8 nama aplikasi diperbarui pengembang Sabihis dari Lampung, nama klien bawaan TeamTalk X, Windows 11 Version 26H2, pilihan versi Android pada nama klien dihilangkan, pemeriksaan tanda tangan resmi ditambahkan."
+ "notes": "TimTalk Windows Sabihis 1.4.9 mikrofon Enable Voice Transmission, aktivasi suara Voice Activation, pengaturan mirip TeamTalk Windows, Peredam Bising bisa diaktifkan dan dimatikan di Pengaturan Sistem Suara.",
+ "changelog": "TimTalk Windows Sabihis 1.4.9 mikrofon Enable Voice Transmission, aktivasi suara Voice Activation, pengaturan mirip TeamTalk Windows, Peredam Bising bisa diaktifkan dan dimatikan di Pengaturan Sistem Suara."
 }
