@@ -1,12 +1,12 @@
 {
  "name": "TeamTalk Administration Bot",
- "version": "1.0",
- "versionName": "1.0",
- "versionCode": 1,
+ "version": "1.1",
+ "versionName": "1.1",
+ "versionCode": 2,
  "url": "https://drive.usercontent.google.com/download?id=1m-yHf1h-OjXmaiRWafr3zbsUx2BotMRt&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1m-yHf1h-OjXmaiRWafr3zbsUx2BotMRt&export=download&confirm=t",
- "sha256": "0759fbea403b1f8f2610da3e06d9937ac3213756f2af35935cc641fc70edfca3",
- "size": 26988559,
- "notes": "Rilis pertama TeamTalk Administration Bot 1.0: bot administrasi TeamTalk 5, perintah slash lewat pesan pribadi (/help /ru /rc /dc /du /lc /oc /so /to /kc /bn /ubn /lb /lu /ab /tb /abt /bw /cs), kata kasar wildcard, anti-spam, moderasi otomatis, daftar putih, saklar fitur tersimpan. Bot wajib akun admin server. Fitur AI belum ada di versi ini. Pasang manual sekali, berikutnya pembaruan jarak jauh.",
- "changelog": "Rilis pertama TeamTalk Administration Bot 1.0: bot administrasi TeamTalk 5, perintah slash lewat pesan pribadi (/help /ru /rc /dc /du /lc /oc /so /to /kc /bn /ubn /lb /lu /ab /tb /abt /bw /cs), kata kasar wildcard, anti-spam, moderasi otomatis, daftar putih, saklar fitur tersimpan. Bot wajib akun admin server. Fitur AI belum ada di versi ini. Pasang manual sekali, berikutnya pembaruan jarak jauh."
+ "sha256": "89cbce85cc73264544f716c053e1151bd119c0660ecceef0cd32d49465a68966",
+ "size": 26989339,
+ "notes": "Pembaruan 1.1: perbaikan bot tidak mau masuk server. Penyebabnya tiga baris kode asing membuat semua event server gagal diproses sehingga login tidak pernah dipanggil; sekarang bot masuk server dan saluran seperti biasa. Log Bot sekarang menyebut tahapnya jelas: terhubung, login, masuk saluran, atau sebab gagalnya. Bot wajib akun admin server.",
+ "changelog": "Pembaruan 1.1: perbaikan bot tidak mau masuk server. Penyebabnya tiga baris kode asing membuat semua event server gagal diproses sehingga login tidak pernah dipanggil; sekarang bot masuk server dan saluran seperti biasa. Log Bot sekarang menyebut tahapnya jelas: terhubung, login, masuk saluran, atau sebab gagalnya. Bot wajib akun admin server."
 }
