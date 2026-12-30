@@ -1,12 +1,12 @@
 {
  "name": "TeamTalk Administration Bot",
- "version": "1.1",
- "versionName": "1.1",
- "versionCode": 2,
+ "version": "1.2",
+ "versionName": "1.2",
+ "versionCode": 3,
  "url": "https://drive.usercontent.google.com/download?id=1m-yHf1h-OjXmaiRWafr3zbsUx2BotMRt&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1m-yHf1h-OjXmaiRWafr3zbsUx2BotMRt&export=download&confirm=t",
- "sha256": "89cbce85cc73264544f716c053e1151bd119c0660ecceef0cd32d49465a68966",
- "size": 26989339,
- "notes": "Pembaruan 1.1: perbaikan bot tidak mau masuk server. Penyebabnya tiga baris kode asing membuat semua event server gagal diproses sehingga login tidak pernah dipanggil; sekarang bot masuk server dan saluran seperti biasa. Log Bot sekarang menyebut tahapnya jelas: terhubung, login, masuk saluran, atau sebab gagalnya. Bot wajib akun admin server.",
- "changelog": "Pembaruan 1.1: perbaikan bot tidak mau masuk server. Penyebabnya tiga baris kode asing membuat semua event server gagal diproses sehingga login tidak pernah dipanggil; sekarang bot masuk server dan saluran seperti biasa. Log Bot sekarang menyebut tahapnya jelas: terhubung, login, masuk saluran, atau sebab gagalnya. Bot wajib akun admin server."
+ "sha256": "f1500f0438fe44a7a16c5c3983fe4ee041c499d07a8d4f103f3d63ddb2abb839",
+ "size": 26989751,
+ "notes": "Pembaruan 1.2: /help dan help sekarang langsung menampilkan perintah-perintahnya di saluran maupun pesan pribadi. Sebelumnya /help di saluran hanya disuruh pindah ke pesan pribadi dan help polos tidak dijawab, jadi perintahnya tidak tampil. Log Bot sekarang mencatat perintah bantuan yang diterima dan balasan yang gagal terkirim. Bot wajib akun admin server.",
+ "changelog": "Pembaruan 1.2: /help dan help sekarang langsung menampilkan perintah-perintahnya di saluran maupun pesan pribadi. Sebelumnya /help di saluran hanya disuruh pindah ke pesan pribadi dan help polos tidak dijawab, jadi perintahnya tidak tampil. Log Bot sekarang mencatat perintah bantuan yang diterima dan balasan yang gagal terkirim. Bot wajib akun admin server."
 }
