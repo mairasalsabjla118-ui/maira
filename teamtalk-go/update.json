@@ -1,12 +1,12 @@
 {
  "name": "TimTalk Windows Sabihis",
- "version": "1.5.6",
- "versionName": "1.5.6",
- "versionCode": 50,
+ "version": "1.5.7",
+ "versionName": "1.5.7",
+ "versionCode": 51,
  "url": "https://drive.usercontent.google.com/download?id=1gSWEPT54KdIyX_9IJTwXOvOxIwfCp482&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1gSWEPT54KdIyX_9IJTwXOvOxIwfCp482&export=download&confirm=t",
- "sha256": "8c17e86d076de0bd52a7fd7be16a26dd5ee645a78fe57f3ae45597b88731c990",
+ "sha256": "83201ddbdeca3e4039f1ce97018abe9c8db82c986e622eda5e613767663ecb33",
  "size": 65104873,
- "notes": "TimTalk Windows Sabihis 1.5.6: perbaikan aplikasi langsung tertutup saat masuk server sesudah 1.5.4; register teks daftar saluran yang tertimpa loop sub-saluran dipulihkan tiap baris, tombol Gabung tetap ada, ketuk channel pribadi menampilkan saluran di dalamnya, saluran bersandi admin langsung masuk tanpa kotak sandi.",
- "changelog": "TimTalk Windows Sabihis 1.5.6: perbaikan aplikasi langsung tertutup saat masuk server sesudah 1.5.4; register teks daftar saluran yang tertimpa loop sub-saluran dipulihkan tiap baris, tombol Gabung tetap ada, ketuk channel pribadi menampilkan saluran di dalamnya, saluran bersandi admin langsung masuk tanpa kotak sandi."
+ "notes": "TimTalk Windows Sabihis 1.5.7: saluran bersandi sekarang menampilkan kotak edit Kata sandi saluran dulu sebelum gabung, tidak lagi langsung gabung dengan sandi kosong yang ditolak server (incorrect channel password). Kotak edit terisi otomatis sandi saluran yang dikirim server ke admin seperti TimTalk Maira, tinggal OK; bukan admin isi sandi manual. Pesan sandi salah bahasa Indonesia. Tombol Gabung tiap saluran tetap ada, tab dan bot musik tidak diubah.",
+ "changelog": "TimTalk Windows Sabihis 1.5.7: saluran bersandi sekarang menampilkan kotak edit Kata sandi saluran dulu sebelum gabung, tidak lagi langsung gabung dengan sandi kosong yang ditolak server (incorrect channel password). Kotak edit terisi otomatis sandi saluran yang dikirim server ke admin seperti TimTalk Maira, tinggal OK; bukan admin isi sandi manual. Pesan sandi salah bahasa Indonesia. Tombol Gabung tiap saluran tetap ada, tab dan bot musik tidak diubah."
 }
