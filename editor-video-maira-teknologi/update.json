@@ -1,12 +1,12 @@
 {
  "name": "Editor Video by Maira Teknologi",
- "version": "1.38",
- "versionName": "1.38",
- "versionCode": 39,
+ "version": "1.39",
+ "versionName": "1.39",
+ "versionCode": 40,
  "url": "https://drive.usercontent.google.com/download?id=1xXkN3yJ2Q2GdxcMqCXEhqNFs8koelCUK&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1xXkN3yJ2Q2GdxcMqCXEhqNFs8koelCUK&export=download&confirm=t",
- "sha256": "4f6b1460b72844310fe1faccdb0e8adbcbbf9ffd01a14fbfb5aac08d3a00b720",
- "size": 233919,
- "notes": "Editor Video by Maira Teknologi 1.38: perbaikan ekspor video yang langsung keluar dan halaman Bagikan tidak muncul. Jalur selesai ekspor sekarang menangkap semua error, halaman Ekspor selesai dengan tombol Bagikan tetap tampil, dan memori aplikasi diperbesar supaya ekspor video tidak kehabisan memori.",
- "changelog": "Editor Video by Maira Teknologi 1.38: perbaikan ekspor video yang langsung keluar dan halaman Bagikan tidak muncul. Jalur selesai ekspor sekarang menangkap semua error, halaman Ekspor selesai dengan tombol Bagikan tetap tampil, dan memori aplikasi diperbesar supaya ekspor video tidak kehabisan memori."
+ "sha256": "0167c8d7d628c5db36387ef22990d11a7675303bb6e5f9163368cac031b1c563",
+ "size": 238015,
+ "notes": "Editor Video by Maira Teknologi 1.39: Fitur Terkunci di Pengaturan Aplikasi. Fitur premium video mengikuti musik atau teks ke ucapan, efek gema musik, dan voice changer musik dibuka dengan sandi dari developer Sabihis. Perbaikan ekspor dan halaman Bagikan tetap dipertahankan.",
+ "changelog": "Editor Video by Maira Teknologi 1.39: Fitur Terkunci di Pengaturan Aplikasi. Fitur premium video mengikuti musik atau teks ke ucapan, efek gema musik, dan voice changer musik dibuka dengan sandi dari developer Sabihis. Perbaikan ekspor dan halaman Bagikan tetap dipertahankan."
 }
