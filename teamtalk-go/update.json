@@ -1,12 +1,12 @@
 {
  "name": "TimTalk Windows Sabihis",
- "version": "1.5.4",
- "versionName": "1.5.4",
- "versionCode": 48,
+ "version": "1.5.5",
+ "versionName": "1.5.5",
+ "versionCode": 49,
  "url": "https://drive.usercontent.google.com/download?id=1gSWEPT54KdIyX_9IJTwXOvOxIwfCp482&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1gSWEPT54KdIyX_9IJTwXOvOxIwfCp482&export=download&confirm=t",
- "sha256": "f7d41e3114783ced7b75808d52cd2281f6b78bd1ede9fc8c95b856497e415c06",
+ "sha256": "68974d0ece645fb3f4abcd024421f3076b4390272208fc7f7e11820863a21659",
  "size": 65104873,
- "notes": "TimTalk Windows Sabihis 1.5.4: ketuk sekali saluran pribadi langsung membuka saluran di dalamnya, sub-saluran tampil bertingkat seperti TimTalk Maira dan bisa diakses, tombol Gabung tetap ada, saluran bersandi admin langsung bisa masuk tanpa kotak sandi, bukan admin tetap muncul kotak edit sandi.",
- "changelog": "TimTalk Windows Sabihis 1.5.4: ketuk sekali saluran pribadi langsung membuka saluran di dalamnya, sub-saluran tampil bertingkat seperti TimTalk Maira dan bisa diakses, tombol Gabung tetap ada, saluran bersandi admin langsung bisa masuk tanpa kotak sandi, bukan admin tetap muncul kotak edit sandi."
+ "notes": "TimTalk Windows Sabihis 1.5.5: perbaikan aplikasi langsung tertutup saat baru masuk server sesudah 1.5.4; daftar saluran bertingkat diperbaiki, tombol Gabung tetap ada, ketuk channel pribadi menampilkan saluran di dalamnya, saluran bersandi admin langsung masuk tanpa kotak sandi.",
+ "changelog": "TimTalk Windows Sabihis 1.5.5: perbaikan aplikasi langsung tertutup saat baru masuk server sesudah 1.5.4; daftar saluran bertingkat diperbaiki, tombol Gabung tetap ada, ketuk channel pribadi menampilkan saluran di dalamnya, saluran bersandi admin langsung masuk tanpa kotak sandi."
 }
