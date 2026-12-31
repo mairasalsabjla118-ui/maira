@@ -1,12 +1,12 @@
 {
  "name": "Editor Video by Maira Teknologi",
- "version": "1.37",
- "versionName": "1.37",
- "versionCode": 38,
+ "version": "1.38",
+ "versionName": "1.38",
+ "versionCode": 39,
  "url": "https://drive.usercontent.google.com/download?id=1xXkN3yJ2Q2GdxcMqCXEhqNFs8koelCUK&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1xXkN3yJ2Q2GdxcMqCXEhqNFs8koelCUK&export=download&confirm=t",
- "sha256": "4a6b8bb257a795f74c5bca22f816c8bcb8d257f8e5e097eccb78f2c6c02bf1a4",
- "size": 229823,
- "notes": "Editor Video by Maira Teknologi 1.37: hak cipta Info Pengembang 2027. Opsi Lainnya ada Pengaturan Aplikasi dekat Info Pengembang dan Cek Pembaruan. Pengaturan Tema dan Pengaturan Bahasa terpisah tidak campur. Tema bawaan gelap, bisa mengikuti sistem, gelap, atau terang. Bahasa bawaan Indonesia, tersedia Inggris, Arab, Melayu, Spanyol, dan Prancis, berlaku menyeluruh ke Kamera Pintar dan Editor.",
- "changelog": "Editor Video by Maira Teknologi 1.37: hak cipta Info Pengembang 2027. Opsi Lainnya ada Pengaturan Aplikasi dekat Info Pengembang dan Cek Pembaruan. Pengaturan Tema dan Pengaturan Bahasa terpisah tidak campur. Tema bawaan gelap, bisa mengikuti sistem, gelap, atau terang. Bahasa bawaan Indonesia, tersedia Inggris, Arab, Melayu, Spanyol, dan Prancis, berlaku menyeluruh ke Kamera Pintar dan Editor."
+ "sha256": "4f6b1460b72844310fe1faccdb0e8adbcbbf9ffd01a14fbfb5aac08d3a00b720",
+ "size": 233919,
+ "notes": "Editor Video by Maira Teknologi 1.38: perbaikan ekspor video yang langsung keluar dan halaman Bagikan tidak muncul. Jalur selesai ekspor sekarang menangkap semua error, halaman Ekspor selesai dengan tombol Bagikan tetap tampil, dan memori aplikasi diperbesar supaya ekspor video tidak kehabisan memori.",
+ "changelog": "Editor Video by Maira Teknologi 1.38: perbaikan ekspor video yang langsung keluar dan halaman Bagikan tidak muncul. Jalur selesai ekspor sekarang menangkap semua error, halaman Ekspor selesai dengan tombol Bagikan tetap tampil, dan memori aplikasi diperbesar supaya ekspor video tidak kehabisan memori."
 }
