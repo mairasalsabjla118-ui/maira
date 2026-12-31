@@ -1,12 +1,12 @@
 {
  "name": "TimTalk Windows Sabihis",
- "version": "1.5.2",
- "versionName": "1.5.2",
- "versionCode": 46,
+ "version": "1.5.3",
+ "versionName": "1.5.3",
+ "versionCode": 47,
  "url": "https://drive.usercontent.google.com/download?id=1gSWEPT54KdIyX_9IJTwXOvOxIwfCp482&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1gSWEPT54KdIyX_9IJTwXOvOxIwfCp482&export=download&confirm=t",
- "sha256": "37f152d6e5af41d3dd689d3ee7156d488798e12ac605b29137bd2f5b2d176526",
+ "sha256": "e7147d8324d9cb1d86d69296943d18a31cbbc0f9c75853c13843d75aef1cf579",
  "size": 65104873,
- "notes": "TimTalk Windows Sabihis 1.5.2: tiap saluran ada tombol Gabung sendiri di kanan, ketuk saluran menampilkan isi saluran di dalamnya, tekan lama muncul Gabung Saluran, saluran bersandi tetap muncul kotak edit sandi.",
- "changelog": "TimTalk Windows Sabihis 1.5.2: tiap saluran ada tombol Gabung sendiri di kanan, ketuk saluran menampilkan isi saluran di dalamnya, tekan lama muncul Gabung Saluran, saluran bersandi tetap muncul kotak edit sandi."
+ "notes": "TimTalk Windows Sabihis 1.5.3: perbaikan aplikasi terus berhenti sesudah tombol Gabung saluran ditambahkan. Tab Server Saya, Server Publik, Bot Musik, Pengaturan tetap, tiap saluran tetap ada tombol Gabung, saluran bersandi tetap muncul kotak edit sandi.",
+ "changelog": "TimTalk Windows Sabihis 1.5.3: perbaikan aplikasi terus berhenti sesudah tombol Gabung saluran ditambahkan. Tab Server Saya, Server Publik, Bot Musik, Pengaturan tetap, tiap saluran tetap ada tombol Gabung, saluran bersandi tetap muncul kotak edit sandi."
 }
