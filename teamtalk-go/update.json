@@ -1,12 +1,12 @@
 {
  "name": "TimTalk Windows Sabihis",
- "version": "1.5.0",
- "versionName": "1.5.0",
- "versionCode": 44,
+ "version": "1.5.1",
+ "versionName": "1.5.1",
+ "versionCode": 45,
  "url": "https://drive.usercontent.google.com/download?id=1gSWEPT54KdIyX_9IJTwXOvOxIwfCp482&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1gSWEPT54KdIyX_9IJTwXOvOxIwfCp482&export=download&confirm=t",
- "sha256": "07f70cfd4cb795472fa733408d1933a0ed65e33b5a18f4bc463607270540e3d7",
+ "sha256": "1d10db7cca055aeaa60824f3e405380162682a4a7611eaf3f0fd3fc048c68138",
  "size": 65104873,
- "notes": "TimTalk Windows Sabihis 1.5.0 perbaikan pembaruan otomatis: versi yang sudah terpasang atau sudah diunduh tidak ditawarkan lagi, saat mengunduh pembaruan tampil persentase unduhannya.",
- "changelog": "TimTalk Windows Sabihis 1.5.0 perbaikan pembaruan otomatis: versi yang sudah terpasang atau sudah diunduh tidak ditawarkan lagi, saat mengunduh pembaruan tampil persentase unduhannya."
+ "notes": "TimTalk Windows Sabihis 1.5.1: tab bawah Server Saya, Server Publik, Bot Musik, Pengaturan seperti WhatsApp; server publik tekan lama Tambahkan ke Server Saya; ketuk saluran langsung Gabung Saluran dan saluran bersandi muncul kotak edit sandi; pengumuman orang masuk-keluar Bahasa Indonesia, you menjadi Anda.",
+ "changelog": "TimTalk Windows Sabihis 1.5.1: tab bawah Server Saya, Server Publik, Bot Musik, Pengaturan seperti WhatsApp; server publik tekan lama Tambahkan ke Server Saya; ketuk saluran langsung Gabung Saluran dan saluran bersandi muncul kotak edit sandi; pengumuman orang masuk-keluar Bahasa Indonesia, you menjadi Anda."
 }
