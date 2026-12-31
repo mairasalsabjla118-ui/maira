@@ -1,9 +1,9 @@
 {
  "app": "Maira Music Player Bot",
- "version": "2.56",
- "versionCode": 256,
+ "version": "2.57",
+ "versionCode": 257,
  "url": "https://drive.usercontent.google.com/download?id=1jyCv2YDfCQdI94D057s7KuUv-Y6ZEHxC&export=download&confirm=t",
- "sha256": "e85cc42bfa31f64701860e1849d4f3a741eff2a9801abcf34fb6a577ab5d3eb6",
+ "sha256": "63dbd5404c6c789e9e74cc8b95d30f305c59fabc3fdd77685912167540574f72",
  "size": 52676563,
- "notes": "Pembaruan kali ini: pemeriksaan pembaruan kini lewat GitHub agar lebih cepat dan stabil. Silakan perbarui ke versi terbaru."
+ "notes": "Perbaikan: bot tidak lagi menolak permintaan lagu dengan pesan terlalu banyak perintah. Batas perintah dilonggarkan jauh, jadi minta lagu berkali-kali secara normal tidak ditolak lagi. Silakan perbarui ke versi terbaru."
 }
