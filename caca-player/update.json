@@ -1,12 +1,12 @@
 {
  "name": "Caca Player",
- "version": "1.0",
- "versionName": "1.0",
- "versionCode": 1,
+ "version": "1.1",
+ "versionName": "1.1",
+ "versionCode": 2,
  "url": "https://drive.usercontent.google.com/download?id=1kEwFrIQFB2-4fei9pnJcAusXvryuGOY_&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1kEwFrIQFB2-4fei9pnJcAusXvryuGOY_&export=download&confirm=t",
- "sha256": "2e1cf70fe0eeedcef0dfc4ce8684b954684dc851498299a367262709b12f061d",
- "size": 69383950,
- "notes": "Rilis pertama Caca Player 1.0: pemutar musik TeamTalk, tab bawah Server, Favorit, Log Bot, Pengaturan, perintah putar judul lagu, Caca untuk bantuan, layanan YouTube dan YouTube Music, Login Akun YouTube di Pengaturan. Pasang manual sekali, berikutnya pembaruan jarak jauh.",
- "changelog": "Rilis pertama Caca Player 1.0: pemutar musik TeamTalk, tab bawah Server, Favorit, Log Bot, Pengaturan, perintah putar judul lagu, Caca untuk bantuan, layanan YouTube dan YouTube Music, Login Akun YouTube di Pengaturan. Pasang manual sekali, berikutnya pembaruan jarak jauh."
+ "sha256": "38392434256c86da85ecc6764f7f86b69faef0eb08b0ef56e6f173fb15294390",
+ "size": 69383946,
+ "notes": "Caca Player 1.1: perbaikan aplikasi tidak bisa dijalankan karena pengaman tanda tangan salah mengenali aplikasi sendiri. Sekarang aplikasi bisa dibuka dan dipakai seperti biasa. Perintah dan tampilan sama seperti sebelumnya.",
+ "changelog": "Caca Player 1.1: perbaikan aplikasi tidak bisa dijalankan karena pengaman tanda tangan salah mengenali aplikasi sendiri. Sekarang aplikasi bisa dibuka dan dipakai seperti biasa. Perintah dan tampilan sama seperti sebelumnya."
 }
