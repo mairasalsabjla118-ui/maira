@@ -1,12 +1,12 @@
 {
  "name": "Restoran Sabihis Anak Lampung",
- "version": "3.9",
- "versionName": "3.9",
- "versionCode": 21,
+ "version": "4.0",
+ "versionName": "4.0",
+ "versionCode": 22,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "f121b2aa42ed6a388562b4e91070c9859f37214601d6282ee35f7f4272246dcd",
+ "sha256": "87f92818492d3e681892ad279135e9004600f377fd8d4ea2503c959d85961667",
  "size": 4455628,
- "notes": "Restoran Sabihis Anak Lampung 3.9: habis makan sekali bahan tidak ditampilkan lagi, tinggal minum, habis minum cuci gelas dan piring lalu taruh ke rak piring. Perut lapar ada peringatan pulang ke rumah untuk makan. Rumah dan saldo tak terbatas khusus akun developer terdaftar, aplikasi membedakan akun terdaftar, pengguna lain yang saldonya cukup bisa membeli rumah seperti developer. Bug developer dibilang belum punya rumah diperbaiki. Harga bahan di pasar dinaikkan, bakso biasa satu porsi tetap harga standar Rp15.000. Menu dilengkapi bakso beranak, bakso biasa, mie ayam dan menu lain: warung kecil menu dasar, warung besar menu lebih lengkap pelayannya lebih banyak, restoran besar menu lengkap.",
- "changelog": "Restoran Sabihis Anak Lampung 3.9: habis makan sekali bahan tidak ditampilkan lagi, tinggal minum, habis minum cuci gelas dan piring lalu taruh ke rak piring. Perut lapar ada peringatan pulang ke rumah untuk makan. Rumah dan saldo tak terbatas khusus akun developer terdaftar, aplikasi membedakan akun terdaftar, pengguna lain yang saldonya cukup bisa membeli rumah seperti developer. Bug developer dibilang belum punya rumah diperbaiki. Harga bahan di pasar dinaikkan, bakso biasa satu porsi tetap harga standar Rp15.000. Menu dilengkapi bakso beranak, bakso biasa, mie ayam dan menu lain: warung kecil menu dasar, warung besar menu lebih lengkap pelayannya lebih banyak, restoran besar menu lengkap."
+ "notes": "Restoran Sabihis Anak Lampung 4.0: perbaikan aplikasi terus berhenti. Penyebabnya di 3.9 hasil pemeriksaan menu tersedia menimpa daftar nama menu, jadi saat pembeli dipanggil Android menolak dan aplikasi berhenti. Sekarang diperbaiki, permainan lain dan pembaruan otomatis tidak diubah.",
+ "changelog": "Restoran Sabihis Anak Lampung 4.0: perbaikan aplikasi terus berhenti. Penyebabnya di 3.9 hasil pemeriksaan menu tersedia menimpa daftar nama menu, jadi saat pembeli dipanggil Android menolak dan aplikasi berhenti. Sekarang diperbaiki, permainan lain dan pembaruan otomatis tidak diubah."
 }
