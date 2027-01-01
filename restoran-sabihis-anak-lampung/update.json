@@ -1,12 +1,12 @@
 {
  "name": "Warung Kuliner Indonesia",
- "version": "5.7",
- "versionName": "5.7",
- "versionCode": 39,
+ "version": "5.8",
+ "versionName": "5.8",
+ "versionCode": 40,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "ba6227abd564a5831264cb3420fb6b4387bc7acadb3ca44c77b59b2d8f71a7d3",
- "size": 9428115,
- "notes": "Warung Kuliner Indonesia 5.7: Maira Entertainment Opsi Lainnya diperbaiki, Bersihkan Chat paling atas dan benar-benar membersihkan semua isi chat di aplikasi masing-masing. Halaman chat seperti WhatsApp, utama hanya chat, tombol di bawah: Emoji pojok kiri bawah, kotak edit, Kirim satu tombol buat pesan teks dan pesan suara, Suara pojok kanan bawah. Rekam dulu, berhenti, lalu Kirim. Chat masuk bergetar.",
- "changelog": "Warung Kuliner Indonesia 5.7: Maira Entertainment Opsi Lainnya diperbaiki, Bersihkan Chat paling atas dan benar-benar membersihkan semua isi chat di aplikasi masing-masing. Halaman chat seperti WhatsApp, utama hanya chat, tombol di bawah: Emoji pojok kiri bawah, kotak edit, Kirim satu tombol buat pesan teks dan pesan suara, Suara pojok kanan bawah. Rekam dulu, berhenti, lalu Kirim. Chat masuk bergetar."
+ "sha256": "be76947620e4317153646795f42132a31de036a1b9f97b5beee6eb3bf700d827",
+ "size": 9424019,
+ "notes": "Warung Kuliner Indonesia 5.8: Maira Entertainment, obrolan komunitas. Label tombol pendek saja: Emoji, Ketik pesan, Kirim, Pesan suara, Opsi Lainnya, dan TTS tidak panjang lagi. Semua tombol di tab bawah seperti WhatsApp, halaman utama hanya chat dan kosong bila belum ada chat, chat berurutan. Pesan belum dibaca jumlahnya tampil di tombol Maira Entertainment dan hilang sesudah dibaca. Kembali ke menu utama di tab bawah pojok kanan.",
+ "changelog": "Warung Kuliner Indonesia 5.8: Maira Entertainment, obrolan komunitas. Label tombol pendek saja: Emoji, Ketik pesan, Kirim, Pesan suara, Opsi Lainnya, dan TTS tidak panjang lagi. Semua tombol di tab bawah seperti WhatsApp, halaman utama hanya chat dan kosong bila belum ada chat, chat berurutan. Pesan belum dibaca jumlahnya tampil di tombol Maira Entertainment dan hilang sesudah dibaca. Kembali ke menu utama di tab bawah pojok kanan."
 }
