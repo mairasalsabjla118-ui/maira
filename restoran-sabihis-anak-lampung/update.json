@@ -1,12 +1,12 @@
 {
  "name": "Restoran Sabihis Anak Lampung",
- "version": "3.0",
- "versionName": "3.0",
- "versionCode": 12,
+ "version": "3.1",
+ "versionName": "3.1",
+ "versionCode": 13,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "d07726521f39da24a328cb382b69a7704e28895c902732e9de05c050e32cccd9",
+ "sha256": "8c6ae35e52f8543636696a65eb521be955b9dc49d6dbc11638cc0a2b0da5b376",
  "size": 4049819,
- "notes": "Restoran Sabihis Anak Lampung 3.0: suara starter dan gas motor menyambung mulus tidak putus-putus, mesin idle terus menyala, belok menggeser suara tanpa memulai ulang. Salin Kode dan pembaruan otomatis tetap.",
- "changelog": "Restoran Sabihis Anak Lampung 3.0: suara starter dan gas motor menyambung mulus tidak putus-putus, mesin idle terus menyala, belok menggeser suara tanpa memulai ulang. Salin Kode dan pembaruan otomatis tetap."
+ "notes": "Restoran Sabihis Anak Lampung 3.1: pembeli memanggil nama Kakak saat memesan, Salin Kode ruangan main berdua langsung tersalin buat dikirim ke teman tanpa dicatat manual, sedang melayani khusus di warung ada Keluar Warung, Pergi ke Pasar naik motor dan jalan ke rumah dari halaman utama. Suara motor dan pembaruan otomatis tetap.",
+ "changelog": "Restoran Sabihis Anak Lampung 3.1: pembeli memanggil nama Kakak saat memesan, Salin Kode ruangan main berdua langsung tersalin buat dikirim ke teman tanpa dicatat manual, sedang melayani khusus di warung ada Keluar Warung, Pergi ke Pasar naik motor dan jalan ke rumah dari halaman utama. Suara motor dan pembaruan otomatis tetap."
 }
