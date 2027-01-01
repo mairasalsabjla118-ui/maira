@@ -1,12 +1,12 @@
 {
  "name": "Warung Kuliner Indonesia",
- "version": "5.9",
- "versionName": "5.9",
- "versionCode": 41,
+ "version": "6.0",
+ "versionName": "6.0",
+ "versionCode": 42,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "305ae01c3fe7cff201e914982d8a8b26a9b73c7ea8b138323b0da64472d424ab",
- "size": 9428115,
- "notes": "Warung Kuliner Indonesia 5.9: pembaruan otomatis sekarang diatur dari aplikasi admin. Bawaannya mati, yang menerima pembaruan hanya developer, pengguna lain tetap versi lama dan masih bisa dimainkan supaya tidak bosan mengikuti pembaruan terus. Sesudah admin menekan Nyalakan pembaruan otomatis untuk semua, semua game otomatis memperbarui seperti biasanya dan ada pesan broadcast pembaruan fitur. Judul dialog pembaruannya Pembaruan fitur terbaru.",
- "changelog": "Warung Kuliner Indonesia 5.9: pembaruan otomatis sekarang diatur dari aplikasi admin. Bawaannya mati, yang menerima pembaruan hanya developer, pengguna lain tetap versi lama dan masih bisa dimainkan supaya tidak bosan mengikuti pembaruan terus. Sesudah admin menekan Nyalakan pembaruan otomatis untuk semua, semua game otomatis memperbarui seperti biasanya dan ada pesan broadcast pembaruan fitur. Judul dialog pembaruannya Pembaruan fitur terbaru."
+ "sha256": "138289f7ea75a61eb17b59ea3103d58da7463ebe68c5836b299ace4a70c53430",
+ "size": 9637215,
+ "notes": "Warung Kuliner Indonesia 6.0: dunia lengkap berfungsi bukan sekadar restoran. Ada kafe buat duduk pesan makan minum dan bantu kerja dapat uang, peternakan ayam sapi kambing dengan suara hewan rekaman asli bebas lisensi buat memberi makan merawat ambil telur dan susu lalu dijual atau jadi bahan warung, toko kelontong buat membeli odol sikat gigi sabun sampo handuk tisu perlengkapan mandi dan kebutuhan hewan, kamar mandi rumah yang berfungsi buat mandi sikat gigi buang air dan cuci tangan, inventaris, dan kebutuhan lapar haus kebersihan tenaga kebelet yang berpengaruh dan terhubung ke uang dompet yang sama.",
+ "changelog": "Warung Kuliner Indonesia 6.0: dunia lengkap berfungsi bukan sekadar restoran. Ada kafe buat duduk pesan makan minum dan bantu kerja dapat uang, peternakan ayam sapi kambing dengan suara hewan rekaman asli bebas lisensi buat memberi makan merawat ambil telur dan susu lalu dijual atau jadi bahan warung, toko kelontong buat membeli odol sikat gigi sabun sampo handuk tisu perlengkapan mandi dan kebutuhan hewan, kamar mandi rumah yang berfungsi buat mandi sikat gigi buang air dan cuci tangan, inventaris, dan kebutuhan lapar haus kebersihan tenaga kebelet yang berpengaruh dan terhubung ke uang dompet yang sama."
 }
