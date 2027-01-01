@@ -1,12 +1,12 @@
 {
  "name": "Warung Kuliner Indonesia",
- "version": "6.1",
- "versionName": "6.1",
- "versionCode": 43,
+ "version": "6.2",
+ "versionName": "6.2",
+ "versionCode": 44,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "b29c07a4afffccc9ac9b173c84c448d442cc931d125cdadec4fef3a15058c875",
- "size": 9641311,
- "notes": "Warung Kuliner Indonesia 6.1: sistem penjualan hewan ternak. Hewan yang sudah besar dan siap dijual bisa dijual ke toko hewan atau ke pasar, harga pasar sepuluh persen lebih tinggi. Harga tiap hewan berbeda menurut jenis, ukuran, umur, kesehatan, dan kondisinya, semakin besar dan semakin sehat semakin mahal. Pemain memilih hewan, melihat harga jualnya, lalu konfirmasi sebelum benar-benar terjual dan hilang dari peternakan. Uang hasil penjualan langsung masuk dompet buat membeli hewan baru, pakan ternak, bahan makanan, perlengkapan mandi, dan kebutuhan lain. Hewan baru yang dibeli masih kecil, beri makan dan rawat supaya besar dan siap dijual.",
- "changelog": "Warung Kuliner Indonesia 6.1: sistem penjualan hewan ternak. Hewan yang sudah besar dan siap dijual bisa dijual ke toko hewan atau ke pasar, harga pasar sepuluh persen lebih tinggi. Harga tiap hewan berbeda menurut jenis, ukuran, umur, kesehatan, dan kondisinya, semakin besar dan semakin sehat semakin mahal. Pemain memilih hewan, melihat harga jualnya, lalu konfirmasi sebelum benar-benar terjual dan hilang dari peternakan. Uang hasil penjualan langsung masuk dompet buat membeli hewan baru, pakan ternak, bahan makanan, perlengkapan mandi, dan kebutuhan lain. Hewan baru yang dibeli masih kecil, beri makan dan rawat supaya besar dan siap dijual."
+ "sha256": "6bd69bbfbdb85b40fd487f340776f0750815adfb274d1ccb57414ce49bbc36f4",
+ "size": 9772456,
+ "notes": "Warung Kuliner Indonesia 6.2: sistem kolam ikan berfungsi. Kolam kecil, sedang, dan besar dibeli pakai uang game, tidak gratis. Semakin besar kolamnya semakin mahal, tetapi kapasitas ikannya semakin banyak: kecil 20 ekor, sedang 60 ekor, besar 150 ekor, dan kolam bisa diperbesar. Beli bibit ikan lele, nila, dan gurame, beri makan pakan ikan dari toko kelontong, rawat dan bersihkan air kolam, ikan tumbuh menjadi besar. Ikan besar bisa dipanen masuk inventaris buat bahan warung kuliner, atau dijual ke toko ikan dan ke pasar. Harga jual berbeda menurut jenis, ukuran, dan kondisi ikan, semakin besar semakin mahal, harga pasar sepuluh persen lebih tinggi. Ada suara air kolam ikan rekaman asli bebas lisensi.",
+ "changelog": "Warung Kuliner Indonesia 6.2: sistem kolam ikan berfungsi. Kolam kecil, sedang, dan besar dibeli pakai uang game, tidak gratis. Semakin besar kolamnya semakin mahal, tetapi kapasitas ikannya semakin banyak: kecil 20 ekor, sedang 60 ekor, besar 150 ekor, dan kolam bisa diperbesar. Beli bibit ikan lele, nila, dan gurame, beri makan pakan ikan dari toko kelontong, rawat dan bersihkan air kolam, ikan tumbuh menjadi besar. Ikan besar bisa dipanen masuk inventaris buat bahan warung kuliner, atau dijual ke toko ikan dan ke pasar. Harga jual berbeda menurut jenis, ukuran, dan kondisi ikan, semakin besar semakin mahal, harga pasar sepuluh persen lebih tinggi. Ada suara air kolam ikan rekaman asli bebas lisensi."
 }
