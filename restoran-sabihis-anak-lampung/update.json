@@ -1,12 +1,12 @@
 {
  "name": "Restoran Sabihis Anak Lampung",
- "version": "4.9",
- "versionName": "4.9",
- "versionCode": 31,
+ "version": "5.0",
+ "versionName": "5.0",
+ "versionCode": 32,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "f3af3317b103e55e409c466b56c37b775e37c96af327ced7ec2a0ba48b31c871",
- "size": 7527571,
- "notes": "Restoran Sabihis Anak Lampung 4.9: game sekarang terhubung ke aplikasi Admin Game Restoran Sabihis. Developer bisa Stop Game jarak jauh buat pembaruan: matikan game untuk semua pengguna dan developer, untuk pemain saja, atau untuk developer saja; yang kena mendengar pengumuman game sedang diperbarui dan tidak bisa main, kemajuan tetap tersimpan, lalu game dinyalakan kembali untuk semua pengguna dan developer dari aplikasi admin dan halaman berubah sendiri. Restart Game dari admin juga berfungsi: per pengguna, semua pengguna termasuk developer, dan developer saja; uang, bahan, tingkat restoran, rumah, kendaraan, dan tenaga diatur ulang dari awal, akun dan profil tetap. Daftar pengguna di aplikasi admin sekarang lengkap dengan uang, pembeli dilayani, tingkat, rumah, tenaga, dan ruang mabar, dan kirim saldo dari admin masuk dompet. Permainan lain dan pembaruan otomatis tidak diubah.",
- "changelog": "Restoran Sabihis Anak Lampung 4.9: game sekarang terhubung ke aplikasi Admin Game Restoran Sabihis. Developer bisa Stop Game jarak jauh buat pembaruan: matikan game untuk semua pengguna dan developer, untuk pemain saja, atau untuk developer saja; yang kena mendengar pengumuman game sedang diperbarui dan tidak bisa main, kemajuan tetap tersimpan, lalu game dinyalakan kembali untuk semua pengguna dan developer dari aplikasi admin dan halaman berubah sendiri. Restart Game dari admin juga berfungsi: per pengguna, semua pengguna termasuk developer, dan developer saja; uang, bahan, tingkat restoran, rumah, kendaraan, dan tenaga diatur ulang dari awal, akun dan profil tetap. Daftar pengguna di aplikasi admin sekarang lengkap dengan uang, pembeli dilayani, tingkat, rumah, tenaga, dan ruang mabar, dan kirim saldo dari admin masuk dompet. Permainan lain dan pembaruan otomatis tidak diubah."
+ "sha256": "763630e485e83807b0135de2c5fdb0f238518fddb1ae82d75868831e07bb8b27",
+ "size": 7535763,
+ "notes": "Restoran Sabihis Anak Lampung 5.0: pengguna yang baru masuk dan belum daftar akun tidak dimunculkan apa-apa dulu, langsung diarahkan ke daftar akun; sesudah daftar akun barulah halaman utama dan Pengaturan bisa ditemukan, yang sudah punya akun bisa masuk akun. Main berdua sekarang bisa memanggil lawan main bekerja di warung kita membantu melayani pelanggan, gajinya dibayar lewat dompet atau lewat kiriman saldo khusus developer. Minta bantuan belanja bukan hanya obrolan teks: teman menekan Belanjakan dan antarkan, belanjaannya otomatis diantarkan ke warung yang meminta, stok bertambah, dan diumumkan TTS. Teman mabar juga perlu versi 5.0 supaya panggilan bekerja dan antaran belanja terbaca. Permainan lain dan pembaruan otomatis tidak diubah.",
+ "changelog": "Restoran Sabihis Anak Lampung 5.0: pengguna yang baru masuk dan belum daftar akun tidak dimunculkan apa-apa dulu, langsung diarahkan ke daftar akun; sesudah daftar akun barulah halaman utama dan Pengaturan bisa ditemukan, yang sudah punya akun bisa masuk akun. Main berdua sekarang bisa memanggil lawan main bekerja di warung kita membantu melayani pelanggan, gajinya dibayar lewat dompet atau lewat kiriman saldo khusus developer. Minta bantuan belanja bukan hanya obrolan teks: teman menekan Belanjakan dan antarkan, belanjaannya otomatis diantarkan ke warung yang meminta, stok bertambah, dan diumumkan TTS. Teman mabar juga perlu versi 5.0 supaya panggilan bekerja dan antaran belanja terbaca. Permainan lain dan pembaruan otomatis tidak diubah."
 }
