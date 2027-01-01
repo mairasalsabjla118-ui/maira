@@ -1,12 +1,12 @@
 {
  "name": "Warung Kuliner Indonesia",
- "version": "6.0",
- "versionName": "6.0",
- "versionCode": 42,
+ "version": "6.1",
+ "versionName": "6.1",
+ "versionCode": 43,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "138289f7ea75a61eb17b59ea3103d58da7463ebe68c5836b299ace4a70c53430",
- "size": 9637215,
- "notes": "Warung Kuliner Indonesia 6.0: dunia lengkap berfungsi bukan sekadar restoran. Ada kafe buat duduk pesan makan minum dan bantu kerja dapat uang, peternakan ayam sapi kambing dengan suara hewan rekaman asli bebas lisensi buat memberi makan merawat ambil telur dan susu lalu dijual atau jadi bahan warung, toko kelontong buat membeli odol sikat gigi sabun sampo handuk tisu perlengkapan mandi dan kebutuhan hewan, kamar mandi rumah yang berfungsi buat mandi sikat gigi buang air dan cuci tangan, inventaris, dan kebutuhan lapar haus kebersihan tenaga kebelet yang berpengaruh dan terhubung ke uang dompet yang sama.",
- "changelog": "Warung Kuliner Indonesia 6.0: dunia lengkap berfungsi bukan sekadar restoran. Ada kafe buat duduk pesan makan minum dan bantu kerja dapat uang, peternakan ayam sapi kambing dengan suara hewan rekaman asli bebas lisensi buat memberi makan merawat ambil telur dan susu lalu dijual atau jadi bahan warung, toko kelontong buat membeli odol sikat gigi sabun sampo handuk tisu perlengkapan mandi dan kebutuhan hewan, kamar mandi rumah yang berfungsi buat mandi sikat gigi buang air dan cuci tangan, inventaris, dan kebutuhan lapar haus kebersihan tenaga kebelet yang berpengaruh dan terhubung ke uang dompet yang sama."
+ "sha256": "b29c07a4afffccc9ac9b173c84c448d442cc931d125cdadec4fef3a15058c875",
+ "size": 9641311,
+ "notes": "Warung Kuliner Indonesia 6.1: sistem penjualan hewan ternak. Hewan yang sudah besar dan siap dijual bisa dijual ke toko hewan atau ke pasar, harga pasar sepuluh persen lebih tinggi. Harga tiap hewan berbeda menurut jenis, ukuran, umur, kesehatan, dan kondisinya, semakin besar dan semakin sehat semakin mahal. Pemain memilih hewan, melihat harga jualnya, lalu konfirmasi sebelum benar-benar terjual dan hilang dari peternakan. Uang hasil penjualan langsung masuk dompet buat membeli hewan baru, pakan ternak, bahan makanan, perlengkapan mandi, dan kebutuhan lain. Hewan baru yang dibeli masih kecil, beri makan dan rawat supaya besar dan siap dijual.",
+ "changelog": "Warung Kuliner Indonesia 6.1: sistem penjualan hewan ternak. Hewan yang sudah besar dan siap dijual bisa dijual ke toko hewan atau ke pasar, harga pasar sepuluh persen lebih tinggi. Harga tiap hewan berbeda menurut jenis, ukuran, umur, kesehatan, dan kondisinya, semakin besar dan semakin sehat semakin mahal. Pemain memilih hewan, melihat harga jualnya, lalu konfirmasi sebelum benar-benar terjual dan hilang dari peternakan. Uang hasil penjualan langsung masuk dompet buat membeli hewan baru, pakan ternak, bahan makanan, perlengkapan mandi, dan kebutuhan lain. Hewan baru yang dibeli masih kecil, beri makan dan rawat supaya besar dan siap dijual."
 }
