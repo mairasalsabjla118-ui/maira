@@ -1,12 +1,12 @@
 {
  "name": "Editor Video by Maira Teknologi",
- "version": "1.39",
- "versionName": "1.39",
- "versionCode": 40,
+ "version": "1.40",
+ "versionName": "1.40",
+ "versionCode": 41,
  "url": "https://drive.usercontent.google.com/download?id=1xXkN3yJ2Q2GdxcMqCXEhqNFs8koelCUK&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1xXkN3yJ2Q2GdxcMqCXEhqNFs8koelCUK&export=download&confirm=t",
- "sha256": "0167c8d7d628c5db36387ef22990d11a7675303bb6e5f9163368cac031b1c563",
+ "sha256": "322b06633c950371e9beda31456a515e2a5e0bfb7f194db9e463824b600b720f",
  "size": 238015,
- "notes": "Editor Video by Maira Teknologi 1.39: Fitur Terkunci di Pengaturan Aplikasi. Fitur premium video mengikuti musik atau teks ke ucapan, efek gema musik, dan voice changer musik dibuka dengan sandi dari developer Sabihis. Perbaikan ekspor dan halaman Bagikan tetap dipertahankan.",
- "changelog": "Editor Video by Maira Teknologi 1.39: Fitur Terkunci di Pengaturan Aplikasi. Fitur premium video mengikuti musik atau teks ke ucapan, efek gema musik, dan voice changer musik dibuka dengan sandi dari developer Sabihis. Perbaikan ekspor dan halaman Bagikan tetap dipertahankan."
+ "notes": "Editor Video by Maira Teknologi 1.40: perbaikan teks ke ucapan. Kalimat baru sekarang dibuatkan suara baru, tidak memakai suara TTS lama lagi. Proyek baru kosong juga tidak membawa teks dan suara TTS proyek sebelumnya.",
+ "changelog": "Editor Video by Maira Teknologi 1.40: perbaikan teks ke ucapan. Kalimat baru sekarang dibuatkan suara baru, tidak memakai suara TTS lama lagi. Proyek baru kosong juga tidak membawa teks dan suara TTS proyek sebelumnya."
 }
