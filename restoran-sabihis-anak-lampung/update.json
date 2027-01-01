@@ -1,12 +1,12 @@
 {
  "name": "Warung Kuliner Indonesia",
- "version": "6.3",
- "versionName": "6.3",
- "versionCode": 45,
- "url": "https://drive.usercontent.google.com/download?id=1XaeAaIgwdPNibneOlmlAdJr9_yI8dgXo&export=download&confirm=t",
- "apkUrl": "https://drive.usercontent.google.com/download?id=1XaeAaIgwdPNibneOlmlAdJr9_yI8dgXo&export=download&confirm=t",
- "sha256": "ded2f3e4b0cb492f45f6d49f8a91048f713368a91a3ceca038771d1499546a29",
- "size": 9772456,
- "notes": "Warung Kuliner Indonesia 6.3: perbaikan pembaruan file tidak cocok. Keterangan pembaruan sekarang selalu diambil segar, tidak memakai singgahan lama. Bila file yang diunduh tidak cocok, aplikasi mengambil keterangan terbaru dan mengunduh ulang otomatis sampai tiga kali. Ukuran, SHA-256, dan versi file tetap diperiksa sebelum dipasang.",
- "changelog": "Warung Kuliner Indonesia 6.3: perbaikan pembaruan file tidak cocok. Keterangan pembaruan sekarang selalu diambil segar, tidak memakai singgahan lama. Bila file yang diunduh tidak cocok, aplikasi mengambil keterangan terbaru dan mengunduh ulang otomatis sampai tiga kali. Ukuran, SHA-256, dan versi file tetap diperiksa sebelum dipasang."
+ "version": "6.4",
+ "versionName": "6.4",
+ "versionCode": 46,
+ "url": "https://drive.usercontent.google.com/download?id=1EJ2OalfehMNhemqVNh0n-21RCQxUbMhj&export=download&confirm=t",
+ "apkUrl": "https://drive.usercontent.google.com/download?id=1EJ2OalfehMNhemqVNh0n-21RCQxUbMhj&export=download&confirm=t",
+ "sha256": "ecba455b94c2325fab59328610a7cd14ce69e40724ae81cd3d70384f586bf5ff",
+ "size": 11997109,
+ "notes": "Warung Kuliner Indonesia 6.4: hotel, kolam renang, dan tempat lain yang berfungsi. Hotel sewa kamar Standar, Deluxe, Suite Keluarga, dan Suite Mewah Presiden, bisa tidur, mandi, sarapan, dan fasilitas lainnya. Kolam renang beli tiket, ganti pakaian, berenang, menyelam, bermain air, dan keluar. Ada taman kota, perpustakaan, apotek, dan bengkel kendaraan. Audio bebas lisensi sesuai tempatnya.",
+ "changelog": "Warung Kuliner Indonesia 6.4: hotel, kolam renang, dan tempat lain yang berfungsi. Hotel sewa kamar Standar, Deluxe, Suite Keluarga, dan Suite Mewah Presiden, bisa tidur, mandi, sarapan, dan fasilitas lainnya. Kolam renang beli tiket, ganti pakaian, berenang, menyelam, bermain air, dan keluar. Ada taman kota, perpustakaan, apotek, dan bengkel kendaraan. Audio bebas lisensi sesuai tempatnya."
 }
