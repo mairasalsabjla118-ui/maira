@@ -1,12 +1,12 @@
 {
  "name": "Restoran Sabihis Anak Lampung",
- "version": "4.5",
- "versionName": "4.5",
- "versionCode": 27,
+ "version": "4.6",
+ "versionName": "4.6",
+ "versionCode": 28,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "62129d0e3eaf967c98a595746f862d322fa969068cf3377990e68b6cb6464d95",
- "size": 7404403,
- "notes": "Restoran Sabihis Anak Lampung 4.5: suara klakson dibedakan tiap kendaraan, kendaraan murah klaksonnya tipis satu nada, kendaraan mahal klaksonnya berat dua nada. Motor bebek klaksonnya tinggi tipis, matik lembut, sport melengking, motor gede berat dua nada. Mobil kota murah klaksonnya tipis satu nada, mobil keluarga dua nada, SUV berat dua nada, mobil mewah paling berat dua nada. Varian nada dan warna suara dari rekaman klakson asli bebas lisensi. Di showroom tiap kendaraan disebut klaksonnya, tombol Klakson membunyikan klakson kendaraan yang dipakai. Permainan lain dan pembaruan otomatis tidak diubah.",
- "changelog": "Restoran Sabihis Anak Lampung 4.5: suara klakson dibedakan tiap kendaraan, kendaraan murah klaksonnya tipis satu nada, kendaraan mahal klaksonnya berat dua nada. Motor bebek klaksonnya tinggi tipis, matik lembut, sport melengking, motor gede berat dua nada. Mobil kota murah klaksonnya tipis satu nada, mobil keluarga dua nada, SUV berat dua nada, mobil mewah paling berat dua nada. Varian nada dan warna suara dari rekaman klakson asli bebas lisensi. Di showroom tiap kendaraan disebut klaksonnya, tombol Klakson membunyikan klakson kendaraan yang dipakai. Permainan lain dan pembaruan otomatis tidak diubah."
+ "sha256": "f44b6b8651006ead20fdf1b7ca764bdde33cfdb57ae9543cf719b4ed5d42d113",
+ "size": 7429193,
+ "notes": "Restoran Sabihis Anak Lampung 4.6: pembaca layar tetap bisa dipakai saat mengendarai, geser satu jari mencari tombol Starter, Klakson, dan Matikan mesin, geser dua jari buat berkendara, pembaca layar mati cukup geser satu jari. Motor dan mobil dilengkapi lampu sein, belok kanan sein kanan menyala otomatis, belok kiri sein kiri menyala otomatis, ada bunyi tik-tik sein. TTS pemandu memberi tahu bensin tersisa, kendaraan di depan dan di belakang, lampu sein, dan belok kanan atau kiri. Mobil ada tombol pintu yang bisa dicari geser pembaca layar: Pintu mobil dibuka, Masuk mobil, Pintu mobil ditutup, baru Starter. Motor tidak ada pintu, langsung Starter. Mesin nyala TTS bilang silakan matikan umpan balik suara atau pembaca layar untuk mengendarai. Permainan lain dan pembaruan otomatis tidak diubah.",
+ "changelog": "Restoran Sabihis Anak Lampung 4.6: pembaca layar tetap bisa dipakai saat mengendarai, geser satu jari mencari tombol Starter, Klakson, dan Matikan mesin, geser dua jari buat berkendara, pembaca layar mati cukup geser satu jari. Motor dan mobil dilengkapi lampu sein, belok kanan sein kanan menyala otomatis, belok kiri sein kiri menyala otomatis, ada bunyi tik-tik sein. TTS pemandu memberi tahu bensin tersisa, kendaraan di depan dan di belakang, lampu sein, dan belok kanan atau kiri. Mobil ada tombol pintu yang bisa dicari geser pembaca layar: Pintu mobil dibuka, Masuk mobil, Pintu mobil ditutup, baru Starter. Motor tidak ada pintu, langsung Starter. Mesin nyala TTS bilang silakan matikan umpan balik suara atau pembaca layar untuk mengendarai. Permainan lain dan pembaruan otomatis tidak diubah."
 }
