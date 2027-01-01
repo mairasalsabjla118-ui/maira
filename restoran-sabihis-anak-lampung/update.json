@@ -1,12 +1,12 @@
 {
  "name": "Restoran Sabihis Anak Lampung",
- "version": "2.9",
- "versionName": "2.9",
- "versionCode": 11,
+ "version": "3.0",
+ "versionName": "3.0",
+ "versionCode": 12,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "2afdf505c45fc4e124cd9abbad4158047ab07e192e4b4ff0d1e3e6afceda7b95",
- "size": 3144309,
- "notes": "Restoran Sabihis Anak Lampung 2.9: tombol Salin Kode di ruang mabar, yang tersalin cuma kodenya saja buat dibagikan ke teman. Motor dan pembaruan otomatis tetap seperti 2.8.",
- "changelog": "Restoran Sabihis Anak Lampung 2.9: tombol Salin Kode di ruang mabar, yang tersalin cuma kodenya saja buat dibagikan ke teman. Motor dan pembaruan otomatis tetap seperti 2.8."
+ "sha256": "d07726521f39da24a328cb382b69a7704e28895c902732e9de05c050e32cccd9",
+ "size": 4049819,
+ "notes": "Restoran Sabihis Anak Lampung 3.0: suara starter dan gas motor menyambung mulus tidak putus-putus, mesin idle terus menyala, belok menggeser suara tanpa memulai ulang. Salin Kode dan pembaruan otomatis tetap.",
+ "changelog": "Restoran Sabihis Anak Lampung 3.0: suara starter dan gas motor menyambung mulus tidak putus-putus, mesin idle terus menyala, belok menggeser suara tanpa memulai ulang. Salin Kode dan pembaruan otomatis tetap."
 }
