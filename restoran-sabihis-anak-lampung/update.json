@@ -1,12 +1,12 @@
 {
  "name": "Restoran Sabihis Anak Lampung",
- "version": "3.7",
- "versionName": "3.7",
- "versionCode": 19,
+ "version": "3.8",
+ "versionName": "3.8",
+ "versionCode": 20,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "5e68c758bd7b1540c51bb9bada28a5a0b381f1f2a31c3437e17d99b9c021bc3a",
+ "sha256": "5ee5fe84b401b5d231f2337dea024da80a705b379803a05aea4c8ed26ce88b64",
  "size": 4455628,
- "notes": "Restoran Sabihis Anak Lampung 3.7: halaman utama ada Mulai Bermain, Pengaturan, dan Profil di sebelah Pengaturan. Keterangan mode online bawaan dan tombol Kembali ke selamat datang dihilangkan, sekarang Kembali ke menu. Di Profil bisa daftar akun dengan email, melihat email dan akun sudah terdaftar atau belum, mengatur nama, jenis kelamin, kelurahan, dan custom nama kampung. Main sendiri belum punya akun diarahkan langsung daftar akun. Rumah yang sudah dibeli dan pabrik baru bisa dilihat sesudah akun terdaftar. Permainan dan pembaruan otomatis tidak diubah.",
- "changelog": "Restoran Sabihis Anak Lampung 3.7: halaman utama ada Mulai Bermain, Pengaturan, dan Profil di sebelah Pengaturan. Keterangan mode online bawaan dan tombol Kembali ke selamat datang dihilangkan, sekarang Kembali ke menu. Di Profil bisa daftar akun dengan email, melihat email dan akun sudah terdaftar atau belum, mengatur nama, jenis kelamin, kelurahan, dan custom nama kampung. Main sendiri belum punya akun diarahkan langsung daftar akun. Rumah yang sudah dibeli dan pabrik baru bisa dilihat sesudah akun terdaftar. Permainan dan pembaruan otomatis tidak diubah."
+ "notes": "Restoran Sabihis Anak Lampung 3.8: rumah gratis khusus developer tidak ikut ke pengguna lain. Tombol saldo tanpa batas, panel developer, dan rumah gratis hanya tampil saat akun developer masuk Mode online; pengguna lain tidak melihat tombolnya sama sekali. Rumah gratis dipisah dari rumah yang dibeli: hanya berlaku buat akun developer online, ganti akun atau mode offline rumah gratis tidak berlaku dan pemain biasa tetap membeli rumah dengan uang hasil melayani pembeli. Rumah yang sudah dibeli normal tidak berubah. Permainan lain dan pembaruan otomatis tidak diubah.",
+ "changelog": "Restoran Sabihis Anak Lampung 3.8: rumah gratis khusus developer tidak ikut ke pengguna lain. Tombol saldo tanpa batas, panel developer, dan rumah gratis hanya tampil saat akun developer masuk Mode online; pengguna lain tidak melihat tombolnya sama sekali. Rumah gratis dipisah dari rumah yang dibeli: hanya berlaku buat akun developer online, ganti akun atau mode offline rumah gratis tidak berlaku dan pemain biasa tetap membeli rumah dengan uang hasil melayani pembeli. Rumah yang sudah dibeli normal tidak berubah. Permainan lain dan pembaruan otomatis tidak diubah."
 }
