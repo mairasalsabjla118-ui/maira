@@ -1,12 +1,12 @@
 {
  "name": "Editor Video by Maira Teknologi",
- "version": "1.40",
- "versionName": "1.40",
- "versionCode": 41,
+ "version": "1.41",
+ "versionName": "1.41",
+ "versionCode": 42,
  "url": "https://drive.usercontent.google.com/download?id=1xXkN3yJ2Q2GdxcMqCXEhqNFs8koelCUK&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=1xXkN3yJ2Q2GdxcMqCXEhqNFs8koelCUK&export=download&confirm=t",
- "sha256": "322b06633c950371e9beda31456a515e2a5e0bfb7f194db9e463824b600b720f",
+ "sha256": "56de7526036abea8d62fb1a4a10a2e3de2ac5b6b99c29e6496ab5eb866bc99ff",
  "size": 238015,
- "notes": "Editor Video by Maira Teknologi 1.40: perbaikan teks ke ucapan. Kalimat baru sekarang dibuatkan suara baru, tidak memakai suara TTS lama lagi. Proyek baru kosong juga tidak membawa teks dan suara TTS proyek sebelumnya.",
- "changelog": "Editor Video by Maira Teknologi 1.40: perbaikan teks ke ucapan. Kalimat baru sekarang dibuatkan suara baru, tidak memakai suara TTS lama lagi. Proyek baru kosong juga tidak membawa teks dan suara TTS proyek sebelumnya."
+ "notes": "Editor Video by Maira Teknologi 1.41: hasil ekspor yang sudah tersimpan di galeri terhapus otomatis dari aplikasi dan tidak ada lagi di daftar hasil edit, sesi edit lama termasuk teks dan suara TTS dibersihkan supaya tidak ikut ke video berikutnya. Draft yang disimpan ke folder proyek tetap ada dan folder proyek bisa dihapus beserta draft di dalamnya. Kalimat baru, suara baru, dan gaya emosi baru sekarang dibuatkan suara baru, tidak memakai suara TTS lama lagi.",
+ "changelog": "Editor Video by Maira Teknologi 1.41: hasil ekspor yang sudah tersimpan di galeri terhapus otomatis dari aplikasi dan tidak ada lagi di daftar hasil edit, sesi edit lama termasuk teks dan suara TTS dibersihkan supaya tidak ikut ke video berikutnya. Draft yang disimpan ke folder proyek tetap ada dan folder proyek bisa dihapus beserta draft di dalamnya. Kalimat baru, suara baru, dan gaya emosi baru sekarang dibuatkan suara baru, tidak memakai suara TTS lama lagi."
 }
