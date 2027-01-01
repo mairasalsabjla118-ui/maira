@@ -1,12 +1,12 @@
 {
  "name": "Kota Sejahtera",
- "version": "7.1",
- "versionName": "7.1",
- "versionCode": 48,
- "url": "https://drive.usercontent.google.com/download?id=1JaLgu0mDeZelCp-RZ93JSWBEJlBKvwOu&export=download&confirm=t",
- "apkUrl": "https://drive.usercontent.google.com/download?id=1JaLgu0mDeZelCp-RZ93JSWBEJlBKvwOu&export=download&confirm=t",
- "sha256": "e3068db31ca713c6a242e1b70652970427b7e4e5e6b2eeec22e946a1e47552db",
- "size": 12034041,
- "notes": "Kota Sejahtera 7.1: ngobrol sekarang tersedia di semua tempat. Di warung tetap pergi ke warung, melayani pembeli sambil ngobrol dengan pembeli yang sedang dilayani. Tempat ngobrol ada di warung, kafe, toko kelontong, pasar, peternakan, kebun, kandang hewan, bengkel, pabrik, hotel, kolam renang, KP, kolam ikan, taman kota, perpustakaan, apotek, rumah, dan dengan bot. Bisa ngobrol dengan pelanggan, pembeli, penjual, petugas, pengunjung, bot, dan orang lain di tempat itu, menjawab pakai pilihan atau ketikan. TTS ngobrol hanya membacakan isi percakapan: sapaan, pertanyaan harga, pesanan, penawaran, tawar-menawar, pembayaran, dan ucapan terima kasih. Label tombol, keterangan menu, dan penjelasan sistem tidak dibacakan.",
- "changelog": "Kota Sejahtera 7.1: ngobrol sekarang tersedia di semua tempat. Di warung tetap pergi ke warung, melayani pembeli sambil ngobrol dengan pembeli yang sedang dilayani. Tempat ngobrol ada di warung, kafe, toko kelontong, pasar, peternakan, kebun, kandang hewan, bengkel, pabrik, hotel, kolam renang, KP, kolam ikan, taman kota, perpustakaan, apotek, rumah, dan dengan bot. Bisa ngobrol dengan pelanggan, pembeli, penjual, petugas, pengunjung, bot, dan orang lain di tempat itu, menjawab pakai pilihan atau ketikan. TTS ngobrol hanya membacakan isi percakapan: sapaan, pertanyaan harga, pesanan, penawaran, tawar-menawar, pembayaran, dan ucapan terima kasih. Label tombol, keterangan menu, dan penjelasan sistem tidak dibacakan."
+ "version": "7.2",
+ "versionName": "7.2",
+ "versionCode": 49,
+ "url": "https://drive.usercontent.google.com/download?id=1U-6csf4DaQ2hYLx-nMh1lU4T4Xg39k7Y&export=download&confirm=t",
+ "apkUrl": "https://drive.usercontent.google.com/download?id=1U-6csf4DaQ2hYLx-nMh1lU4T4Xg39k7Y&export=download&confirm=t",
+ "sha256": "f8629a4974d83ba7d7c272a2f1e36086c1b9949e2afe6b66f210fee8dd263083",
+ "size": 12046329,
+ "notes": "Kota Sejahtera 7.2: ada menu Balap Liar di halaman utama dekat Mulai Bermain dan Maira Entertainment. Balapan berdua: buat kode pertandingan, salin atau bagikan kode, pemain lain memasukkan kode untuk bergabung. Sebelum balapan pilih kendaraan motor atau mobil, boleh beda. Gestur sama seperti berkendara ke pasar: geser atas maju, geser bawah mundur, geser kiri belok kiri, geser kanan belok kanan. Menang finis duluan hadiah Rp100.000 dari server masuk saldo. Menabrak apa pun denda Rp100.000 tiap tabrakan langsung dipotong dan diberitahukan yang ditabrak.",
+ "changelog": "Kota Sejahtera 7.2: ada menu Balap Liar di halaman utama dekat Mulai Bermain dan Maira Entertainment. Balapan berdua: buat kode pertandingan, salin atau bagikan kode, pemain lain memasukkan kode untuk bergabung. Sebelum balapan pilih kendaraan motor atau mobil, boleh beda. Gestur sama seperti berkendara ke pasar: geser atas maju, geser bawah mundur, geser kiri belok kiri, geser kanan belok kanan. Menang finis duluan hadiah Rp100.000 dari server masuk saldo. Menabrak apa pun denda Rp100.000 tiap tabrakan langsung dipotong dan diberitahukan yang ditabrak."
 }
