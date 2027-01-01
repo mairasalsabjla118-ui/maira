@@ -1,12 +1,12 @@
 {
  "name": "Warung Kuliner Indonesia",
- "version": "5.8",
- "versionName": "5.8",
- "versionCode": 40,
+ "version": "5.9",
+ "versionName": "5.9",
+ "versionCode": 41,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "be76947620e4317153646795f42132a31de036a1b9f97b5beee6eb3bf700d827",
- "size": 9424019,
- "notes": "Warung Kuliner Indonesia 5.8: Maira Entertainment, obrolan komunitas. Label tombol pendek saja: Emoji, Ketik pesan, Kirim, Pesan suara, Opsi Lainnya, dan TTS tidak panjang lagi. Semua tombol di tab bawah seperti WhatsApp, halaman utama hanya chat dan kosong bila belum ada chat, chat berurutan. Pesan belum dibaca jumlahnya tampil di tombol Maira Entertainment dan hilang sesudah dibaca. Kembali ke menu utama di tab bawah pojok kanan.",
- "changelog": "Warung Kuliner Indonesia 5.8: Maira Entertainment, obrolan komunitas. Label tombol pendek saja: Emoji, Ketik pesan, Kirim, Pesan suara, Opsi Lainnya, dan TTS tidak panjang lagi. Semua tombol di tab bawah seperti WhatsApp, halaman utama hanya chat dan kosong bila belum ada chat, chat berurutan. Pesan belum dibaca jumlahnya tampil di tombol Maira Entertainment dan hilang sesudah dibaca. Kembali ke menu utama di tab bawah pojok kanan."
+ "sha256": "305ae01c3fe7cff201e914982d8a8b26a9b73c7ea8b138323b0da64472d424ab",
+ "size": 9428115,
+ "notes": "Warung Kuliner Indonesia 5.9: pembaruan otomatis sekarang diatur dari aplikasi admin. Bawaannya mati, yang menerima pembaruan hanya developer, pengguna lain tetap versi lama dan masih bisa dimainkan supaya tidak bosan mengikuti pembaruan terus. Sesudah admin menekan Nyalakan pembaruan otomatis untuk semua, semua game otomatis memperbarui seperti biasanya dan ada pesan broadcast pembaruan fitur. Judul dialog pembaruannya Pembaruan fitur terbaru.",
+ "changelog": "Warung Kuliner Indonesia 5.9: pembaruan otomatis sekarang diatur dari aplikasi admin. Bawaannya mati, yang menerima pembaruan hanya developer, pengguna lain tetap versi lama dan masih bisa dimainkan supaya tidak bosan mengikuti pembaruan terus. Sesudah admin menekan Nyalakan pembaruan otomatis untuk semua, semua game otomatis memperbarui seperti biasanya dan ada pesan broadcast pembaruan fitur. Judul dialog pembaruannya Pembaruan fitur terbaru."
 }
