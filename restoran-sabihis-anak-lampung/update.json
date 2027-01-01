@@ -1,12 +1,12 @@
 {
  "name": "Restoran Sabihis Anak Lampung",
- "version": "4.2",
- "versionName": "4.2",
- "versionCode": 24,
+ "version": "4.3",
+ "versionName": "4.3",
+ "versionCode": 25,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "442f3f972690f652b3da5e3b72022b85f3d75d9de977753c6cf38ce609364cc8",
- "size": 5197153,
- "notes": "Restoran Sabihis Anak Lampung 4.2: TTS panduan diperbaiki, saat aplikasi dibuka hanya mengucapkan Selamat datang di Restoran Sabihis anak Lampung, tidak menyebutkan mode lagi. Menu yang diklik dibacakan sesuai menunya, misalnya Main sendiri dan Main berdua. Audio background dilengkapi rekaman instrumen asli bebas lisensi, bukan buatan komputer: menu utama langsung instrumen gamelan xylophone Bali dicampur pelan suasana restoran seperti warung beneran, saat melayani ada musik instrumennya, ke pasar dan mengendarai motor ada musik gamelan Kraton, pasar, rumah, pengaturan, dan pabrik juga ada latar suaranya. Kredit sumber audio ada di Info Pengembang. Permainan dan pembaruan otomatis tidak diubah.",
- "changelog": "Restoran Sabihis Anak Lampung 4.2: TTS panduan diperbaiki, saat aplikasi dibuka hanya mengucapkan Selamat datang di Restoran Sabihis anak Lampung, tidak menyebutkan mode lagi. Menu yang diklik dibacakan sesuai menunya, misalnya Main sendiri dan Main berdua. Audio background dilengkapi rekaman instrumen asli bebas lisensi, bukan buatan komputer: menu utama langsung instrumen gamelan xylophone Bali dicampur pelan suasana restoran seperti warung beneran, saat melayani ada musik instrumennya, ke pasar dan mengendarai motor ada musik gamelan Kraton, pasar, rumah, pengaturan, dan pabrik juga ada latar suaranya. Kredit sumber audio ada di Info Pengembang. Permainan dan pembaruan otomatis tidak diubah."
+ "sha256": "7631c09c17224338390c83ce119ce2f8f134bd7f23857411a20f48687293c8a8",
+ "size": 6590235,
+ "notes": "Restoran Sabihis Anak Lampung 4.3: pergi ke pasar sekarang pilih kendaraan dulu. Di menu utama ada Showroom kendaraan berisi motor dan mobil bermacam-macam, makin bagus makin mahal, akun developer yang sudah terdaftar gratis mengambil kendaraan di showroom. Pulang ke warung dan ke rumah juga pilih kendaraan. Tombol gas dan pedal rem dihilangkan, yang ada hanya Starter, Klakson, Isi bensin di pom, Matikan mesin, dan Batal. Berkendara memakai gestur geser dan pembaca layar dimatikan saat menaiki kendaraan: geser ke atas maju giginya naik sendiri, mobil gigi 1 sampai 6 dan motor tergantung motornya, geser ke bawah rem, geser ke kanan belok kanan, geser ke kiri belok kiri. Suara mesin mobil dan motor rekaman asli bebas lisensi, kredit sumber ada di Info Pengembang. Permainan lain dan pembaruan otomatis tidak diubah.",
+ "changelog": "Restoran Sabihis Anak Lampung 4.3: pergi ke pasar sekarang pilih kendaraan dulu. Di menu utama ada Showroom kendaraan berisi motor dan mobil bermacam-macam, makin bagus makin mahal, akun developer yang sudah terdaftar gratis mengambil kendaraan di showroom. Pulang ke warung dan ke rumah juga pilih kendaraan. Tombol gas dan pedal rem dihilangkan, yang ada hanya Starter, Klakson, Isi bensin di pom, Matikan mesin, dan Batal. Berkendara memakai gestur geser dan pembaca layar dimatikan saat menaiki kendaraan: geser ke atas maju giginya naik sendiri, mobil gigi 1 sampai 6 dan motor tergantung motornya, geser ke bawah rem, geser ke kanan belok kanan, geser ke kiri belok kiri. Suara mesin mobil dan motor rekaman asli bebas lisensi, kredit sumber ada di Info Pengembang. Permainan lain dan pembaruan otomatis tidak diubah."
 }
