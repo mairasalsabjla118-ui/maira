@@ -1,12 +1,12 @@
 {
  "name": "Restoran Sabihis Anak Lampung",
- "version": "3.2",
- "versionName": "3.2",
- "versionCode": 14,
+ "version": "3.3",
+ "versionName": "3.3",
+ "versionCode": 15,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "3baa64023c7466be81cf7f9c63f8f551cd8f471a99a8720e5a49ba53f1f06747",
+ "sha256": "6709c2e1348a4b40f4dc4b916ee501c17ecf52f8d88fee800985f7c48c7fbbe7",
  "size": 4447436,
- "notes": "Restoran Sabihis Anak Lampung 3.2: sesudah belanja di pasar bisa pulang ke warung atau ke rumah naik motor, beloknya beda seperti dunia nyata, perjalanan lebih lambat, bensin berkurang dan ada pom bensin di satu titik jalan. Ada Pabrik bahan mentah, produksi mie ayam dan segala macam bahan lalu dibawa ke restoran, dengan suara blender, mixer adonan, mesin pabrik, dan konveyor rekaman bebas lisensi. Melayani, Salin Kode, suara motor menyambung, dan pembaruan otomatis tetap.",
- "changelog": "Restoran Sabihis Anak Lampung 3.2: sesudah belanja di pasar bisa pulang ke warung atau ke rumah naik motor, beloknya beda seperti dunia nyata, perjalanan lebih lambat, bensin berkurang dan ada pom bensin di satu titik jalan. Ada Pabrik bahan mentah, produksi mie ayam dan segala macam bahan lalu dibawa ke restoran, dengan suara blender, mixer adonan, mesin pabrik, dan konveyor rekaman bebas lisensi. Melayani, Salin Kode, suara motor menyambung, dan pembaruan otomatis tetap."
+ "notes": "Restoran Sabihis Anak Lampung 3.3: pembaruan otomatis diperbaiki. Pemasang pembaruan tidak lagi memakai provider yang tidak cocok di HP, sekarang berkas pembaruan langsung dipasang lewat pemasang Android dan paket hasil unduhan diperiksa dulu sebelum dipasang. Permainan tetap sama: melayani di warung, Salin Kode, motor ke pasar dan pulang ke warung atau rumah, pom bensin, dan Pabrik bahan mentah.",
+ "changelog": "Restoran Sabihis Anak Lampung 3.3: pembaruan otomatis diperbaiki. Pemasang pembaruan tidak lagi memakai provider yang tidak cocok di HP, sekarang berkas pembaruan langsung dipasang lewat pemasang Android dan paket hasil unduhan diperiksa dulu sebelum dipasang. Permainan tetap sama: melayani di warung, Salin Kode, motor ke pasar dan pulang ke warung atau rumah, pom bensin, dan Pabrik bahan mentah."
 }
