@@ -1,12 +1,12 @@
 {
  "name": "Warung Kuliner Indonesia",
- "version": "5.2",
- "versionName": "5.2",
- "versionCode": 34,
+ "version": "5.3",
+ "versionName": "5.3",
+ "versionCode": 35,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "8ca1de86785901244e007893a907f29abd638b8bc97daa849b835213cd4634ee",
- "size": 9403539,
- "notes": "Warung Kuliner Indonesia 5.2: nama restoran diganti Warung Kuliner Indonesia. Background baru yang sudah didengar dan dinyatakan pas ditanam semua: halaman utama instrumen keroncong Rayuan Pulau Kelapa, saat melayani angklung gamelan Bali, dan di pasar suasana pasar tradisional sungguhan. Rekaman asli dari YouTube lisensi Creative Commons Attribution, bukan buatan komputer, kredit sumber ditulis di Info Pengembang. Permainan lain dan pembaruan otomatis tidak diubah.",
- "changelog": "Warung Kuliner Indonesia 5.2: nama restoran diganti Warung Kuliner Indonesia. Background baru yang sudah didengar dan dinyatakan pas ditanam semua: halaman utama instrumen keroncong Rayuan Pulau Kelapa, saat melayani angklung gamelan Bali, dan di pasar suasana pasar tradisional sungguhan. Rekaman asli dari YouTube lisensi Creative Commons Attribution, bukan buatan komputer, kredit sumber ditulis di Info Pengembang. Permainan lain dan pembaruan otomatis tidak diubah."
+ "sha256": "050f305371f241460d623a0a46e9a2c5d9281b437fff12395df73db9f83b55c3",
+ "size": 9407635,
+ "notes": "Warung Kuliner Indonesia 5.3: pesan broadcast dari developer dan admin kedua. Admin bisa mengirim pesan ke seluruh pengguna, misalnya game akan dimatikan untuk pembaruan; pemberitahuan masuk walaupun game tidak dibuka, sesudah pengguna memperbarui ke 5.3, mengizinkan pemberitahuan, dan internetnya jalan. Pemeriksaan latar belakang berkala sekitar 15 menit dan bisa terlambat karena penghemat baterai. Di Pengaturan ada status pemberitahuan pesan broadcast. Developer dan admin kedua sama semua di aplikasi admin.",
+ "changelog": "Warung Kuliner Indonesia 5.3: pesan broadcast dari developer dan admin kedua. Admin bisa mengirim pesan ke seluruh pengguna, misalnya game akan dimatikan untuk pembaruan; pemberitahuan masuk walaupun game tidak dibuka, sesudah pengguna memperbarui ke 5.3, mengizinkan pemberitahuan, dan internetnya jalan. Pemeriksaan latar belakang berkala sekitar 15 menit dan bisa terlambat karena penghemat baterai. Di Pengaturan ada status pemberitahuan pesan broadcast. Developer dan admin kedua sama semua di aplikasi admin."
 }
