@@ -1,12 +1,12 @@
 {
  "name": "Restoran Sabihis Anak Lampung",
- "version": "5.0",
- "versionName": "5.0",
- "versionCode": 32,
+ "version": "5.1",
+ "versionName": "5.1",
+ "versionCode": 33,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "763630e485e83807b0135de2c5fdb0f238518fddb1ae82d75868831e07bb8b27",
+ "sha256": "6263a8316642d6923ce759b90e44deec151457250e8a7273708570bbc81da90b",
  "size": 7535763,
- "notes": "Restoran Sabihis Anak Lampung 5.0: pengguna yang baru masuk dan belum daftar akun tidak dimunculkan apa-apa dulu, langsung diarahkan ke daftar akun; sesudah daftar akun barulah halaman utama dan Pengaturan bisa ditemukan, yang sudah punya akun bisa masuk akun. Main berdua sekarang bisa memanggil lawan main bekerja di warung kita membantu melayani pelanggan, gajinya dibayar lewat dompet atau lewat kiriman saldo khusus developer. Minta bantuan belanja bukan hanya obrolan teks: teman menekan Belanjakan dan antarkan, belanjaannya otomatis diantarkan ke warung yang meminta, stok bertambah, dan diumumkan TTS. Teman mabar juga perlu versi 5.0 supaya panggilan bekerja dan antaran belanja terbaca. Permainan lain dan pembaruan otomatis tidak diubah.",
- "changelog": "Restoran Sabihis Anak Lampung 5.0: pengguna yang baru masuk dan belum daftar akun tidak dimunculkan apa-apa dulu, langsung diarahkan ke daftar akun; sesudah daftar akun barulah halaman utama dan Pengaturan bisa ditemukan, yang sudah punya akun bisa masuk akun. Main berdua sekarang bisa memanggil lawan main bekerja di warung kita membantu melayani pelanggan, gajinya dibayar lewat dompet atau lewat kiriman saldo khusus developer. Minta bantuan belanja bukan hanya obrolan teks: teman menekan Belanjakan dan antarkan, belanjaannya otomatis diantarkan ke warung yang meminta, stok bertambah, dan diumumkan TTS. Teman mabar juga perlu versi 5.0 supaya panggilan bekerja dan antaran belanja terbaca. Permainan lain dan pembaruan otomatis tidak diubah."
+ "notes": "Restoran Sabihis Anak Lampung 5.1: sekarang ada Keluar ruangan main berdua di menu utama, di obrolan ruang mabar, dan di halaman online, jadi tidak terjebak masih di dalam obrolan atau ruang bermain. Ditekan muncul pilihan Lanjutkan sesi main berdua di ruangan yang sama, Keluar ruangan main berdua, atau Buat kode baru untuk mabar lalu Salin Kode buat dikirim ke teman. Permainan lain dan pembaruan otomatis tidak diubah.",
+ "changelog": "Restoran Sabihis Anak Lampung 5.1: sekarang ada Keluar ruangan main berdua di menu utama, di obrolan ruang mabar, dan di halaman online, jadi tidak terjebak masih di dalam obrolan atau ruang bermain. Ditekan muncul pilihan Lanjutkan sesi main berdua di ruangan yang sama, Keluar ruangan main berdua, atau Buat kode baru untuk mabar lalu Salin Kode buat dikirim ke teman. Permainan lain dan pembaruan otomatis tidak diubah."
 }
