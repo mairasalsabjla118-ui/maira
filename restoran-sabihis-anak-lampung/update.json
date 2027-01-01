@@ -1,12 +1,12 @@
 {
  "name": "Restoran Sabihis Anak Lampung",
- "version": "4.3",
- "versionName": "4.3",
- "versionCode": 25,
+ "version": "4.4",
+ "versionName": "4.4",
+ "versionCode": 26,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "7631c09c17224338390c83ce119ce2f8f134bd7f23857411a20f48687293c8a8",
- "size": 6590235,
- "notes": "Restoran Sabihis Anak Lampung 4.3: pergi ke pasar sekarang pilih kendaraan dulu. Di menu utama ada Showroom kendaraan berisi motor dan mobil bermacam-macam, makin bagus makin mahal, akun developer yang sudah terdaftar gratis mengambil kendaraan di showroom. Pulang ke warung dan ke rumah juga pilih kendaraan. Tombol gas dan pedal rem dihilangkan, yang ada hanya Starter, Klakson, Isi bensin di pom, Matikan mesin, dan Batal. Berkendara memakai gestur geser dan pembaca layar dimatikan saat menaiki kendaraan: geser ke atas maju giginya naik sendiri, mobil gigi 1 sampai 6 dan motor tergantung motornya, geser ke bawah rem, geser ke kanan belok kanan, geser ke kiri belok kiri. Suara mesin mobil dan motor rekaman asli bebas lisensi, kredit sumber ada di Info Pengembang. Permainan lain dan pembaruan otomatis tidak diubah.",
- "changelog": "Restoran Sabihis Anak Lampung 4.3: pergi ke pasar sekarang pilih kendaraan dulu. Di menu utama ada Showroom kendaraan berisi motor dan mobil bermacam-macam, makin bagus makin mahal, akun developer yang sudah terdaftar gratis mengambil kendaraan di showroom. Pulang ke warung dan ke rumah juga pilih kendaraan. Tombol gas dan pedal rem dihilangkan, yang ada hanya Starter, Klakson, Isi bensin di pom, Matikan mesin, dan Batal. Berkendara memakai gestur geser dan pembaca layar dimatikan saat menaiki kendaraan: geser ke atas maju giginya naik sendiri, mobil gigi 1 sampai 6 dan motor tergantung motornya, geser ke bawah rem, geser ke kanan belok kanan, geser ke kiri belok kiri. Suara mesin mobil dan motor rekaman asli bebas lisensi, kredit sumber ada di Info Pengembang. Permainan lain dan pembaruan otomatis tidak diubah."
+ "sha256": "38cb95c51e2856361a9df23520b0ecc9bb1f81ba8d258988e45db2590b9892ef",
+ "size": 7231723,
+ "notes": "Restoran Sabihis Anak Lampung 4.4: gestur geser ke atas lagi gas semakin naik, gigi naik sendiri dan kendaraan semakin cepat, gigi satu gasnya pelan, kecepatan diumumkan dan nada mesin naik. Setiap motor dan mobil suara mesinnya berbeda, motor bebek suara Yamaha, matik, sport, gede, dan tiap mobil beda, varian nada dari rekaman asli bebas lisensi. Pom bensin ada di setiap jalan tapi agak jarang dan bensin lebih awet, tidak isi bensin setiap saat. Main berdua bisa minta bantuan lawan main belanja dulu ke pasar, ngobrol lewat pesan teks dan pesan suara, dan kirim duit lewat dompet sendiri bukan lewat saldo, duit pengirim berkurang dan masuk dompet lawan main. Suara langsung tidak bisa di server gratisan, ngobrolnya lewat pesan saja. Permainan lain dan pembaruan otomatis tidak diubah.",
+ "changelog": "Restoran Sabihis Anak Lampung 4.4: gestur geser ke atas lagi gas semakin naik, gigi naik sendiri dan kendaraan semakin cepat, gigi satu gasnya pelan, kecepatan diumumkan dan nada mesin naik. Setiap motor dan mobil suara mesinnya berbeda, motor bebek suara Yamaha, matik, sport, gede, dan tiap mobil beda, varian nada dari rekaman asli bebas lisensi. Pom bensin ada di setiap jalan tapi agak jarang dan bensin lebih awet, tidak isi bensin setiap saat. Main berdua bisa minta bantuan lawan main belanja dulu ke pasar, ngobrol lewat pesan teks dan pesan suara, dan kirim duit lewat dompet sendiri bukan lewat saldo, duit pengirim berkurang dan masuk dompet lawan main. Suara langsung tidak bisa di server gratisan, ngobrolnya lewat pesan saja. Permainan lain dan pembaruan otomatis tidak diubah."
 }
