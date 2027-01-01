@@ -1,12 +1,12 @@
 {
  "name": "Restoran Sabihis Anak Lampung",
- "version": "3.4",
- "versionName": "3.4",
- "versionCode": 16,
+ "version": "3.5",
+ "versionName": "3.5",
+ "versionCode": 17,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "e571f4e544cfe99d0cb4bcb3751bb62c9843e95797d8d774dd8e828d5b62398f",
- "size": 4451532,
- "notes": "Restoran Sabihis Anak Lampung 3.4: halaman pertama selamat datang, tekan Mulai Bermain lalu pilih main sendiri atau main berdua. Mode online ini bawaannya, mode offline diaktifkan di Pengaturan, di Pengaturan juga bisa mengatur audio dan TTS. Di rumah kamar tidur ada tombol Tidur dan Bangun dari tidur, diumumkan tidur jam berapa dan bangun jam berapa. Kalau lapar, masak dulu di dapur rumah lalu makan, habis itu kerja lagi ke warung. Selesai melayani pembeli kembali ke menu utama, dari menu utama bisa ke rumah, pergi ke pasar, atau ke pabrik. Motor, pabrik, Salin Kode, dan pembaruan otomatis tetap sama.",
- "changelog": "Restoran Sabihis Anak Lampung 3.4: halaman pertama selamat datang, tekan Mulai Bermain lalu pilih main sendiri atau main berdua. Mode online ini bawaannya, mode offline diaktifkan di Pengaturan, di Pengaturan juga bisa mengatur audio dan TTS. Di rumah kamar tidur ada tombol Tidur dan Bangun dari tidur, diumumkan tidur jam berapa dan bangun jam berapa. Kalau lapar, masak dulu di dapur rumah lalu makan, habis itu kerja lagi ke warung. Selesai melayani pembeli kembali ke menu utama, dari menu utama bisa ke rumah, pergi ke pasar, atau ke pabrik. Motor, pabrik, Salin Kode, dan pembaruan otomatis tetap sama."
+ "sha256": "189b99dcb9cd9c3a3c5d6a2011b59cf19219c125753d24908584c7929ca276a2",
+ "size": 4455628,
+ "notes": "Restoran Sabihis Anak Lampung 3.5: perbaikan unduhan pembaruan yang gagal tidak cocok. Keterangan pembaruan sekarang selalu diambil yang paling baru, dan bila unduhan belum cocok aplikasi mengambil keterangan terbaru lalu mengunduh ulang otomatis sampai 3 kali, tidak langsung gagal. Bila tetap gagal, muncul keterangan sebabnya dan tombol Coba Lagi. Permainan, motor, pabrik, dan Salin Kode tetap sama.",
+ "changelog": "Restoran Sabihis Anak Lampung 3.5: perbaikan unduhan pembaruan yang gagal tidak cocok. Keterangan pembaruan sekarang selalu diambil yang paling baru, dan bila unduhan belum cocok aplikasi mengambil keterangan terbaru lalu mengunduh ulang otomatis sampai 3 kali, tidak langsung gagal. Bila tetap gagal, muncul keterangan sebabnya dan tombol Coba Lagi. Permainan, motor, pabrik, dan Salin Kode tetap sama."
 }
