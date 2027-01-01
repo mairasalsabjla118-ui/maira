@@ -1,12 +1,12 @@
 {
  "name": "Warung Kuliner Indonesia",
- "version": "5.6",
- "versionName": "5.6",
- "versionCode": 38,
+ "version": "5.7",
+ "versionName": "5.7",
+ "versionCode": 39,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "e286e883121d3fbaafa12f7c5edfd8ad6ba949621f96ebde9db4146820b5c08f",
- "size": 9424019,
- "notes": "Warung Kuliner Indonesia 5.6: Maira Entertainment diperbaiki seperti chat WhatsApp. Keyboard tidak ketutup sendiri lagi saat mengetik, chat berurutan dengan nama pengirim saja (akun developer tampil Developer Maira, bukan alamat email), ada Emoji yang bisa dikirim, Opsi Lainnya berisi Muat Ulang dan Bersihkan Chat di aplikasi masing-masing. Chat tidak terhapus saat game ditutup, chat baru diberitahukan walaupun game tidak dibuka.",
- "changelog": "Warung Kuliner Indonesia 5.6: Maira Entertainment diperbaiki seperti chat WhatsApp. Keyboard tidak ketutup sendiri lagi saat mengetik, chat berurutan dengan nama pengirim saja (akun developer tampil Developer Maira, bukan alamat email), ada Emoji yang bisa dikirim, Opsi Lainnya berisi Muat Ulang dan Bersihkan Chat di aplikasi masing-masing. Chat tidak terhapus saat game ditutup, chat baru diberitahukan walaupun game tidak dibuka."
+ "sha256": "ba6227abd564a5831264cb3420fb6b4387bc7acadb3ca44c77b59b2d8f71a7d3",
+ "size": 9428115,
+ "notes": "Warung Kuliner Indonesia 5.7: Maira Entertainment Opsi Lainnya diperbaiki, Bersihkan Chat paling atas dan benar-benar membersihkan semua isi chat di aplikasi masing-masing. Halaman chat seperti WhatsApp, utama hanya chat, tombol di bawah: Emoji pojok kiri bawah, kotak edit, Kirim satu tombol buat pesan teks dan pesan suara, Suara pojok kanan bawah. Rekam dulu, berhenti, lalu Kirim. Chat masuk bergetar.",
+ "changelog": "Warung Kuliner Indonesia 5.7: Maira Entertainment Opsi Lainnya diperbaiki, Bersihkan Chat paling atas dan benar-benar membersihkan semua isi chat di aplikasi masing-masing. Halaman chat seperti WhatsApp, utama hanya chat, tombol di bawah: Emoji pojok kiri bawah, kotak edit, Kirim satu tombol buat pesan teks dan pesan suara, Suara pojok kanan bawah. Rekam dulu, berhenti, lalu Kirim. Chat masuk bergetar."
 }
