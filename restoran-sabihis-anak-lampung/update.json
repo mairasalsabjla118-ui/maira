@@ -1,12 +1,12 @@
 {
  "name": "Warung Kuliner Indonesia",
- "version": "5.3",
- "versionName": "5.3",
- "versionCode": 35,
+ "version": "5.4",
+ "versionName": "5.4",
+ "versionCode": 36,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "050f305371f241460d623a0a46e9a2c5d9281b437fff12395df73db9f83b55c3",
+ "sha256": "3eefc428ff5aa7255cd48094198b6651f389d46b805066dcc9a514e5f006e668",
  "size": 9407635,
- "notes": "Warung Kuliner Indonesia 5.3: pesan broadcast dari developer dan admin kedua. Admin bisa mengirim pesan ke seluruh pengguna, misalnya game akan dimatikan untuk pembaruan; pemberitahuan masuk walaupun game tidak dibuka, sesudah pengguna memperbarui ke 5.3, mengizinkan pemberitahuan, dan internetnya jalan. Pemeriksaan latar belakang berkala sekitar 15 menit dan bisa terlambat karena penghemat baterai. Di Pengaturan ada status pemberitahuan pesan broadcast. Developer dan admin kedua sama semua di aplikasi admin.",
- "changelog": "Warung Kuliner Indonesia 5.3: pesan broadcast dari developer dan admin kedua. Admin bisa mengirim pesan ke seluruh pengguna, misalnya game akan dimatikan untuk pembaruan; pemberitahuan masuk walaupun game tidak dibuka, sesudah pengguna memperbarui ke 5.3, mengizinkan pemberitahuan, dan internetnya jalan. Pemeriksaan latar belakang berkala sekitar 15 menit dan bisa terlambat karena penghemat baterai. Di Pengaturan ada status pemberitahuan pesan broadcast. Developer dan admin kedua sama semua di aplikasi admin."
+ "notes": "Warung Kuliner Indonesia 5.4: Restart Game dari aplikasi admin sekarang hanya memuat ulang permainan, tidak mengatur ulang kemajuan seperti baru daftar akun. Uang, bahan, tingkat restoran, rumah, kendaraan, akun, dan profil tetap, tidak perlu daftar akun lagi sesudah Restart.",
+ "changelog": "Warung Kuliner Indonesia 5.4: Restart Game dari aplikasi admin sekarang hanya memuat ulang permainan, tidak mengatur ulang kemajuan seperti baru daftar akun. Uang, bahan, tingkat restoran, rumah, kendaraan, akun, dan profil tetap, tidak perlu daftar akun lagi sesudah Restart."
 }
