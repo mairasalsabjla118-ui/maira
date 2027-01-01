@@ -1,12 +1,12 @@
 {
  "name": "Kota Sejahtera",
- "version": "7.0",
- "versionName": "7.0",
- "versionCode": 47,
- "url": "https://drive.usercontent.google.com/download?id=1xxCCqf6ioHDSEbmPrpMuFmvHcPRFycRw&export=download&confirm=t",
- "apkUrl": "https://drive.usercontent.google.com/download?id=1xxCCqf6ioHDSEbmPrpMuFmvHcPRFycRw&export=download&confirm=t",
- "sha256": "710d91e0ead1a790936fcb75de791e2724e0d33ae61de36d66c0613f7569a417",
+ "version": "7.1",
+ "versionName": "7.1",
+ "versionCode": 48,
+ "url": "https://drive.usercontent.google.com/download?id=1JaLgu0mDeZelCp-RZ93JSWBEJlBKvwOu&export=download&confirm=t",
+ "apkUrl": "https://drive.usercontent.google.com/download?id=1JaLgu0mDeZelCp-RZ93JSWBEJlBKvwOu&export=download&confirm=t",
+ "sha256": "e3068db31ca713c6a242e1b70652970427b7e4e5e6b2eeec22e946a1e47552db",
  "size": 12034041,
- "notes": "Kota Sejahtera 7.0: nama game baru, bukan warung saja. Kandang ayam sapi kambing bebek masing-masing bisa dimasuki dibersihkan diberi pakan dirawat, kebun tanam sayur buah siram pupuk panen, pergi ke mana-mana naik motor atau jalan kaki dekat, bengkel servis kendaraan orang dapat upah, KP sendiri dan KP orang lain, pabrik tahu tempe dan produksi lain, inventaris dekat toko kelontong, ngobrol pelanggan dibacakan TTS, bangun restoran kafe dan usaha lain bisa dikelola disewakan dijual dan beli usaha orang, pilihan main sendiri atau main dengan bot. Posisi terakhir tersimpan, tetap di tempat sampai menekan menu utama sendiri.",
- "changelog": "Kota Sejahtera 7.0: nama game baru, bukan warung saja. Kandang ayam sapi kambing bebek masing-masing bisa dimasuki dibersihkan diberi pakan dirawat, kebun tanam sayur buah siram pupuk panen, pergi ke mana-mana naik motor atau jalan kaki dekat, bengkel servis kendaraan orang dapat upah, KP sendiri dan KP orang lain, pabrik tahu tempe dan produksi lain, inventaris dekat toko kelontong, ngobrol pelanggan dibacakan TTS, bangun restoran kafe dan usaha lain bisa dikelola disewakan dijual dan beli usaha orang, pilihan main sendiri atau main dengan bot. Posisi terakhir tersimpan, tetap di tempat sampai menekan menu utama sendiri."
+ "notes": "Kota Sejahtera 7.1: ngobrol sekarang tersedia di semua tempat. Di warung tetap pergi ke warung, melayani pembeli sambil ngobrol dengan pembeli yang sedang dilayani. Tempat ngobrol ada di warung, kafe, toko kelontong, pasar, peternakan, kebun, kandang hewan, bengkel, pabrik, hotel, kolam renang, KP, kolam ikan, taman kota, perpustakaan, apotek, rumah, dan dengan bot. Bisa ngobrol dengan pelanggan, pembeli, penjual, petugas, pengunjung, bot, dan orang lain di tempat itu, menjawab pakai pilihan atau ketikan. TTS ngobrol hanya membacakan isi percakapan: sapaan, pertanyaan harga, pesanan, penawaran, tawar-menawar, pembayaran, dan ucapan terima kasih. Label tombol, keterangan menu, dan penjelasan sistem tidak dibacakan.",
+ "changelog": "Kota Sejahtera 7.1: ngobrol sekarang tersedia di semua tempat. Di warung tetap pergi ke warung, melayani pembeli sambil ngobrol dengan pembeli yang sedang dilayani. Tempat ngobrol ada di warung, kafe, toko kelontong, pasar, peternakan, kebun, kandang hewan, bengkel, pabrik, hotel, kolam renang, KP, kolam ikan, taman kota, perpustakaan, apotek, rumah, dan dengan bot. Bisa ngobrol dengan pelanggan, pembeli, penjual, petugas, pengunjung, bot, dan orang lain di tempat itu, menjawab pakai pilihan atau ketikan. TTS ngobrol hanya membacakan isi percakapan: sapaan, pertanyaan harga, pesanan, penawaran, tawar-menawar, pembayaran, dan ucapan terima kasih. Label tombol, keterangan menu, dan penjelasan sistem tidak dibacakan."
 }
