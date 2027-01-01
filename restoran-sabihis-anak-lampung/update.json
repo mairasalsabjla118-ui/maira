@@ -1,12 +1,12 @@
 {
  "name": "Restoran Sabihis Anak Lampung",
- "version": "4.0",
- "versionName": "4.0",
- "versionCode": 22,
+ "version": "4.1",
+ "versionName": "4.1",
+ "versionCode": 23,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "87f92818492d3e681892ad279135e9004600f377fd8d4ea2503c959d85961667",
- "size": 4455628,
- "notes": "Restoran Sabihis Anak Lampung 4.0: perbaikan aplikasi terus berhenti. Penyebabnya di 3.9 hasil pemeriksaan menu tersedia menimpa daftar nama menu, jadi saat pembeli dipanggil Android menolak dan aplikasi berhenti. Sekarang diperbaiki, permainan lain dan pembaruan otomatis tidak diubah.",
- "changelog": "Restoran Sabihis Anak Lampung 4.0: perbaikan aplikasi terus berhenti. Penyebabnya di 3.9 hasil pemeriksaan menu tersedia menimpa daftar nama menu, jadi saat pembeli dipanggil Android menolak dan aplikasi berhenti. Sekarang diperbaiki, permainan lain dan pembaruan otomatis tidak diubah."
+ "sha256": "a4ceef99f7c7cb8d41ab4ca1c69cf6c88d618e959c52d8c379f821af9c37e852",
+ "size": 4459724,
+ "notes": "Restoran Sabihis Anak Lampung 4.1: melayani di warung diperbaiki. Pelanggan datang sendiri dan memanggil Kakak, bukan Kakak yang memanggil pelanggan, tombolnya Tunggu pelanggan datang. Pesanan makanan sekalian minuman: makanan dimasak dulu, air putih diambilkan, es buah dan jus dimasukkan ke blender. Sesudah diantar pelanggan berterima kasih makanannya enak lalu membayar, Kakak tetap di warung melayani pelanggan lain, tidak kembali ke menu utama. Hanya menekan Kembali ke menu utama baru kembali, dari menu utama bisa ke warung, pasar, rumah, atau pabrik. Dompet dibawa ke mana-mana, bisa dicek di warung, rumah, pasar, dan pabrik, kekurangan bahan bisa dibeli di pasar memakai uang dompet. Pembaruan otomatis tidak diubah.",
+ "changelog": "Restoran Sabihis Anak Lampung 4.1: melayani di warung diperbaiki. Pelanggan datang sendiri dan memanggil Kakak, bukan Kakak yang memanggil pelanggan, tombolnya Tunggu pelanggan datang. Pesanan makanan sekalian minuman: makanan dimasak dulu, air putih diambilkan, es buah dan jus dimasukkan ke blender. Sesudah diantar pelanggan berterima kasih makanannya enak lalu membayar, Kakak tetap di warung melayani pelanggan lain, tidak kembali ke menu utama. Hanya menekan Kembali ke menu utama baru kembali, dari menu utama bisa ke warung, pasar, rumah, atau pabrik. Dompet dibawa ke mana-mana, bisa dicek di warung, rumah, pasar, dan pabrik, kekurangan bahan bisa dibeli di pasar memakai uang dompet. Pembaruan otomatis tidak diubah."
 }
