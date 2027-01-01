@@ -1,12 +1,12 @@
 {
  "name": "Restoran Sabihis Anak Lampung",
- "version": "3.6",
- "versionName": "3.6",
- "versionCode": 18,
+ "version": "3.7",
+ "versionName": "3.7",
+ "versionCode": 19,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "07cc7c6ce85fac39ad3802df6883e1e232c1a24c26b02a30bf6511a95366b7c0",
- "size": 4451532,
- "notes": "Restoran Sabihis Anak Lampung 3.6: pembaruan otomatis dinormalkan seperti aplikasi pada umumnya. Aplikasi memeriksa pembaruan, menampilkan dialog Unduh dan Pasang atau Nanti, mengunduh dengan persentase, memeriksa ukuran dan SHA-256, lalu membuka pemasang Android. Versi yang sudah terbaru tidak ditawarkan lagi, dan Cek Pembaruan tetap ada di Pengaturan. Permainan tidak diubah.",
- "changelog": "Restoran Sabihis Anak Lampung 3.6: pembaruan otomatis dinormalkan seperti aplikasi pada umumnya. Aplikasi memeriksa pembaruan, menampilkan dialog Unduh dan Pasang atau Nanti, mengunduh dengan persentase, memeriksa ukuran dan SHA-256, lalu membuka pemasang Android. Versi yang sudah terbaru tidak ditawarkan lagi, dan Cek Pembaruan tetap ada di Pengaturan. Permainan tidak diubah."
+ "sha256": "5e68c758bd7b1540c51bb9bada28a5a0b381f1f2a31c3437e17d99b9c021bc3a",
+ "size": 4455628,
+ "notes": "Restoran Sabihis Anak Lampung 3.7: halaman utama ada Mulai Bermain, Pengaturan, dan Profil di sebelah Pengaturan. Keterangan mode online bawaan dan tombol Kembali ke selamat datang dihilangkan, sekarang Kembali ke menu. Di Profil bisa daftar akun dengan email, melihat email dan akun sudah terdaftar atau belum, mengatur nama, jenis kelamin, kelurahan, dan custom nama kampung. Main sendiri belum punya akun diarahkan langsung daftar akun. Rumah yang sudah dibeli dan pabrik baru bisa dilihat sesudah akun terdaftar. Permainan dan pembaruan otomatis tidak diubah.",
+ "changelog": "Restoran Sabihis Anak Lampung 3.7: halaman utama ada Mulai Bermain, Pengaturan, dan Profil di sebelah Pengaturan. Keterangan mode online bawaan dan tombol Kembali ke selamat datang dihilangkan, sekarang Kembali ke menu. Di Profil bisa daftar akun dengan email, melihat email dan akun sudah terdaftar atau belum, mengatur nama, jenis kelamin, kelurahan, dan custom nama kampung. Main sendiri belum punya akun diarahkan langsung daftar akun. Rumah yang sudah dibeli dan pabrik baru bisa dilihat sesudah akun terdaftar. Permainan dan pembaruan otomatis tidak diubah."
 }
