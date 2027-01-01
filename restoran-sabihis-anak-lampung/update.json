@@ -1,12 +1,12 @@
 {
  "name": "Restoran Sabihis Anak Lampung",
- "version": "3.5",
- "versionName": "3.5",
- "versionCode": 17,
+ "version": "3.6",
+ "versionName": "3.6",
+ "versionCode": 18,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "189b99dcb9cd9c3a3c5d6a2011b59cf19219c125753d24908584c7929ca276a2",
- "size": 4455628,
- "notes": "Restoran Sabihis Anak Lampung 3.5: perbaikan unduhan pembaruan yang gagal tidak cocok. Keterangan pembaruan sekarang selalu diambil yang paling baru, dan bila unduhan belum cocok aplikasi mengambil keterangan terbaru lalu mengunduh ulang otomatis sampai 3 kali, tidak langsung gagal. Bila tetap gagal, muncul keterangan sebabnya dan tombol Coba Lagi. Permainan, motor, pabrik, dan Salin Kode tetap sama.",
- "changelog": "Restoran Sabihis Anak Lampung 3.5: perbaikan unduhan pembaruan yang gagal tidak cocok. Keterangan pembaruan sekarang selalu diambil yang paling baru, dan bila unduhan belum cocok aplikasi mengambil keterangan terbaru lalu mengunduh ulang otomatis sampai 3 kali, tidak langsung gagal. Bila tetap gagal, muncul keterangan sebabnya dan tombol Coba Lagi. Permainan, motor, pabrik, dan Salin Kode tetap sama."
+ "sha256": "07cc7c6ce85fac39ad3802df6883e1e232c1a24c26b02a30bf6511a95366b7c0",
+ "size": 4451532,
+ "notes": "Restoran Sabihis Anak Lampung 3.6: pembaruan otomatis dinormalkan seperti aplikasi pada umumnya. Aplikasi memeriksa pembaruan, menampilkan dialog Unduh dan Pasang atau Nanti, mengunduh dengan persentase, memeriksa ukuran dan SHA-256, lalu membuka pemasang Android. Versi yang sudah terbaru tidak ditawarkan lagi, dan Cek Pembaruan tetap ada di Pengaturan. Permainan tidak diubah.",
+ "changelog": "Restoran Sabihis Anak Lampung 3.6: pembaruan otomatis dinormalkan seperti aplikasi pada umumnya. Aplikasi memeriksa pembaruan, menampilkan dialog Unduh dan Pasang atau Nanti, mengunduh dengan persentase, memeriksa ukuran dan SHA-256, lalu membuka pemasang Android. Versi yang sudah terbaru tidak ditawarkan lagi, dan Cek Pembaruan tetap ada di Pengaturan. Permainan tidak diubah."
 }
