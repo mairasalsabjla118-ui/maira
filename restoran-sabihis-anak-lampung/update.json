@@ -1,12 +1,12 @@
 {
  "name": "Warung Kuliner Indonesia",
- "version": "5.5",
- "versionName": "5.5",
- "versionCode": 37,
+ "version": "5.6",
+ "versionName": "5.6",
+ "versionCode": 38,
  "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
  "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "9cf82599a003a2e0265b767966504af5f4d6a1c830cc5ec7372073d24f1f9cc4",
- "size": 9419923,
- "notes": "Warung Kuliner Indonesia 5.5: di halaman utama sebelum bermain ada Maira Entertainment, diskusi dan berbagi pengalaman main lewat pesan teks dan pesan suara yang bisa diputar, nama yang tampil nama pengguna bukan alamat email. Satu HP satu akun, tidak bisa daftar atau masuk akun kedua di HP yang sama. Di ruang bermain bisa pergi ke pasar bersama bonceng motor teman, membonceng atau dibonceng.",
- "changelog": "Warung Kuliner Indonesia 5.5: di halaman utama sebelum bermain ada Maira Entertainment, diskusi dan berbagi pengalaman main lewat pesan teks dan pesan suara yang bisa diputar, nama yang tampil nama pengguna bukan alamat email. Satu HP satu akun, tidak bisa daftar atau masuk akun kedua di HP yang sama. Di ruang bermain bisa pergi ke pasar bersama bonceng motor teman, membonceng atau dibonceng."
+ "sha256": "e286e883121d3fbaafa12f7c5edfd8ad6ba949621f96ebde9db4146820b5c08f",
+ "size": 9424019,
+ "notes": "Warung Kuliner Indonesia 5.6: Maira Entertainment diperbaiki seperti chat WhatsApp. Keyboard tidak ketutup sendiri lagi saat mengetik, chat berurutan dengan nama pengirim saja (akun developer tampil Developer Maira, bukan alamat email), ada Emoji yang bisa dikirim, Opsi Lainnya berisi Muat Ulang dan Bersihkan Chat di aplikasi masing-masing. Chat tidak terhapus saat game ditutup, chat baru diberitahukan walaupun game tidak dibuka.",
+ "changelog": "Warung Kuliner Indonesia 5.6: Maira Entertainment diperbaiki seperti chat WhatsApp. Keyboard tidak ketutup sendiri lagi saat mengetik, chat berurutan dengan nama pengirim saja (akun developer tampil Developer Maira, bukan alamat email), ada Emoji yang bisa dikirim, Opsi Lainnya berisi Muat Ulang dan Bersihkan Chat di aplikasi masing-masing. Chat tidak terhapus saat game ditutup, chat baru diberitahukan walaupun game tidak dibuka."
 }
