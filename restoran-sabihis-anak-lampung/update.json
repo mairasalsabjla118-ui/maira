@@ -1,12 +1,12 @@
 {
  "name": "Warung Kuliner Indonesia",
- "version": "6.2",
- "versionName": "6.2",
- "versionCode": 44,
- "url": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "apkUrl": "https://drive.usercontent.google.com/download?id=11M4slcuFXfRfH4Rai4HJoxglRCpcaRJO&export=download&confirm=t",
- "sha256": "6bd69bbfbdb85b40fd487f340776f0750815adfb274d1ccb57414ce49bbc36f4",
+ "version": "6.3",
+ "versionName": "6.3",
+ "versionCode": 45,
+ "url": "https://drive.usercontent.google.com/download?id=1XaeAaIgwdPNibneOlmlAdJr9_yI8dgXo&export=download&confirm=t",
+ "apkUrl": "https://drive.usercontent.google.com/download?id=1XaeAaIgwdPNibneOlmlAdJr9_yI8dgXo&export=download&confirm=t",
+ "sha256": "ded2f3e4b0cb492f45f6d49f8a91048f713368a91a3ceca038771d1499546a29",
  "size": 9772456,
- "notes": "Warung Kuliner Indonesia 6.2: sistem kolam ikan berfungsi. Kolam kecil, sedang, dan besar dibeli pakai uang game, tidak gratis. Semakin besar kolamnya semakin mahal, tetapi kapasitas ikannya semakin banyak: kecil 20 ekor, sedang 60 ekor, besar 150 ekor, dan kolam bisa diperbesar. Beli bibit ikan lele, nila, dan gurame, beri makan pakan ikan dari toko kelontong, rawat dan bersihkan air kolam, ikan tumbuh menjadi besar. Ikan besar bisa dipanen masuk inventaris buat bahan warung kuliner, atau dijual ke toko ikan dan ke pasar. Harga jual berbeda menurut jenis, ukuran, dan kondisi ikan, semakin besar semakin mahal, harga pasar sepuluh persen lebih tinggi. Ada suara air kolam ikan rekaman asli bebas lisensi.",
- "changelog": "Warung Kuliner Indonesia 6.2: sistem kolam ikan berfungsi. Kolam kecil, sedang, dan besar dibeli pakai uang game, tidak gratis. Semakin besar kolamnya semakin mahal, tetapi kapasitas ikannya semakin banyak: kecil 20 ekor, sedang 60 ekor, besar 150 ekor, dan kolam bisa diperbesar. Beli bibit ikan lele, nila, dan gurame, beri makan pakan ikan dari toko kelontong, rawat dan bersihkan air kolam, ikan tumbuh menjadi besar. Ikan besar bisa dipanen masuk inventaris buat bahan warung kuliner, atau dijual ke toko ikan dan ke pasar. Harga jual berbeda menurut jenis, ukuran, dan kondisi ikan, semakin besar semakin mahal, harga pasar sepuluh persen lebih tinggi. Ada suara air kolam ikan rekaman asli bebas lisensi."
+ "notes": "Warung Kuliner Indonesia 6.3: perbaikan pembaruan file tidak cocok. Keterangan pembaruan sekarang selalu diambil segar, tidak memakai singgahan lama. Bila file yang diunduh tidak cocok, aplikasi mengambil keterangan terbaru dan mengunduh ulang otomatis sampai tiga kali. Ukuran, SHA-256, dan versi file tetap diperiksa sebelum dipasang.",
+ "changelog": "Warung Kuliner Indonesia 6.3: perbaikan pembaruan file tidak cocok. Keterangan pembaruan sekarang selalu diambil segar, tidak memakai singgahan lama. Bila file yang diunduh tidak cocok, aplikasi mengambil keterangan terbaru dan mengunduh ulang otomatis sampai tiga kali. Ukuran, SHA-256, dan versi file tetap diperiksa sebelum dipasang."
 }
